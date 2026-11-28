@@ -5347,6 +5347,20 @@
       "thumbnailSHA256" : "809fdf8f25d93ffb197757527126597019f2ad52c44e408aea0617a47296af93",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Gone-with-the-Wind-thumb.hxartpack",
       "updatedAt" : "2026-11-28T22:12:06Z"
+    },
+    {
+      "addedAt" : "2026-11-28T23:09:14Z",
+      "artist" : "Bridget Jones’s Diary",
+      "assetEncryption" : "aes-256-gcm-v1",
+      "category" : "Movies",
+      "id" : "Hannah-Bridget-Jones-Diary.png",
+      "imageFileExtension" : "png",
+      "imageSHA256" : "b36247084afce5bcd1ebcb026979496092cab48545eccefef90aa87c00f14396",
+      "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Bridget-Jones-Diary-image.hxartpack",
+      "thumbnailFileExtension" : "png",
+      "thumbnailSHA256" : "8601492c7b1c81308451afe0adfb40e90e2644909492beffc4228eea24fd7e65",
+      "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Bridget-Jones-Diary-thumb.hxartpack",
+      "updatedAt" : "2026-11-28T23:09:14Z"
     }
   ],
   "categories" : [
@@ -5421,5 +5435,5 @@
     "Hannah-Salisbury-Road.png"
   ],
   "schemaVersion" : 2,
-  "updated" : "2026-11-28T22:12:06Z"
+  "updated" : "2026-11-28T23:09:14Z"
 }
