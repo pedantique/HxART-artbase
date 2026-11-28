@@ -3395,12 +3395,12 @@
       "category" : "Paintings",
       "id" : "Hannah-Paul-Gauguin.jpg",
       "imageFileExtension" : "jpg",
-      "imageSHA256" : "6b2b9bbaae078f6b00fee8b04d73ca22ee0bce2dc3e6e0388202b497a423f348",
+      "imageSHA256" : "c049320a531d1b0d48a0c95b9fabb29e5ab8fefcdc52c124bef01dfe551a0adf",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Paul-Gauguin-image.hxartpack",
       "thumbnailFileExtension" : "jpg",
-      "thumbnailSHA256" : "7eb29d445a4edf68af7c0cd5244afaeab8982a511bea5d6ad5d18f88936df8cd",
+      "thumbnailSHA256" : "b93eb4d9a7953c77eec7263c58e0c4b87758419dfc7b50c0d76c85d17a4c4da0",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Paul-Gauguin-thumb.hxartpack",
-      "updatedAt" : "2026-11-28T21:30:00Z"
+      "updatedAt" : "2026-11-28T21:13:22Z"
     },
     {
       "addedAt" : "2026-11-23T10:09:36Z",
@@ -4053,12 +4053,12 @@
       "category" : "Paintings",
       "id" : "Hannah-Tamara-de-Lempicka.jpg",
       "imageFileExtension" : "jpg",
-      "imageSHA256" : "7fa04187bd334d92b91ad829cdbb80f39f2f09cc437336ad02bf61b12daaae41",
+      "imageSHA256" : "8f801fc9240059a6ec4e5cc191154beb997444265178fe1e0493f7240746050d",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Tamara-de-Lempicka-image.hxartpack",
       "thumbnailFileExtension" : "jpg",
-      "thumbnailSHA256" : "cb74214bfb624fd44735861c519aa8e81431de0ca18f8ce40f5c93a98bcae08d",
+      "thumbnailSHA256" : "7873ee56db77bddb7b2af33cc722a40ebdba3788954c369b5cf5c1c534d8c1b4",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Tamara-de-Lempicka-thumb.hxartpack",
-      "updatedAt" : "2026-11-28T10:11:43Z"
+      "updatedAt" : "2026-11-28T21:13:22Z"
     },
     {
       "addedAt" : "2026-11-23T10:09:36Z",
@@ -4389,12 +4389,12 @@
       "category" : "Paintings",
       "id" : "Hannah-William-Dobell.jpg",
       "imageFileExtension" : "jpg",
-      "imageSHA256" : "d2123300c8ec3eb978740a6120c88ab2fa99cd802d6b4309062785c828104315",
+      "imageSHA256" : "77ad2dcaa8590b97e29f38f39f00a5f5d684b5118697f7c87644fee6f60dc26c",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-William-Dobell-image.hxartpack",
       "thumbnailFileExtension" : "jpg",
-      "thumbnailSHA256" : "3804414dcc92cb9ba443b472890c86e8ebefc47cb472eb9ea05c883c890fb8ef",
+      "thumbnailSHA256" : "281803eedc616f0d50bd6f77dae2b0fe256fc9e50364b0f78d747918b7fe7cb5",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-William-Dobell-thumb.hxartpack",
-      "updatedAt" : "2026-11-28T21:55:00Z"
+      "updatedAt" : "2026-11-28T21:13:22Z"
     },
     {
       "addedAt" : "2026-11-23T10:09:36Z",
@@ -4403,12 +4403,12 @@
       "category" : "Paintings",
       "id" : "Hannah-William-Morris.jpg",
       "imageFileExtension" : "jpg",
-      "imageSHA256" : "4a5f716503b78b95de2226c9777da80564ccb0412d6fe975cbe6fb84af031ae9",
+      "imageSHA256" : "a5faf6613ac05703efefd973d53ef42b3c165a3bc3e4db55865991d795c053eb",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-William-Morris-image.hxartpack",
       "thumbnailFileExtension" : "jpg",
-      "thumbnailSHA256" : "d45436491cc8fb5f423c1cee5a8dd811724725271e949cfa8eb35c041774f80d",
+      "thumbnailSHA256" : "b7a025cf150ee672afb56057d6cbe06e630e643325c82e3fba1d4f03332ce9e7",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-William-Morris-thumb.hxartpack",
-      "updatedAt" : "2026-11-28T22:20:00Z"
+      "updatedAt" : "2026-11-28T21:13:22Z"
     },
     {
       "addedAt" : "2026-11-23T10:09:36Z",
@@ -4529,12 +4529,12 @@
       "category" : "Paintings",
       "id" : "Hannah-Elisabeth-Louise-Vigee-Le-Brun.jpg",
       "imageFileExtension" : "jpg",
-      "imageSHA256" : "a6ca5611f947b2ca97bb990ae1500645b6082e8c052823eab640a5457381c913",
+      "imageSHA256" : "891706021b70d735fec44d07741a62180d668b205ef1aeb7eab4784518e96959",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Elisabeth-Louise-Vigee-Le-Brun-image.hxartpack",
       "thumbnailFileExtension" : "jpg",
-      "thumbnailSHA256" : "67683a17c616e0114c3f4a3499b508c5ca89d09eb41dfc4d75eb6d5c8ef88c2c",
+      "thumbnailSHA256" : "1d47567a374e409cc85619bbf4632461668024dc215731a7438b38dd42bad867",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Elisabeth-Louise-Vigee-Le-Brun-thumb.hxartpack",
-      "updatedAt" : "2026-11-28T10:06:08Z"
+      "updatedAt" : "2026-11-28T21:13:22Z"
     },
     {
       "addedAt" : "2026-11-26T00:12:11Z",
@@ -4874,17 +4874,17 @@
     },
     {
       "addedAt" : "2026-11-26T05:32:25Z",
-      "artist" : "Fleabag",
+      "artist" : "Feilbag",
       "assetEncryption" : "aes-256-gcm-v1",
       "category" : "Television",
       "id" : "Hannah-Fleabag.png",
       "imageFileExtension" : "png",
-      "imageSHA256" : "5901ac5cf2ee378303a7a83445824a32c0727e1aceee955ca6af744e948e2f56",
+      "imageSHA256" : "921d2632eff6e5f196be94058d4398f2a314d2c3b36d30ae455f93145b9b7b97",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Fleabag-image.hxartpack",
       "thumbnailFileExtension" : "png",
-      "thumbnailSHA256" : "6a023e24699c0ae0d04a99b88f5837f26f9d74a0c290bbd059923d6972a383b5",
+      "thumbnailSHA256" : "cb38a31752e0c8317cca8b258a7fde5254ea10c90aa8f64b04cb1b43879629fb",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Fleabag-thumb.hxartpack",
-      "updatedAt" : "2026-11-26T11:12:59Z"
+      "updatedAt" : "2026-11-28T21:13:22Z"
     },
     {
       "addedAt" : "2026-11-26T06:00:22Z",
@@ -5393,5 +5393,5 @@
     "Hannah-Salisbury-Road.png"
   ],
   "schemaVersion" : 2,
-  "updated" : "2026-11-28T10:11:43Z"
+  "updated" : "2026-11-28T21:13:22Z"
 }
