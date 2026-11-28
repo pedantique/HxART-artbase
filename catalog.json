@@ -4076,7 +4076,7 @@
     },
     {
       "addedAt" : "2026-11-18T06:28:02Z",
-      "artist" : "The Chalpets",
+      "artist" : "The Muppets",
       "assetEncryption" : "aes-256-gcm-v1",
       "category" : "Animation & comics",
       "id" : "Hannah-The-Muppets.png",
@@ -4086,7 +4086,7 @@
       "thumbnailFileExtension" : "png",
       "thumbnailSHA256" : "1f804519ebf020eddab65edade6b1eec6c2a77804735a68f4f9c2b63cfa5da84",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-The-Muppets-thumb.hxartpack",
-      "updatedAt" : "2026-11-27T03:42:24Z"
+      "updatedAt" : "2026-11-28T23:19:46Z"
     },
     {
       "addedAt" : "2026-11-25T22:20:31Z",
@@ -5435,5 +5435,5 @@
     "Hannah-Salisbury-Road.png"
   ],
   "schemaVersion" : 2,
-  "updated" : "2026-11-28T23:09:14Z"
+  "updated" : "2026-11-28T23:19:46Z"
 }
