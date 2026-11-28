@@ -4529,12 +4529,12 @@
       "category" : "Paintings",
       "id" : "Hannah-Elisabeth-Louise-Vigee-Le-Brun.jpg",
       "imageFileExtension" : "jpg",
-      "imageSHA256" : "891706021b70d735fec44d07741a62180d668b205ef1aeb7eab4784518e96959",
+      "imageSHA256" : "6f056849426ad31fcf6f7dcf8e2202cae4b482b975f70173e7c0b9178ee556ee",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Elisabeth-Louise-Vigee-Le-Brun-image.hxartpack",
       "thumbnailFileExtension" : "jpg",
-      "thumbnailSHA256" : "1d47567a374e409cc85619bbf4632461668024dc215731a7438b38dd42bad867",
+      "thumbnailSHA256" : "59f7b0afd143a7aa2294ea125620dd7f8e4d97145008631da51737f8d59fa550",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Elisabeth-Louise-Vigee-Le-Brun-thumb.hxartpack",
-      "updatedAt" : "2026-11-28T21:13:22Z"
+      "updatedAt" : "2026-11-28T21:20:46Z"
     },
     {
       "addedAt" : "2026-11-26T00:12:11Z",
@@ -5393,5 +5393,5 @@
     "Hannah-Salisbury-Road.png"
   ],
   "schemaVersion" : 2,
-  "updated" : "2026-11-28T21:13:22Z"
+  "updated" : "2026-11-28T21:20:46Z"
 }
