@@ -5319,6 +5319,34 @@
       "thumbnailSHA256" : "0e4dee096fa7c81ceb1238e30cd6873239fe44fa6590c89c60de6777b5a3725b",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-I-Dream-of-Jeannie-thumb.hxartpack",
       "updatedAt" : "2026-11-27T23:22:06Z"
+    },
+    {
+      "addedAt" : "2026-11-28T22:12:06Z",
+      "artist" : "The Seven Year Itch",
+      "assetEncryption" : "aes-256-gcm-v1",
+      "category" : "Movies",
+      "id" : "Hannah-The-Seven-Year-Itch.png",
+      "imageFileExtension" : "png",
+      "imageSHA256" : "acce0ca89fb757d7418a7c4f3fdb4be178ea253f30acbab2d1c6cf625a9c2995",
+      "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-The-Seven-Year-Itch-image.hxartpack",
+      "thumbnailFileExtension" : "png",
+      "thumbnailSHA256" : "2ba7b7452b512b0c117457019a2b04a48940f702c1f15325ef7f504a192c1c62",
+      "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-The-Seven-Year-Itch-thumb.hxartpack",
+      "updatedAt" : "2026-11-28T22:12:06Z"
+    },
+    {
+      "addedAt" : "2026-11-28T22:12:06Z",
+      "artist" : "Gone with the Wind",
+      "assetEncryption" : "aes-256-gcm-v1",
+      "category" : "Movies",
+      "id" : "Hannah-Gone-with-the-Wind.png",
+      "imageFileExtension" : "png",
+      "imageSHA256" : "3dc1b01b3107af734b1272ccf158bf22f36232dbeb4960c7951119ad3e157e48",
+      "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Gone-with-the-Wind-image.hxartpack",
+      "thumbnailFileExtension" : "png",
+      "thumbnailSHA256" : "809fdf8f25d93ffb197757527126597019f2ad52c44e408aea0617a47296af93",
+      "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Gone-with-the-Wind-thumb.hxartpack",
+      "updatedAt" : "2026-11-28T22:12:06Z"
     }
   ],
   "categories" : [
@@ -5393,5 +5421,5 @@
     "Hannah-Salisbury-Road.png"
   ],
   "schemaVersion" : 2,
-  "updated" : "2026-11-28T21:20:46Z"
+  "updated" : "2026-11-28T22:12:06Z"
 }
