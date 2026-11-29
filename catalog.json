@@ -7,12 +7,12 @@
       "category" : "Sculpture",
       "id" : "Hannah-Ai-Weiwei.jpg",
       "imageFileExtension" : "jpg",
-      "imageSHA256" : "1ccd987149159c69818f3dbff06eabfae3fb08dad74f3947d6a2dbe4398a7fad",
+      "imageSHA256" : "b62957b59e183eae101192d30dc9aceacb284f1633a26685b09d3bf136d0a862",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Ai-Weiwei-image.hxartpack",
       "thumbnailFileExtension" : "jpg",
-      "thumbnailSHA256" : "a53474c5b6a7d46a1fbc0e71f2478e29be8347c45bcbd3f7b4d28b6c7f797bf7",
+      "thumbnailSHA256" : "a83f308bade6016212154fffab48c03376656e7dbf39c9f38d533f22de5ce769",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Ai-Weiwei-thumb.hxartpack",
-      "updatedAt" : "2026-11-23T10:09:36Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-23T10:09:36Z",
@@ -35,12 +35,12 @@
       "category" : "Sculpture",
       "id" : "Hannah-Alberto-Giacometti.jpg",
       "imageFileExtension" : "jpg",
-      "imageSHA256" : "181c37604fd6c31799da7dc1c1cc0c902f23ddcea3886d6567de4331b904a800",
+      "imageSHA256" : "97caff93d8bf8c39e1b1ec6e7a8ab9906318dbf1bf755a1166b782f79a80004b",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Alberto-Giacometti-image.hxartpack",
       "thumbnailFileExtension" : "jpg",
-      "thumbnailSHA256" : "73b88f6abfe04f6cec7bcc868b6a6945ef69cb4f7efee4203c64817141a4ccfd",
+      "thumbnailSHA256" : "7e78fa3e3e380ab70d5805c57ad8f0c1a96f923a6f707143af1d23ff3421d266",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Alberto-Giacometti-thumb.hxartpack",
-      "updatedAt" : "2026-11-23T10:09:36Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-23T10:09:36Z",
@@ -49,12 +49,12 @@
       "category" : "Paintings",
       "id" : "Hannah-Albrecht-Durer.jpg",
       "imageFileExtension" : "jpg",
-      "imageSHA256" : "e16339f7080461d0aff101c68f21e38a9b04c96ab015f718219a204c5b796577",
+      "imageSHA256" : "07bb0d4f05c58f8d9cce47c769972fe78ab67edfa7e8317cd7fd003c2e95d8c7",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Albrecht-Durer-image.hxartpack",
       "thumbnailFileExtension" : "jpg",
-      "thumbnailSHA256" : "d5a1200e173b32f598ab4b02f89478d6ae6b18f44a6d65f7f3504577ab138ec6",
+      "thumbnailSHA256" : "a428c56125317eafc70ff0e25e4d23a6f66ac5bff907c4ba9406a7040b69ec9d",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Albrecht-Durer-thumb.hxartpack",
-      "updatedAt" : "2026-11-23T10:09:36Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-23T10:09:36Z",
@@ -63,12 +63,12 @@
       "category" : "Paintings",
       "id" : "Hannah-Alex-Katz.jpg",
       "imageFileExtension" : "jpg",
-      "imageSHA256" : "b7051c395cc07ced3eec5e853c95d813ff038e31be5e8cde032e610d0ac07d05",
+      "imageSHA256" : "b065d3673a3c30b8ff8ef850abec41db3dec1c2d9139ae42c6311478c41b0331",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Alex-Katz-image.hxartpack",
       "thumbnailFileExtension" : "jpg",
-      "thumbnailSHA256" : "3606c198e07820ef074791f7eb262ab3a55bb58aeb4fb9fd982da47dc5a4f27c",
+      "thumbnailSHA256" : "4c9e5fbe1bdd138e2843896cc3b8af03b8d0255aba76abe75441617003c712e4",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Alex-Katz-thumb.hxartpack",
-      "updatedAt" : "2026-11-23T10:09:36Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-23T10:09:36Z",
@@ -77,12 +77,12 @@
       "category" : "Sculpture",
       "id" : "Hannah-Alexander-Calder.jpg",
       "imageFileExtension" : "jpg",
-      "imageSHA256" : "975051fb89e5fab66768b9aafe4dbe8a41083d4770963528f8636fde341b0f79",
+      "imageSHA256" : "90d1356d80edcb9117d8e7b57161dde7b07873eb197ccfac43ca813e7c919926",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Alexander-Calder-image.hxartpack",
       "thumbnailFileExtension" : "jpg",
-      "thumbnailSHA256" : "f5ce770c4937da28ee84e6f671794339400324f1615abd960877c4531d3696cb",
+      "thumbnailSHA256" : "c1c4ca5f626bb43422088d38a5a0a538e8cf5b833ed67bc014e14d6d7ebb5941",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Alexander-Calder-thumb.hxartpack",
-      "updatedAt" : "2026-11-23T10:09:36Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-23T10:09:36Z",
@@ -91,12 +91,12 @@
       "category" : "Fashion",
       "id" : "Hannah-Alexander-McQueen.jpg",
       "imageFileExtension" : "jpg",
-      "imageSHA256" : "5da798c2336d05614a03bb94175153a56bcc89f1366e101d9a320fc9ee72357b",
+      "imageSHA256" : "d49b297922a7c4bde2b9558c7240cb19a7c4e5c6946f5457fc874c6b21cb9eb7",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Alexander-McQueen-image.hxartpack",
       "thumbnailFileExtension" : "jpg",
-      "thumbnailSHA256" : "5d45fa418970c76dff13ceef47723516a6c4fcd313c145e61b7d338a1d76d84c",
+      "thumbnailSHA256" : "e2401b0363e1f359afbf0b29033f047c372f8afc2a16bb4baaeded1356dcc38c",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Alexander-McQueen-thumb.hxartpack",
-      "updatedAt" : "2026-11-23T10:09:36Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-23T10:09:36Z",
@@ -105,12 +105,12 @@
       "category" : "Paintings",
       "id" : "Hannah-Alfred-Sisley.jpg",
       "imageFileExtension" : "jpg",
-      "imageSHA256" : "c4a345bfaa8c355f6435a96e506639b2a7885710d9adc25d5c1bac49778e9ed7",
+      "imageSHA256" : "4f272062bc97d465610bdc649c61bf7edc8e03234637e05e55bfa16e479e8402",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Alfred-Sisley-image.hxartpack",
       "thumbnailFileExtension" : "jpg",
-      "thumbnailSHA256" : "56cf76c126c9c831cc73d98cec62c0db9ab32ac7ca2c38bd22b5e59221d10aab",
+      "thumbnailSHA256" : "7d4c40dadaab19aebcb4d7f5b50ce427d9767ab6efe21f2a262451f60f5c4921",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Alfred-Sisley-thumb.hxartpack",
-      "updatedAt" : "2026-11-23T10:09:36Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-23T10:09:36Z",
@@ -119,12 +119,12 @@
       "category" : "Paintings",
       "id" : "Hannah-Alice-Neel.jpg",
       "imageFileExtension" : "jpg",
-      "imageSHA256" : "a5b74a3180db4edd0d6a48dbfc248dcef2fceaaeeefd907ce878b809ef8b2630",
+      "imageSHA256" : "7e5a26f65b2ff3002f8cbba534af2a778d61a133d15429c8b16bb7037a7d2219",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Alice-Neel-image.hxartpack",
       "thumbnailFileExtension" : "jpg",
-      "thumbnailSHA256" : "8b1fe13cbc2ac0f05a42539507a516c89d26d6986093025639418f5330507fcd",
+      "thumbnailSHA256" : "04b2fd91745cc6a56489f87fd1611eb96a01b81462b65fae218ad32a985dc92b",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Alice-Neel-thumb.hxartpack",
-      "updatedAt" : "2026-11-23T10:09:36Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-23T10:09:36Z",
@@ -133,12 +133,12 @@
       "category" : "Paintings",
       "id" : "Hannah-Alphonse-Mucha.jpg",
       "imageFileExtension" : "jpg",
-      "imageSHA256" : "93a483b01e7fd2b9b7f264b0a8146fb1bf4ec2dc60355775dd4ea2af6b8c45fa",
+      "imageSHA256" : "3a4e8718e421e7eed23290b516a0791fcdc63ec60f1a454e56c1a58753514ea9",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Alphonse-Mucha-image.hxartpack",
       "thumbnailFileExtension" : "jpg",
-      "thumbnailSHA256" : "b7c2a5b6b55616f833c2b84468965b32ec6f6f7448456f61cf6f38f6410d9ab2",
+      "thumbnailSHA256" : "de80fb996df849feee03b7f7048b21baefef5919a6db20067bcc31bd62e64471",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Alphonse-Mucha-thumb.hxartpack",
-      "updatedAt" : "2026-11-23T10:09:36Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-23T10:09:36Z",
@@ -147,12 +147,12 @@
       "category" : "Paintings",
       "id" : "Hannah-Amedeo-Modigliani.jpg",
       "imageFileExtension" : "jpg",
-      "imageSHA256" : "4388106e25592bdf29160afd17feb5da7f753591a36cf5461206cf8db3efcfd0",
+      "imageSHA256" : "a587b9f77eccaa7ac24823da1cc7d13848e0855df61b8ccf7f954e9ffa3eb2a8",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Amedeo-Modigliani-image.hxartpack",
       "thumbnailFileExtension" : "jpg",
-      "thumbnailSHA256" : "a77d442df1872efa6a4ff9f9220a33c1839cd8628aaa3b9b749885ecfa35f740",
+      "thumbnailSHA256" : "08531b4f7f3ec61a88f8b79b66addb3798ba5da64a96b1d118797e076dda6b54",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Amedeo-Modigliani-thumb.hxartpack",
-      "updatedAt" : "2026-11-23T10:09:36Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-18T03:42:16Z",
@@ -175,12 +175,12 @@
       "category" : "Paintings",
       "id" : "Hannah-Andrew-Wyeth-Christinas-World.jpg",
       "imageFileExtension" : "jpg",
-      "imageSHA256" : "7cd3c4c28e99a69833e0e7720bcd68a3797f981441045f8a3408d1402d48c24a",
+      "imageSHA256" : "7958611b18452250afaf055f26cd05c84797d5d65faa527da136d1e9bd45bb8d",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Andrew-Wyeth-Christinas-World-image.hxartpack",
       "thumbnailFileExtension" : "jpg",
-      "thumbnailSHA256" : "f04254614879023ebbf5164843bf7932820afe3d278fdae0073424a362d3eca6",
+      "thumbnailSHA256" : "b2e0158631a3fd64b14660de91662dc53b0fd73e5b1dc61227283919235ceafa",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Andrew-Wyeth-Christinas-World-thumb.hxartpack",
-      "updatedAt" : "2026-11-19T04:02:36Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-23T10:09:36Z",
@@ -189,12 +189,12 @@
       "category" : "Paintings",
       "id" : "Hannah-Andy-Warhol-1960s-Silkscreen.jpg",
       "imageFileExtension" : "jpg",
-      "imageSHA256" : "085daae8cc45c8cf1cfa710bc17081bd52aa261afa49b181d935c7a625cd7f85",
+      "imageSHA256" : "da231e746d409cf68cf12d4a473321f610b639d5e9aa111b1b6173e00fe17f84",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Andy-Warhol-1960s-Silkscreen-image.hxartpack",
       "thumbnailFileExtension" : "jpg",
-      "thumbnailSHA256" : "a533d5e6787a25b223e5b4b2da6b43ef791f5542f26a4cb99f71e5fb62f96061",
+      "thumbnailSHA256" : "60df019e7de5a4332b528714569fda2e6c61d0735a0acedfcb7f3687d4b6bc57",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Andy-Warhol-1960s-Silkscreen-thumb.hxartpack",
-      "updatedAt" : "2026-11-23T10:09:36Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-19T04:02:36Z",
@@ -203,12 +203,12 @@
       "category" : "Paintings",
       "id" : "Hannah-Andy-Warhol-Society-Portrait.jpg",
       "imageFileExtension" : "jpg",
-      "imageSHA256" : "bb5ad5fd86bea6c4feec351a6f15314af7349f84cbafecc761d68cd68c186e48",
+      "imageSHA256" : "e67cb2ede8062b218563d62b6564df6a608b2d6c45ee2e351ef6879da8b00dda",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Andy-Warhol-Society-Portrait-image.hxartpack",
       "thumbnailFileExtension" : "jpg",
-      "thumbnailSHA256" : "eef73fddb753b9fd21c65fcb5e20cc08be233adc9a2054413efa359c172eb601",
+      "thumbnailSHA256" : "758dca83e9719fbc90f13eb607221b50f2533e10719e0199e34b92b6600efe1b",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Andy-Warhol-Society-Portrait-thumb.hxartpack",
-      "updatedAt" : "2026-11-19T04:02:36Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-23T10:09:36Z",
@@ -217,12 +217,12 @@
       "category" : "Sculpture",
       "id" : "Hannah-Anish-Kapoor.jpg",
       "imageFileExtension" : "jpg",
-      "imageSHA256" : "ebfa9bca05d2c6f414ed33d625cf4ee7fffebf2a8715b93778c90001c44329d3",
+      "imageSHA256" : "65b19745438911cc8ace811d2d30f7a9e981b41316eb14eaf237cd439fda17c3",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Anish-Kapoor-image.hxartpack",
       "thumbnailFileExtension" : "jpg",
-      "thumbnailSHA256" : "67191265bbcfbe258b07fafd491235ec1ce3b4cdb444a2743da8aba0d70b9dc2",
+      "thumbnailSHA256" : "c2dc910b419cba9d69f94c631befea9a796af95e10cfdcd1438fbfb9f3604a12",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Anish-Kapoor-thumb.hxartpack",
-      "updatedAt" : "2026-11-23T10:09:36Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-23T10:09:36Z",
@@ -231,12 +231,12 @@
       "category" : "Photography",
       "id" : "Hannah-Anne-Geddes.jpg",
       "imageFileExtension" : "jpg",
-      "imageSHA256" : "0efcbd48c644feb9d5689c5587b72cbf55507584230c508a8eabe64e2693811c",
+      "imageSHA256" : "71c6b1a3f783a6c579f6c8f51396bee31c291c1cdcadec697c43e3b0734162f5",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Anne-Geddes-image.hxartpack",
       "thumbnailFileExtension" : "jpg",
-      "thumbnailSHA256" : "a3e8ca5b92b991a4391827eec1bd341b874d48bda718b40cb446cc5ac41d8a54",
+      "thumbnailSHA256" : "8cc5d4873a2dc05e1c33e7d95e3cbd2ffd8eed692210c5ff8b63f15f674db645",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Anne-Geddes-thumb.hxartpack",
-      "updatedAt" : "2026-11-23T10:09:36Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-23T10:09:36Z",
@@ -245,12 +245,12 @@
       "category" : "Photography",
       "id" : "Hannah-Annie-Leibovitz.jpg",
       "imageFileExtension" : "jpg",
-      "imageSHA256" : "025e44a69c24efc4d2e9e5cac6270edb935b3acb39f88ead0b1c2ba00cb387f5",
+      "imageSHA256" : "aff6f79e540cff345356116243fe97ba05fbdd535fe78bc23dddd1eb10397cbb",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Annie-Leibovitz-image.hxartpack",
       "thumbnailFileExtension" : "jpg",
-      "thumbnailSHA256" : "1f92fb0414111ade746794e81e5c3d137208a512509c048fb809edfa47f481e5",
+      "thumbnailSHA256" : "11a66383bfd59bba98b5618a234cc016960b952aa2106687bffe44caab8b3596",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Annie-Leibovitz-thumb.hxartpack",
-      "updatedAt" : "2026-11-23T10:09:36Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-23T10:09:36Z",
@@ -259,12 +259,12 @@
       "category" : "Photography",
       "id" : "Hannah-Ansel-Adams.jpg",
       "imageFileExtension" : "jpg",
-      "imageSHA256" : "231ef2ad471cd10808d3a498ebb4297106cab51a73d43054afb4389e096a3efc",
+      "imageSHA256" : "fda18e07aba7424a21c856d3026a83af8df837278a47af3298544541f5562a69",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Ansel-Adams-image.hxartpack",
       "thumbnailFileExtension" : "jpg",
-      "thumbnailSHA256" : "e9fd4c1ca5bf4e7d733f5d1309644e33c23de9cbb41faa4f53c06053d3fe1c14",
+      "thumbnailSHA256" : "b02baffc00bb5938ad565cbf4e16a657909f4bd13948c867d39e36adeb6606d8",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Ansel-Adams-thumb.hxartpack",
-      "updatedAt" : "2026-11-23T10:09:36Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-23T10:09:36Z",
@@ -273,12 +273,12 @@
       "category" : "Immersive & installation",
       "id" : "Hannah-Anthony-McCall.jpg",
       "imageFileExtension" : "jpg",
-      "imageSHA256" : "dee2d2aaa713b9c3ce479992ae6243bccdb128f5aedd68efde9abd1041f5ca72",
+      "imageSHA256" : "254cf87714e0f62d6e85e5d64a92e96ba2b2441176b6e69892a5882140c3f0ad",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Anthony-McCall-image.hxartpack",
       "thumbnailFileExtension" : "jpg",
-      "thumbnailSHA256" : "d9191c42d9ac83dbcfb4d92394fa0a131848108184b0ea2983839d525ff17005",
+      "thumbnailSHA256" : "2a3dc8311a84aaf4e32c40d749415dcb8ef74d627f470cfb3016d4a436937f2a",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Anthony-McCall-thumb.hxartpack",
-      "updatedAt" : "2026-11-23T10:09:36Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-23T10:09:36Z",
@@ -287,12 +287,12 @@
       "category" : "Paintings",
       "id" : "Hannah-Anthony-van-Dyck.jpg",
       "imageFileExtension" : "jpg",
-      "imageSHA256" : "45a2681c445500b3bbcbe48628ae502424f06a7114eb38411cb754e20687ce1f",
+      "imageSHA256" : "ce69de1fcea99ecdc3df44a62789cbea7b2fa073229b7bb26669796a15ab3172",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Anthony-van-Dyck-image.hxartpack",
       "thumbnailFileExtension" : "jpg",
-      "thumbnailSHA256" : "df91198a4e778497b3a5a2c9cfe1a040ef78bce18e762c5b4b2c2f15df8e581b",
+      "thumbnailSHA256" : "e58f3c41005f02d780369f460f164f4514c256d111934c05d639e3cad1503575",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Anthony-van-Dyck-thumb.hxartpack",
-      "updatedAt" : "2026-11-23T10:09:36Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-23T10:09:36Z",
@@ -301,12 +301,12 @@
       "category" : "Architecture",
       "id" : "Hannah-Antoni-Gaudi.jpg",
       "imageFileExtension" : "jpg",
-      "imageSHA256" : "9a12f3ec944ec712143bc28c0bbc091f43048357fd8eca24312c0c527a7007bc",
+      "imageSHA256" : "eae120ce6f4dd6658e606b6f4f49dae9c40de60cb3202cb1b11b82daff09e244",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Antoni-Gaudi-image.hxartpack",
       "thumbnailFileExtension" : "jpg",
-      "thumbnailSHA256" : "11337ec5fa2d61f207c409c8aaa7cf75fe82561606b1819284e3afcb12a48328",
+      "thumbnailSHA256" : "4ec81acd4ffb731f2685b13837f4397c4b19d2abb0863227bece4ad87e968177",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Antoni-Gaudi-thumb.hxartpack",
-      "updatedAt" : "2026-11-23T10:09:36Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-23T10:09:36Z",
@@ -315,12 +315,12 @@
       "category" : "Paintings",
       "id" : "Hannah-Arshile-Gorky.jpg",
       "imageFileExtension" : "jpg",
-      "imageSHA256" : "e8ea71ecf6a85d2e2c81773a8e96fc7161957dc9fa7cfc701e1186b724b68847",
+      "imageSHA256" : "168ee5673cc4317ceb914a296dff7fe7525d2678b20af70692b708c0931762f8",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Arshile-Gorky-image.hxartpack",
       "thumbnailFileExtension" : "jpg",
-      "thumbnailSHA256" : "d6860d7e133eaad03657bda1a0e5ee02c7692d65d02fcbd762235232e91d15ac",
+      "thumbnailSHA256" : "24ef39c9a8748f4ff44f1bd9d572d9e968277bccc998cb0b8b5909ff04d6257d",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Arshile-Gorky-thumb.hxartpack",
-      "updatedAt" : "2026-11-23T10:09:36Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-23T10:09:36Z",
@@ -329,12 +329,12 @@
       "category" : "Paintings",
       "id" : "Hannah-Arthur-Boyd.jpg",
       "imageFileExtension" : "jpg",
-      "imageSHA256" : "716c7f912a0553cbe7ecb8c99d1f4b54372df35bdc76f083c9809368a93530ff",
+      "imageSHA256" : "89f14c1aab31a0ab57023af979bea9f22263a9165f8b23d40bfacd942c909edd",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Arthur-Boyd-image.hxartpack",
       "thumbnailFileExtension" : "jpg",
-      "thumbnailSHA256" : "66ed0a0c1b89749f8d28ca42d5d63d2777ff143f810a348350fb7604f71ed759",
+      "thumbnailSHA256" : "cf110eaa7ac2c4eb02fadc6c4457037e057c59a8d3d379fbde1ccb9fbb83e327",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Arthur-Boyd-thumb.hxartpack",
-      "updatedAt" : "2026-11-23T10:09:36Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-23T10:09:36Z",
@@ -343,12 +343,12 @@
       "category" : "Paintings",
       "id" : "Hannah-Arthur-Streeton.jpg",
       "imageFileExtension" : "jpg",
-      "imageSHA256" : "d482478f79f9616ac1f68a88d47d613e46e5ea21fa6f90c45557c0f535e48b1f",
+      "imageSHA256" : "1c4c696b16715be1a19a0d2319bfeb0239387600fe29318c16636e19bf869680",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Arthur-Streeton-image.hxartpack",
       "thumbnailFileExtension" : "jpg",
-      "thumbnailSHA256" : "0b9422a47155d9d4e4b97d0e43a381dee48ab8a72840e0079a3b7a2ad7118b4b",
+      "thumbnailSHA256" : "1854a31fa1ed7b9173073d3c5562dc64a6ea2855472eff06c1e999c5388da914",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Arthur-Streeton-thumb.hxartpack",
-      "updatedAt" : "2026-11-23T10:09:36Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-23T10:09:36Z",
@@ -357,12 +357,12 @@
       "category" : "Photography",
       "id" : "Hannah-Atong-Atem.png",
       "imageFileExtension" : "png",
-      "imageSHA256" : "202b88b65bd0179808f6049bfdcc24bf39139085dd80bf2881be8dc812e2d975",
+      "imageSHA256" : "e67ea520402507ced452b25bf8b3a87220b1dfe5fafb2ab48670d876df56ca09",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Atong-Atem-image.hxartpack",
       "thumbnailFileExtension" : "png",
-      "thumbnailSHA256" : "4f45b0578b39c7b09a0107ab9dcec312bdea58524346de7a5d4aaa2f1bbb65bd",
+      "thumbnailSHA256" : "e2c002d1a41882631a2d93bc9840b0c032693fabcb2f4c2cf845287d8a049188",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Atong-Atem-thumb.hxartpack",
-      "updatedAt" : "2026-11-23T10:09:36Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-23T10:09:36Z",
@@ -371,12 +371,12 @@
       "category" : "Sculpture",
       "id" : "Hannah-Auguste-Rodin.jpg",
       "imageFileExtension" : "jpg",
-      "imageSHA256" : "2284a6ab2e688c02f1639368c02de53213c077b6e187f119e72292b85efb57f4",
+      "imageSHA256" : "16b0123ac6c673dbf9ea75fb46e3416cfce6b40adc681819d285152e4b05dc94",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Auguste-Rodin-image.hxartpack",
       "thumbnailFileExtension" : "jpg",
-      "thumbnailSHA256" : "5e5eced1eb25361a97df1f5dba90c78bff239367daf03bbcfabb9b4b1cb24aac",
+      "thumbnailSHA256" : "1cf0c1e06e13fa10575b62114348b726b7bccab60822058117963f3d01a9999f",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Auguste-Rodin-thumb.hxartpack",
-      "updatedAt" : "2026-11-23T10:09:36Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-23T10:09:36Z",
@@ -385,12 +385,12 @@
       "category" : "Sculpture",
       "id" : "Hannah-Auguste-Rodin-The-Kiss.png",
       "imageFileExtension" : "png",
-      "imageSHA256" : "df9a562fba93df321b2c7724267c4a6252bcfea16e4d381a9fe3b9c2605fde6b",
+      "imageSHA256" : "2ebd8dde80bcd692eb646a4243176a2402f6856e54eb4df3e7316a08e9cbb62e",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Auguste-Rodin-The-Kiss-image.hxartpack",
       "thumbnailFileExtension" : "png",
-      "thumbnailSHA256" : "ace8e865d8f71ec1a05b29d6d77f53014b2d93f064a727251300ea7b08a38c79",
+      "thumbnailSHA256" : "a99a0958e7ea969a81f2b0a767c74edeec16aadf6a0dc432a9f488c6fe09f35e",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Auguste-Rodin-The-Kiss-thumb.hxartpack",
-      "updatedAt" : "2026-11-23T10:09:36Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-23T10:09:36Z",
@@ -399,12 +399,12 @@
       "category" : "Paintings",
       "id" : "Hannah-Banksy.jpg",
       "imageFileExtension" : "jpg",
-      "imageSHA256" : "9ace6ad6e7904857588821df454750ceef4c8be981f2e6abb83dacfb56b8588e",
+      "imageSHA256" : "8528cb8531e2b1fef8d11f3785f5f22af6025e8abbdd95121433fb4b77b337b2",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Banksy-image.hxartpack",
       "thumbnailFileExtension" : "jpg",
-      "thumbnailSHA256" : "cd5c302c0eabe8c77d95dcab18c126215ce0e6f313e757e81c73c7f3b52c9383",
+      "thumbnailSHA256" : "4ac9d492ac0c80e64d5d3372bbc5e00e860229e70bc9d71d9f877274c61cf1d1",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Banksy-thumb.hxartpack",
-      "updatedAt" : "2026-11-23T10:09:36Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-23T08:03:01Z",
@@ -427,12 +427,12 @@
       "category" : "Paintings",
       "id" : "Hannah-Ben-Quilty.jpg",
       "imageFileExtension" : "jpg",
-      "imageSHA256" : "05ae03daebf569da0e0df46fd57c8b6574baaa6e4cbed01761d96ea99eba2a7d",
+      "imageSHA256" : "0439c35fab08db68f2607a604d0a208426096855ae89f2e28ce0ff4cfb558b78",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Ben-Quilty-image.hxartpack",
       "thumbnailFileExtension" : "jpg",
-      "thumbnailSHA256" : "c3ef87760315c5f9c4449fec7acd4d9d06d525efcc0269c7e30c5e6cb641bde8",
+      "thumbnailSHA256" : "70e6e6354c781e9cb5bced3e39aedced7cc4b10c03c37e6769b9225e0bb1c07e",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Ben-Quilty-thumb.hxartpack",
-      "updatedAt" : "2026-11-23T10:09:36Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-23T10:09:36Z",
@@ -441,12 +441,12 @@
       "category" : "Paintings",
       "id" : "Hannah-Berthe-Morisot.jpg",
       "imageFileExtension" : "jpg",
-      "imageSHA256" : "3e593ae9707f3ff268475ae1264ee70fee8b93ac5d995e1c7bc814d8514c7801",
+      "imageSHA256" : "4503957653d96ac215e2376624c9b028f5e45599c70193136bcbd487e5783506",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Berthe-Morisot-image.hxartpack",
       "thumbnailFileExtension" : "jpg",
-      "thumbnailSHA256" : "4ba9d8edbc36c8e4349a2a148aa10cd3a8af53ab3026f408074b9c39dc8938e9",
+      "thumbnailSHA256" : "7549b817fd72979c120bf7224cdf2b6257be179ed8fe2f6bc370451577ec4f3f",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Berthe-Morisot-thumb.hxartpack",
-      "updatedAt" : "2026-11-23T10:09:36Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-23T10:09:36Z",
@@ -525,12 +525,12 @@
       "category" : "Theatre",
       "id" : "Hannah-Cabaret.png",
       "imageFileExtension" : "png",
-      "imageSHA256" : "49a72e50ba613a7cd1d4324a7c97033b8b0497f22d5995ddb74de3c430d5fbb8",
+      "imageSHA256" : "b7899f28beb2cb8881d6507234039ba5f99349ab2dbe3d2de0ea15ee867d1270",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Cabaret-image.hxartpack",
       "thumbnailFileExtension" : "png",
-      "thumbnailSHA256" : "244c8a752eb488558074ba72a385a404f868e4ba12e6fc442df798650d79be9a",
+      "thumbnailSHA256" : "b7eaa2d2c13ece7920f26298514aea227c7ca901299ee869f919c02e67a02fc9",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Cabaret-thumb.hxartpack",
-      "updatedAt" : "2026-11-23T10:09:36Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-23T08:31:07Z",
@@ -567,12 +567,12 @@
       "category" : "Photography",
       "id" : "Hannah-Cecil-Beaton.jpg",
       "imageFileExtension" : "jpg",
-      "imageSHA256" : "57dbe94e625f8b4608a6b28087e43863f10f191231966c81595efc86a27868b3",
+      "imageSHA256" : "c473acab7ffc52de8da3c3ec8663ca087ba6fbbbcba6d8ae09bd52481ea4099e",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Cecil-Beaton-image.hxartpack",
       "thumbnailFileExtension" : "jpg",
-      "thumbnailSHA256" : "e35c5efe7af2156912ee43b57eb1766a3a324192d6dd42d07d464a3af4861785",
+      "thumbnailSHA256" : "8c9e358455f500739ee771adbb89df5d7d71deb9b07baca395455c47adf493d9",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Cecil-Beaton-thumb.hxartpack",
-      "updatedAt" : "2026-11-23T10:09:36Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-23T08:22:03Z",
@@ -693,12 +693,12 @@
       "category" : "Fashion",
       "id" : "Hannah-Christian-Lacroix.jpg",
       "imageFileExtension" : "jpg",
-      "imageSHA256" : "c48a0215398dbb76459e313dab1d08f2348664a596b35d84e276745bc7644540",
+      "imageSHA256" : "932d855a4a23fb54de329f2d6fef59422c0a6f8422d7ed026efa735694ca2b75",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Christian-Lacroix-image.hxartpack",
       "thumbnailFileExtension" : "jpg",
-      "thumbnailSHA256" : "18d464c77da644679065158a404e55febe91b81ff0802444998fd3eed559f540",
+      "thumbnailSHA256" : "6b0d56a04749086efe9676e4bde551451f60377e6062292f186e592b0779060d",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Christian-Lacroix-thumb.hxartpack",
-      "updatedAt" : "2026-11-23T10:09:36Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-23T10:09:36Z",
@@ -707,12 +707,12 @@
       "category" : "Immersive & installation",
       "id" : "Hannah-Christo-Javacheff.jpg",
       "imageFileExtension" : "jpg",
-      "imageSHA256" : "3320a19cb40eab80fa5d28d7205526c5d2023a003a089606111d81fad4f3d7a0",
+      "imageSHA256" : "fcbaad4dce556692280db9b92d5cb668b82cc3e84008724627fc104a2dfceb71",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Christo-Javacheff-image.hxartpack",
       "thumbnailFileExtension" : "jpg",
-      "thumbnailSHA256" : "99beca2e3a1fb7bfa078cf796d436154e239f380b1c6d435483a6b4dc5711b93",
+      "thumbnailSHA256" : "99b94f7f02d99adde5ce656d15a050a8f9543c045deb41a1dbc37b15cab99901",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Christo-Javacheff-thumb.hxartpack",
-      "updatedAt" : "2026-11-23T10:09:36Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-23T10:09:36Z",
@@ -721,12 +721,12 @@
       "category" : "Architecture",
       "id" : "Hannah-Christopher-Wren.jpg",
       "imageFileExtension" : "jpg",
-      "imageSHA256" : "3dafc1ec40a2f1c863e29ae507b3c142208a444a7fe608a981e35018b355a172",
+      "imageSHA256" : "c3b24a9d3586cf8560e897ec9f23cef7bd533a5d74718d37797e808402f2e2e3",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Christopher-Wren-image.hxartpack",
       "thumbnailFileExtension" : "jpg",
-      "thumbnailSHA256" : "dd3e110a954a0d9776b4aa08e5d1eed7423093785c2c2ad0fa70de05772636c8",
+      "thumbnailSHA256" : "b81d795e43ceb3616f8591a097d1d230ad5d05f58f0e7dfde8b5f716a3bb07a4",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Christopher-Wren-thumb.hxartpack",
-      "updatedAt" : "2026-11-23T10:09:36Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-23T10:09:36Z",
@@ -749,12 +749,12 @@
       "category" : "Photography",
       "id" : "Hannah-Cindy-Sherman-History-Portrait.jpg",
       "imageFileExtension" : "jpg",
-      "imageSHA256" : "88ce3d63c52981f8b9e91df73159d0b6bc2d2791f7d1d83ab75c1392d5c3f9ca",
+      "imageSHA256" : "433533f4448d3b2b1ef325381c4ed620ab83336ca21e6ddeeaa967fa75a4100d",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Cindy-Sherman-History-Portrait-image.hxartpack",
       "thumbnailFileExtension" : "jpg",
-      "thumbnailSHA256" : "09e675b8fce120b8d3201b859aaad22e47e8ecfcd73e03038bc2a2db63ddab14",
+      "thumbnailSHA256" : "2006f170deea4fb09dbb4e539961e771814fa6c9dfdf7fca5c4d4764e9112d5a",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Cindy-Sherman-History-Portrait-thumb.hxartpack",
-      "updatedAt" : "2026-11-19T04:02:36Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-23T10:09:36Z",
@@ -763,12 +763,12 @@
       "category" : "Photography",
       "id" : "Hannah-Cindy-Sherman-Untitled-Film-Still.jpg",
       "imageFileExtension" : "jpg",
-      "imageSHA256" : "a9b63ae043989c340306cfb1fb43f904e406de61ce30b3984b408ab801d37dfd",
+      "imageSHA256" : "7d2f8c366cfbab0daca17237a84e029e2c945e51e0a25300b6af9037876e9b72",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Cindy-Sherman-Untitled-Film-Still-image.hxartpack",
       "thumbnailFileExtension" : "jpg",
-      "thumbnailSHA256" : "2978ac17c2df4b54a508b4715d971451f770d5a745bf29214ad8bf494a8ef793",
+      "thumbnailSHA256" : "32c8bcbde3fa7a83b48eb20665b206c440b422e52022c15e3f97b71f616b19a8",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Cindy-Sherman-Untitled-Film-Still-thumb.hxartpack",
-      "updatedAt" : "2026-11-23T10:09:36Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-23T10:09:36Z",
@@ -819,12 +819,12 @@
       "category" : "Sculpture",
       "id" : "Hannah-Constantin-Brancusi.jpg",
       "imageFileExtension" : "jpg",
-      "imageSHA256" : "cd5a369dfb809f054de0652a8377d3b2d35c1af4c9b6d463fd4cf3f7038649cf",
+      "imageSHA256" : "d521ef86833a1976d31683b12b2eca0c965b045854dcbe52a5d89ba9257102bd",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Constantin-Brancusi-image.hxartpack",
       "thumbnailFileExtension" : "jpg",
-      "thumbnailSHA256" : "dfd2f47f4b84f1200e311d3e79d5978a97bf839995a78206e9c95da961d5b84e",
+      "thumbnailSHA256" : "a71d5efa54fa9fe81648e67797b9a5f90fe8a084a669ae0a0cffb01abd0eddbd",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Constantin-Brancusi-thumb.hxartpack",
-      "updatedAt" : "2026-11-23T10:09:36Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-18T04:08:07Z",
@@ -833,12 +833,12 @@
       "category" : "Brands",
       "id" : "Hannah-Coppertone.png",
       "imageFileExtension" : "png",
-      "imageSHA256" : "ad5b0b931f1dd618cc2eff9ccc775c0c8ee170bc350a791baee07effe9ebffe5",
+      "imageSHA256" : "41652f3a22deae0b5ffe6224a194d9639ddaba8ad541a1e07a41b16944b7e66b",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Coppertone-image.hxartpack",
       "thumbnailFileExtension" : "png",
-      "thumbnailSHA256" : "efed42fe64c03b4059679d1ce853417413afcc6eb1eb05454ab29c11c2e1972a",
+      "thumbnailSHA256" : "07025b2c4ede13d6aa51d6bae86fe7fe766efc394ec2b84e72bb1b11993c2e04",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Coppertone-thumb.hxartpack",
-      "updatedAt" : "2026-11-18T04:08:07Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-23T10:09:36Z",
@@ -861,12 +861,12 @@
       "category" : "Sculpture",
       "id" : "Hannah-Dale-Chihuly.jpg",
       "imageFileExtension" : "jpg",
-      "imageSHA256" : "151094b2a7386ba59c96d8b84dbf9f8c59877b3e5dbdc5d73c746ff9b568bea6",
+      "imageSHA256" : "c2b14c23c28fead6f9b393f2240df8f9ab83e45d8beb67f64a8daa01e6796779",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Dale-Chihuly-image.hxartpack",
       "thumbnailFileExtension" : "jpg",
-      "thumbnailSHA256" : "f16bb92663f67503e67dcefba0ca57855d39b0978c67e3616c1926768225cb4f",
+      "thumbnailSHA256" : "25760eb1bec60887604bd11d9acd27d837eee847261c32881e3059d3f5ce9821",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Dale-Chihuly-thumb.hxartpack",
-      "updatedAt" : "2026-11-23T10:09:36Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-23T10:09:36Z",
@@ -875,12 +875,12 @@
       "category" : "Immersive & installation",
       "id" : "Hannah-Damien-Hirst.jpg",
       "imageFileExtension" : "jpg",
-      "imageSHA256" : "2be6393a8f2a32c829d6805b46006ef07253683878dbcbad2106f45ade03f45d",
+      "imageSHA256" : "f221af656aac611a0c11330672a4a34ef11bed630b7038e8ba1a215e768305b7",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Damien-Hirst-image.hxartpack",
       "thumbnailFileExtension" : "jpg",
-      "thumbnailSHA256" : "5fdab9594b41a374e6f97a5e00e9bda263e583be836166393d1356243fcf8f64",
+      "thumbnailSHA256" : "d8de5b0aff99eb23310c2221f42e5214f5c85ac88541b51a9dffa57d09ca4b08",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Damien-Hirst-thumb.hxartpack",
-      "updatedAt" : "2026-11-23T10:09:36Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-18T03:48:42Z",
@@ -903,12 +903,12 @@
       "category" : "Architecture",
       "id" : "Hannah-Daniel-Libeskind.jpg",
       "imageFileExtension" : "jpg",
-      "imageSHA256" : "633d591035ddcee1c5127828f332c609ce373839b04669c72cbb4cb3c7ef1320",
+      "imageSHA256" : "83050e1b3cc372840450cae09ffb11b4885b75e1f89135da8a96f35ba2484b04",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Daniel-Libeskind-image.hxartpack",
       "thumbnailFileExtension" : "jpg",
-      "thumbnailSHA256" : "b16a55700d6dd502ad7a19e80c2110d762c7a69892596e876daa6cbb45653b7c",
+      "thumbnailSHA256" : "4fe8d6fd07d8f6c6579ab588dbed406e021e3efc723a15a326cdc748b0cf712a",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Daniel-Libeskind-thumb.hxartpack",
-      "updatedAt" : "2026-11-23T10:09:36Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-23T10:09:36Z",
@@ -959,12 +959,12 @@
       "category" : "Paintings",
       "id" : "Hannah-Del-Kathryn-Barton.png",
       "imageFileExtension" : "png",
-      "imageSHA256" : "f2d0b1d7a8f0b0312c11eeb8fb8eac9e61a6bf7660b38fb62e9c9829cb289a4f",
+      "imageSHA256" : "7ab4070d3fa1d3e03ae029f091b07bfa8723f863f9e72c7e0f854c5e6e113658",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Del-Kathryn-Barton-image.hxartpack",
       "thumbnailFileExtension" : "png",
-      "thumbnailSHA256" : "c9f96442723657f1e4f88f1bcaebccca7bb6a2e3a95b87eaf4d86dbd550baaaa",
+      "thumbnailSHA256" : "f3f269bfcdac39c1cd0066c6e49098e86c2514010bad10a1201a40047f4862f4",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Del-Kathryn-Barton-thumb.hxartpack",
-      "updatedAt" : "2026-11-21T22:40:18Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-23T10:09:36Z",
@@ -973,12 +973,12 @@
       "category" : "Photography",
       "id" : "Hannah-Diane-Arbus.jpg",
       "imageFileExtension" : "jpg",
-      "imageSHA256" : "a0db0689f37d561925cedad1ad410848d67ee18d140f6f35c2c244172d8e962f",
+      "imageSHA256" : "522ff7706f35b3912b62d37525e562d64e14882c2f13ea344de60d7554c87d38",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Diane-Arbus-image.hxartpack",
       "thumbnailFileExtension" : "jpg",
-      "thumbnailSHA256" : "ff241f7cc044bdc9f626fc3e89e81fc90610e06933de9ba9191cd0d9d4d98bdc",
+      "thumbnailSHA256" : "c566268176d6f46c101135623e48c28b39062e0e3d1368b906e9e26c85153c4b",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Diane-Arbus-thumb.hxartpack",
-      "updatedAt" : "2026-11-23T10:09:36Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-18T03:48:42Z",
@@ -1015,12 +1015,12 @@
       "category" : "Paintings",
       "id" : "Hannah-Diego-Velazquez.jpg",
       "imageFileExtension" : "jpg",
-      "imageSHA256" : "472663447638527acb01f84e44d76201aa085698cf916339a7eeecc6eea6d2d3",
+      "imageSHA256" : "d09df1d25e39ea937b1af574760d59bd760a834f720a21dfe51ece4fbf8f91ea",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Diego-Velazquez-image.hxartpack",
       "thumbnailFileExtension" : "jpg",
-      "thumbnailSHA256" : "d6a92d1a5833ab951850c05ed92dd0fbb855dfac0ad5dc3424f98990bd3ff6a5",
+      "thumbnailSHA256" : "40629abcdc5b5eec80370167f126a6fc1e0563cb5c763a3ab6726dd1b20c5e92",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Diego-Velazquez-thumb.hxartpack",
-      "updatedAt" : "2026-11-23T10:09:36Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-19T04:02:36Z",
@@ -1029,12 +1029,12 @@
       "category" : "Paintings",
       "id" : "Hannah-Diego-Velazquez-Las-Meninas.jpg",
       "imageFileExtension" : "jpg",
-      "imageSHA256" : "5347e09c8a5e2398c56623b4f2c5f3f3334dce9a567c55c4342f11d355022c7a",
+      "imageSHA256" : "43500c9242fc70de03e7b45a2fd4134e7b20b39e2b9a8fc665bf4c722a74d0c6",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Diego-Velazquez-Las-Meninas-image.hxartpack",
       "thumbnailFileExtension" : "jpg",
-      "thumbnailSHA256" : "c5330e1fb9654f67f455799904cd27438d10990c9074ff2112a44ee8b4d96a3b",
+      "thumbnailSHA256" : "6d9a1840ebb1b11ff2ee6b8c3f112906b322ffbe6a83ce05c53021ae4b3783d4",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Diego-Velazquez-Las-Meninas-thumb.hxartpack",
-      "updatedAt" : "2026-11-19T04:02:36Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-23T10:09:36Z",
@@ -1043,12 +1043,12 @@
       "category" : "Paintings",
       "id" : "Hannah-Domenikos-Theotokopoulos-El-Greco.jpg",
       "imageFileExtension" : "jpg",
-      "imageSHA256" : "8cd84ec7c7e8de20587d49f3807c6908675216660ae88ee03793b6cb677318cb",
+      "imageSHA256" : "c59e9e4510e20769e9bf742273eb4dd52e1e6b2f903bf8707a97ffd8d4db906f",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Domenikos-Theotokopoulos-El-Greco-image.hxartpack",
       "thumbnailFileExtension" : "jpg",
-      "thumbnailSHA256" : "8ef6ac7957dc55dd2ac8b1d86b4f9a997424a6987273f90a75d0249cf516a6d5",
+      "thumbnailSHA256" : "a33775ef9b53a4a23a48605794932a14be3ce5637dd5cb2362737ef6235d8039",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Domenikos-Theotokopoulos-El-Greco-thumb.hxartpack",
-      "updatedAt" : "2026-11-23T10:09:36Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-23T10:09:36Z",
@@ -1057,12 +1057,12 @@
       "category" : "Paintings",
       "id" : "Hannah-Donald-Friend.jpg",
       "imageFileExtension" : "jpg",
-      "imageSHA256" : "4c2a6dec7accb86f59bf6eaf935ffbfebaf7015213a10aabdc3aa52d6bb1600b",
+      "imageSHA256" : "820ca580b4b4cd8d7fa46e36625aa6e8eada37abecdddaab911c86ffa8fb7ab3",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Donald-Friend-image.hxartpack",
       "thumbnailFileExtension" : "jpg",
-      "thumbnailSHA256" : "5b8579ca937e1a124d3bffa8e81e6332ab666e7db4c29e1eff429ebf362aa862",
+      "thumbnailSHA256" : "b1fafaba039fa4020e55b98e34da5287d3ad0432484911fcad5e307731ad8725",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Donald-Friend-thumb.hxartpack",
-      "updatedAt" : "2026-11-23T10:09:36Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-23T10:09:36Z",
@@ -1071,12 +1071,12 @@
       "category" : "Photography",
       "id" : "Hannah-Dorothea-Lange.jpg",
       "imageFileExtension" : "jpg",
-      "imageSHA256" : "9fc81f96f3666095e0726bab2c9252ed9306205c9d9db5d09cee2231f3821162",
+      "imageSHA256" : "dff78a0ae2456d8393fc5dbe98e3989f258f064df034a24a067ef7a9ba093e78",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Dorothea-Lange-image.hxartpack",
       "thumbnailFileExtension" : "jpg",
-      "thumbnailSHA256" : "39c00cb2b73f1c5f8b6ac1d9a1f4c6fe6e16d72ac2f3dca345d869ae18158137",
+      "thumbnailSHA256" : "da11476070f75d7d5bfb91efe993919e49b7230332b79a2dec0263df1548b0b5",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Dorothea-Lange-thumb.hxartpack",
-      "updatedAt" : "2026-11-23T10:09:36Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-23T10:09:36Z",
@@ -1085,12 +1085,12 @@
       "category" : "Paintings",
       "id" : "Hannah-Dorothea-Tanning.jpg",
       "imageFileExtension" : "jpg",
-      "imageSHA256" : "2f9d8048bf43e805dc28dc58611c1cfa447fda168bd30d73fb7174a775c1203c",
+      "imageSHA256" : "bc34c9dc234c124b90b1e8e32b97f4c58729399e7168f82cd8f723a46e4a934d",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Dorothea-Tanning-image.hxartpack",
       "thumbnailFileExtension" : "jpg",
-      "thumbnailSHA256" : "40f3455c5ec0e50f475175b0a8332488cb6970e760659366c2d5c12886c257ea",
+      "thumbnailSHA256" : "6946687c7fd8274bbe973efa64022de5746f7a8ef32ab612420fc02bd2b2d064",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Dorothea-Tanning-thumb.hxartpack",
-      "updatedAt" : "2026-11-23T10:09:36Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-23T10:09:36Z",
@@ -1099,12 +1099,12 @@
       "category" : "Paintings",
       "id" : "Hannah-Edgar-Degas.jpg",
       "imageFileExtension" : "jpg",
-      "imageSHA256" : "97186568dc3ec6fb01860bd48e2633bd525942114a037ffb54c5a6f7b0b9bd01",
+      "imageSHA256" : "204c86a41e96e1b26c8bb4340a1e28d751fc8fe5e0d20ee354c5751d96ecee38",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Edgar-Degas-image.hxartpack",
       "thumbnailFileExtension" : "jpg",
-      "thumbnailSHA256" : "5d7d71a78d667a083f74437e2e5530f7db3251e48b022dc97b3d8d07f245c178",
+      "thumbnailSHA256" : "83b3d3b14555355ba87a44174607833ad7a045aa5b4b2776b84fd0bb2be9a53b",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Edgar-Degas-thumb.hxartpack",
-      "updatedAt" : "2026-11-23T10:09:36Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-23T10:09:36Z",
@@ -1113,12 +1113,12 @@
       "category" : "Sculpture",
       "id" : "Hannah-Eduardo-Paolozzi.jpg",
       "imageFileExtension" : "jpg",
-      "imageSHA256" : "6429142ef225c1c216c27846e568ca6400dc8a91e3b3fd76decf0f2e7d3bd1b4",
+      "imageSHA256" : "0805a8e382ae15ff488f7d3c876683f31be986625da4f2ff8830a6355e0e0719",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Eduardo-Paolozzi-image.hxartpack",
       "thumbnailFileExtension" : "jpg",
-      "thumbnailSHA256" : "0e785088d4d7716471b20d04207020dafa245a03ca853e448c79950b9de719fe",
+      "thumbnailSHA256" : "b7cd13eb84b32887c1449026e78ad3105881dd6a357bf1f595a6c4f2a99dbfa4",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Eduardo-Paolozzi-thumb.hxartpack",
-      "updatedAt" : "2026-11-23T10:09:36Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-23T10:09:36Z",
@@ -1127,12 +1127,12 @@
       "category" : "Paintings",
       "id" : "Hannah-Edvard-Munch-The-Scream.jpg",
       "imageFileExtension" : "jpg",
-      "imageSHA256" : "3dbc349c09a3a13d3af6b6216c0e0e869c86df9bde6901a12d4e0e7f51d64319",
+      "imageSHA256" : "ef4a275c53f376baab388d979d18618c8244fd59478f2d2d671266d6ff183f6e",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Edvard-Munch-The-Scream-image.hxartpack",
       "thumbnailFileExtension" : "jpg",
-      "thumbnailSHA256" : "d675ea9984f86ea13b1b74a7549fc2d7aac32413b26749185390aab8b5354810",
+      "thumbnailSHA256" : "e0fb9883d737a559d152b210a03b9829535aa637fe18e2eebfd8ab742abf659e",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Edvard-Munch-The-Scream-thumb.hxartpack",
-      "updatedAt" : "2026-11-23T10:09:36Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-23T10:09:36Z",
@@ -1141,12 +1141,12 @@
       "category" : "Paintings",
       "id" : "Hannah-Edward-Burra.jpg",
       "imageFileExtension" : "jpg",
-      "imageSHA256" : "83e1d32566a3c8d33c19738fcf8c9c069a3034e93a1ea8bc0731a62e45a0880d",
+      "imageSHA256" : "3f7c7d606b5734c0d54146ac2227fa0d5c74bb78ebe8790a548b867c8c758fa4",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Edward-Burra-image.hxartpack",
       "thumbnailFileExtension" : "jpg",
-      "thumbnailSHA256" : "fe2b5f9e368df4c57f60e8fd8e36dcd2f5a3c21b3e5f5c42454b62d0bf9254f3",
+      "thumbnailSHA256" : "eac6a34d4ce3f05e4e7e13aef98f276ced65afa96d4300d21aed752c1bef7c10",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Edward-Burra-thumb.hxartpack",
-      "updatedAt" : "2026-11-23T10:09:36Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-23T10:09:36Z",
@@ -1155,12 +1155,12 @@
       "category" : "Paintings",
       "id" : "Hannah-Edward-Hopper.jpg",
       "imageFileExtension" : "jpg",
-      "imageSHA256" : "a2759dd0ca62e079ef39af7c26d0f6253c63c516b58f6b3c1d92a72a8aeff889",
+      "imageSHA256" : "824f8c57b35b878b53dae21f878c5cb2d37c84f4945281aa5e4f19892bcd506b",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Edward-Hopper-image.hxartpack",
       "thumbnailFileExtension" : "jpg",
-      "thumbnailSHA256" : "297f13ef603812ca80be1b44074cddd7867a32c031fb271455c0c99d6f1060bc",
+      "thumbnailSHA256" : "680e6d0a75ecac9906a5d5137e6b911b5bd53ab3e8306e7795fdf19fa4aa35b3",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Edward-Hopper-thumb.hxartpack",
-      "updatedAt" : "2026-11-23T10:09:36Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-23T10:09:36Z",
@@ -1169,12 +1169,12 @@
       "category" : "Paintings",
       "id" : "Hannah-Egon-Schiele-1910-14.jpg",
       "imageFileExtension" : "jpg",
-      "imageSHA256" : "d1e656ad06db1ead16c021f3ec95e318bcfd4b4e81f9fb599ad760479a5e98c4",
+      "imageSHA256" : "91060bfa46b2f0b9231ec37a8c7ccc7fb526825f6a0bd90f7c281235408eeb1b",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Egon-Schiele-1910-14-image.hxartpack",
       "thumbnailFileExtension" : "jpg",
-      "thumbnailSHA256" : "de95ad92abbd55247d9559de6681cc9786c05c22b009a50eee2f3037027905c6",
+      "thumbnailSHA256" : "58c085c36b37a618bf8665b2075deb0dfb9db034c11a6e5a3d85510ba86f2952",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Egon-Schiele-1910-14-thumb.hxartpack",
-      "updatedAt" : "2026-11-23T10:09:36Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-19T04:02:36Z",
@@ -1183,12 +1183,12 @@
       "category" : "Paintings",
       "id" : "Hannah-Egon-Schiele-Early-Decorative.jpg",
       "imageFileExtension" : "jpg",
-      "imageSHA256" : "5801812b025002fb761cd5392cc151ca5d8e68ef4183b97d8cd48a3f1064cfa2",
+      "imageSHA256" : "f2b1f489565848687f71e76b34ee07f1b513ba966f9cb3491256d4a4f00db9fd",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Egon-Schiele-Early-Decorative-image.hxartpack",
       "thumbnailFileExtension" : "jpg",
-      "thumbnailSHA256" : "bc0473f96f83039e964d84109f2eccaf935ea1e7e95537bd1fb3da7566cb3c06",
+      "thumbnailSHA256" : "1de73df9b1e49d201a642462343b1d16dbeaa1c87ce7a69bbfc924fb1edb6be8",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Egon-Schiele-Early-Decorative-thumb.hxartpack",
-      "updatedAt" : "2026-11-19T04:02:36Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-19T04:02:36Z",
@@ -1197,12 +1197,12 @@
       "category" : "Paintings",
       "id" : "Hannah-Egon-Schiele-Late-Mature.jpg",
       "imageFileExtension" : "jpg",
-      "imageSHA256" : "82edbf9a07e5b4df5ca9cf2f4e82ef7763fd5bd20409c1d07ce3f1da55c4989a",
+      "imageSHA256" : "595c2ecf44dc86c2da17afda731d5222f50b36501a7c76257374835a871d3561",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Egon-Schiele-Late-Mature-image.hxartpack",
       "thumbnailFileExtension" : "jpg",
-      "thumbnailSHA256" : "38bcd22b448dd67c5250f85223d82b9f713a3e41444d15ab0ad90ed81617c33a",
+      "thumbnailSHA256" : "d759bbe689faba1366a9aaa6723ce2decdcffb9c2a80bcf5bc803522ba50b443",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Egon-Schiele-Late-Mature-thumb.hxartpack",
-      "updatedAt" : "2026-11-19T04:02:36Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-23T10:09:36Z",
@@ -1211,12 +1211,12 @@
       "category" : "Paintings",
       "id" : "Hannah-Elizabeth-Peyton.jpg",
       "imageFileExtension" : "jpg",
-      "imageSHA256" : "acf22bcbca3f94e37c3dc65f627087cec914e1ea8c2a24c0b66bad185401e441",
+      "imageSHA256" : "640be7b0c1dc34c5d48b10e955be79a153faf95a28db6cf3a2cbcd06e7259082",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Elizabeth-Peyton-image.hxartpack",
       "thumbnailFileExtension" : "jpg",
-      "thumbnailSHA256" : "3d8a6eaba4d2eaa993fc46b5e786c4819f6e90475aae838d8d5dfa6b8dca5f32",
+      "thumbnailSHA256" : "7d5e1094a6469ef5789e142deafec066252ed039a24f5501443620ce63ffae0c",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Elizabeth-Peyton-thumb.hxartpack",
-      "updatedAt" : "2026-11-23T10:09:36Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-23T10:09:36Z",
@@ -1225,12 +1225,12 @@
       "category" : "Fashion",
       "id" : "Hannah-Elsa-Schiaparelli.jpg",
       "imageFileExtension" : "jpg",
-      "imageSHA256" : "729e88785db0b9862b3e31e52d5e51b64679bf30a4c03b0016bb85b8682d8093",
+      "imageSHA256" : "df06fa3ee7f5d463e71b61e88b26205023eb1241c7f197b0626e867f2d959d9f",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Elsa-Schiaparelli-image.hxartpack",
       "thumbnailFileExtension" : "jpg",
-      "thumbnailSHA256" : "2ca2c380b7f80bd50cf00964311c8b0543e3749ba50478250f24143d0e256020",
+      "thumbnailSHA256" : "e8f07817192ce9052697b31ab1f497f67a4bd9c5a11839c9388c47ccac7b2aeb",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Elsa-Schiaparelli-thumb.hxartpack",
-      "updatedAt" : "2026-11-23T10:09:36Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-19T04:02:36Z",
@@ -1239,12 +1239,12 @@
       "category" : "Paintings",
       "id" : "Hannah-Emanuel-Leutze-Washington-Crossing-the-Delaware.jpg",
       "imageFileExtension" : "jpg",
-      "imageSHA256" : "23402ab193585ecc63bc2dce6667518dc51b73ce862b37a602e47f73210201b4",
+      "imageSHA256" : "ee19e7f797c3178feab7aecb8b16f3b9c1452d32993fd14907a8298b3a8d8223",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Emanuel-Leutze-Washington-Crossing-the-Delaware-image.hxartpack",
       "thumbnailFileExtension" : "jpg",
-      "thumbnailSHA256" : "d6c247d976ab1d33d0b1869ee86c964268a66b9f0bd5805c9e26092a886a9184",
+      "thumbnailSHA256" : "d534eb82c13c054c6d94e1e4dd9a51d11282efae47d20dab1a30d34d5f1a1432",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Emanuel-Leutze-Washington-Crossing-the-Delaware-thumb.hxartpack",
-      "updatedAt" : "2026-11-19T04:02:36Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-19T04:02:36Z",
@@ -1253,12 +1253,12 @@
       "category" : "Paintings",
       "id" : "Hannah-Eugene-Delacroix-Liberty-Leading-the-People.jpg",
       "imageFileExtension" : "jpg",
-      "imageSHA256" : "f8e11f768c9416877900060f778148c895e99c1f69900ed5160b138b1df0f6ae",
+      "imageSHA256" : "91ab21b44d6fb63af021132a935c0d4587225e104a16fd0d3995a66c4f1af7b4",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Eugene-Delacroix-Liberty-Leading-the-People-image.hxartpack",
       "thumbnailFileExtension" : "jpg",
-      "thumbnailSHA256" : "446744a25579b0dc4688da33be216abf15de965e0739af66f12817e1af6d76c3",
+      "thumbnailSHA256" : "4dd093e20c3e38cacda773e57e4ed5c43eeebad6325dbd133cdfb5bee1e015b1",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Eugene-Delacroix-Liberty-Leading-the-People-thumb.hxartpack",
-      "updatedAt" : "2026-11-19T04:02:36Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-23T10:09:36Z",
@@ -1267,12 +1267,12 @@
       "category" : "Theatre",
       "id" : "Hannah-Evita.png",
       "imageFileExtension" : "png",
-      "imageSHA256" : "adb187f8e0f9f18a3d52b13c6de263cfe54b082958dbc163e4b9c61ffb65d1a8",
+      "imageSHA256" : "3105b29af74f33dcbc1144fb00b8bc71e419a66b5e636c724a7963cc2898d039",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Evita-image.hxartpack",
       "thumbnailFileExtension" : "png",
-      "thumbnailSHA256" : "7a06b64969e737c491c74249211db6910d0fa86c9c6c8cb2774f3b84f483eb55",
+      "thumbnailSHA256" : "fd71b1da7e5607b6edd97360ddaa3be2f49796c73b24aad8d93bef93ddc7b9f6",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Evita-thumb.hxartpack",
-      "updatedAt" : "2026-11-23T10:09:36Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-23T10:09:36Z",
@@ -1281,12 +1281,12 @@
       "category" : "Paintings",
       "id" : "Hannah-Fernand-Leger.jpg",
       "imageFileExtension" : "jpg",
-      "imageSHA256" : "62d74a359b57f298fa15ad7d2bc067d4cedca0364f6b66c960355ccfc6665cce",
+      "imageSHA256" : "35de5af08a7690bd1d73318460c685404a2ca464eabe2bc1e67bf04d3ee43986",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Fernand-Leger-image.hxartpack",
       "thumbnailFileExtension" : "jpg",
-      "thumbnailSHA256" : "938e6317bfc48efe413be3e0c9653bbdfe43364aeb522c81ad2f2c1e8019d53e",
+      "thumbnailSHA256" : "caf3a1906c1559b622a9936fd5a95bb4353d9f0a09133ddafff32f856aed636d",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Fernand-Leger-thumb.hxartpack",
-      "updatedAt" : "2026-11-23T10:09:36Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-23T10:09:36Z",
@@ -1295,12 +1295,12 @@
       "category" : "Theatre",
       "id" : "Hannah-Fiddler-on-the-Roof.png",
       "imageFileExtension" : "png",
-      "imageSHA256" : "291c4554a31d65d17c95e2c6d4617d6e056941887f7f0a32f700308ed59e52a1",
+      "imageSHA256" : "5f693f021551ba70d018394c69369251fcd51d59d54420a9ef6af1abc53d1582",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Fiddler-on-the-Roof-image.hxartpack",
       "thumbnailFileExtension" : "png",
-      "thumbnailSHA256" : "837388403bb5f9c5537f82416337dd3c58df1fd66adf3777b4467f9d17fcfad1",
+      "thumbnailSHA256" : "721a9dbfae24f2233a10dca5dcb425ceda196e52009e8cdce79eaf6070856da0",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Fiddler-on-the-Roof-thumb.hxartpack",
-      "updatedAt" : "2026-11-23T10:09:36Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-23T08:31:07Z",
@@ -1323,12 +1323,12 @@
       "category" : "Paintings",
       "id" : "Hannah-Francis-Bacon.jpg",
       "imageFileExtension" : "jpg",
-      "imageSHA256" : "d8c7201c36f05c4077604a56bc0f4ba5a671d8c43178b4c5005e541612f9e5d3",
+      "imageSHA256" : "e46b0138f4884b2560e6878790131dd7f8f9bb8f4542f62610e87022c111fca3",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Francis-Bacon-image.hxartpack",
       "thumbnailFileExtension" : "jpg",
-      "thumbnailSHA256" : "b0e3168683ce771c5afd554cce6fb319f586acd32ff22798d8161bc90b68082a",
+      "thumbnailSHA256" : "3481eda8a897cbd6af453232db6352abca4f81e1926f13e8460a34091e70702f",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Francis-Bacon-thumb.hxartpack",
-      "updatedAt" : "2026-11-23T10:09:36Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-19T04:02:36Z",
@@ -1337,12 +1337,12 @@
       "category" : "Paintings",
       "id" : "Hannah-Francisco-Goya-Black-Paintings.jpg",
       "imageFileExtension" : "jpg",
-      "imageSHA256" : "05920653920fd0c5f44827a9366f99147bb79fba11c31a8447a026a287e81f4d",
+      "imageSHA256" : "24bc7052c681e6fbc4939302f4c803ebddca248b9ad3a3491ee0eda43057664f",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Francisco-Goya-Black-Paintings-image.hxartpack",
       "thumbnailFileExtension" : "jpg",
-      "thumbnailSHA256" : "7f2ab2d3e51395f31c966a08ed1f91d4bc8b7c1ed6e238b1c756a662ae6a9b38",
+      "thumbnailSHA256" : "50130946893bd323912fd4bfca643be2defeb42ab2bb786c31a8f0b1ae09bba8",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Francisco-Goya-Black-Paintings-thumb.hxartpack",
-      "updatedAt" : "2026-11-19T04:02:36Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-23T10:09:36Z",
@@ -1365,12 +1365,12 @@
       "category" : "Architecture",
       "id" : "Hannah-Frank-Gehry.jpg",
       "imageFileExtension" : "jpg",
-      "imageSHA256" : "5d8a4bd8a6d0fed75bc4eb7cd27899b440c1a06fd7533d3bab41f42fcda4c058",
+      "imageSHA256" : "bc7597dd69763ed969faabc7330e2ba0aa30ef2ede1f33573ba8a64bde1dde1e",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Frank-Gehry-image.hxartpack",
       "thumbnailFileExtension" : "jpg",
-      "thumbnailSHA256" : "6511c33dbc5939c42f2bce6da8c3a58102758b92a0769b3216f244772712cb25",
+      "thumbnailSHA256" : "1819cbeb135e23634894a68d361fbb8029c5681c909f4318f975cb8c39233d7d",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Frank-Gehry-thumb.hxartpack",
-      "updatedAt" : "2026-11-23T10:09:36Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-23T10:09:36Z",
@@ -1379,12 +1379,12 @@
       "category" : "Architecture",
       "id" : "Hannah-Frank-Lloyd-Wright.jpg",
       "imageFileExtension" : "jpg",
-      "imageSHA256" : "17cebc8f41e1966166cb9c9252b4f5656aa46b174719980891be197a0bf9bb50",
+      "imageSHA256" : "4aeadc80b45334aec33cc515ddfd235672245d474e9880561d20903bdb33931f",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Frank-Lloyd-Wright-image.hxartpack",
       "thumbnailFileExtension" : "jpg",
-      "thumbnailSHA256" : "a0cf90964709537cfeaf558857cc8b56fa03592d05940e230bdc929185dfcc57",
+      "thumbnailSHA256" : "abac7a8dc415350c6e7c65a0c8edc21b311f248cc0c2e3d41d22ccbab72d61fa",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Frank-Lloyd-Wright-thumb.hxartpack",
-      "updatedAt" : "2026-11-23T10:09:36Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-23T10:09:36Z",
@@ -1393,12 +1393,12 @@
       "category" : "Paintings",
       "id" : "Hannah-Frans-Hals.jpg",
       "imageFileExtension" : "jpg",
-      "imageSHA256" : "720c444e8f3e628f681c82f972cd12f18184043ff6f875968848e461c5003b98",
+      "imageSHA256" : "029f89a6804ac160d3b0c60900d021a158a59208c075bc5d69beacbabb0f3f2c",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Frans-Hals-image.hxartpack",
       "thumbnailFileExtension" : "jpg",
-      "thumbnailSHA256" : "343a274d856e6e9b4f3930479e7c2839aa51ce746b906909520b0fafef24ee2b",
+      "thumbnailSHA256" : "091175a1803cdb73c8d8de90743b0e594b20ec9def0065b4d88e536f2639725c",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Frans-Hals-thumb.hxartpack",
-      "updatedAt" : "2026-11-23T10:09:36Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-23T10:09:36Z",
@@ -1407,12 +1407,12 @@
       "category" : "Paintings",
       "id" : "Hannah-Frederick-McCubbin.jpg",
       "imageFileExtension" : "jpg",
-      "imageSHA256" : "0a79b780c74d65979b1ebf3080f8c637a0327c0bab89419d1a65243d461eaff9",
+      "imageSHA256" : "e655763d7ebf83380baec117dbfafc998fb95b4a9ee0582b2620f8cf3214f59c",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Frederick-McCubbin-image.hxartpack",
       "thumbnailFileExtension" : "jpg",
-      "thumbnailSHA256" : "c8f159cf3c353e62165de2ba65f44b325a05a99398c754fc28951f901af07573",
+      "thumbnailSHA256" : "51ccce4cb187ba4ce47a9f4f4382d5d5567cf98e1ed41053686c475c80fa9bc8",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Frederick-McCubbin-thumb.hxartpack",
-      "updatedAt" : "2026-11-23T10:09:36Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-23T10:09:36Z",
@@ -1421,12 +1421,12 @@
       "category" : "Paintings",
       "id" : "Hannah-Frida-Kahlo.jpg",
       "imageFileExtension" : "jpg",
-      "imageSHA256" : "3089914519fd35780c08cdb2522613c5ce6e159cae67e5089533f44d7f63ed3b",
+      "imageSHA256" : "2bf7bc2a7f40e166086fe63cb03433d61e3c8e8ae40c75fba12c66e67d44aa9e",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Frida-Kahlo-image.hxartpack",
       "thumbnailFileExtension" : "jpg",
-      "thumbnailSHA256" : "5628add0c1831341d29f4cf5006ea23a5f1d362f31d986c7918c0a2e5b70752b",
+      "thumbnailSHA256" : "394e5f28eb383263a5b603e9ba0febeb561e8c3e94031966e23a4b2853a0c5db",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Frida-Kahlo-thumb.hxartpack",
-      "updatedAt" : "2026-11-23T10:09:36Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-23T10:09:36Z",
@@ -1435,12 +1435,12 @@
       "category" : "Sculpture",
       "id" : "Hannah-Frederic-Auguste-Bartholdi.jpg",
       "imageFileExtension" : "jpg",
-      "imageSHA256" : "9358d9cdc2b3677fbb00e867d08d3c3d2f6602936a3689a6ae80c3b3fa376f99",
+      "imageSHA256" : "5d9a496a7fbc9dc13c7a0f9870e1346e542dae341393d00ac5736ee4fb352909",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Frederic-Auguste-Bartholdi-image.hxartpack",
       "thumbnailFileExtension" : "jpg",
-      "thumbnailSHA256" : "693fd654a4870e5640bd0c21fa569226b14ed83176f195e6e343fa01338e2f6a",
+      "thumbnailSHA256" : "67c81e71ba86c1c892272162ecde3df9c945f409ccb131cb30f0202a42eb0151",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Frederic-Auguste-Bartholdi-thumb.hxartpack",
-      "updatedAt" : "2026-11-23T10:09:36Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-23T08:31:07Z",
@@ -1477,12 +1477,12 @@
       "category" : "Paintings",
       "id" : "Hannah-Georg-Baselitz.jpg",
       "imageFileExtension" : "jpg",
-      "imageSHA256" : "c3469fd119ff26071176b7943ae34c761e0643844dba76bbe46b89d4bceb8e8b",
+      "imageSHA256" : "5ecc657575a1e07565af78b85be8ff56b5e5e81bbca8b9234f708621304cf25e",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Georg-Baselitz-image.hxartpack",
       "thumbnailFileExtension" : "jpg",
-      "thumbnailSHA256" : "1b7f51cf63d60beb31578c45dcab7768688065208527229b7b3c138cfd2bc5b3",
+      "thumbnailSHA256" : "ea27534313c38f7bbb16cb045b04e427e320ec202551750797b59044af94aa28",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Georg-Baselitz-thumb.hxartpack",
-      "updatedAt" : "2026-11-23T10:09:36Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-23T10:09:36Z",
@@ -1505,12 +1505,12 @@
       "category" : "Paintings",
       "id" : "Hannah-Georges-Braque.jpg",
       "imageFileExtension" : "jpg",
-      "imageSHA256" : "b4eabedc24234aa83b16f2aec80131d9eb6ade7a0f6f2f712eccce8dccf3bddf",
+      "imageSHA256" : "9cdb2c5566cfa7100e49eaa021e2dab363c8dd7f49cb862acdfa13cf55fea38d",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Georges-Braque-image.hxartpack",
       "thumbnailFileExtension" : "jpg",
-      "thumbnailSHA256" : "34338f50a25645848dfaa019eca205b7ec4aa63f0c44a905fd46df8b9562e238",
+      "thumbnailSHA256" : "de969fbdb4ad9102048d11d42ba0fdb80df7e08cc0e3acab08133a09d62aa488",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Georges-Braque-thumb.hxartpack",
-      "updatedAt" : "2026-11-23T10:09:36Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-23T10:09:36Z",
@@ -1533,12 +1533,12 @@
       "category" : "Paintings",
       "id" : "Hannah-Georgia-OKeeffe.jpg",
       "imageFileExtension" : "jpg",
-      "imageSHA256" : "32e3e8ffdfe6f039b37b09c204535604eedd6685aeebba58e8956739858bc8d5",
+      "imageSHA256" : "e6d74bc61ea0db1b42555073d4e860e02781b37225b8a236eca5d43f0ab83995",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Georgia-OKeeffe-image.hxartpack",
       "thumbnailFileExtension" : "jpg",
-      "thumbnailSHA256" : "cd945480abfa5e585653957faada7ea35d2de1dd69e6b59205156ab432e0e3f2",
+      "thumbnailSHA256" : "3fe80c2cedfa05e382711be5b369fbff139992d3cf4fbedb5c7c724853cf3b98",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Georgia-OKeeffe-thumb.hxartpack",
-      "updatedAt" : "2026-11-23T10:09:36Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-23T10:09:36Z",
@@ -1561,12 +1561,12 @@
       "category" : "Paintings",
       "id" : "Hannah-Gerhard-Richter.jpg",
       "imageFileExtension" : "jpg",
-      "imageSHA256" : "fea839f180a380f797c6be909d8b6eb8f36d4302dc556d997ebd0cacdbb88193",
+      "imageSHA256" : "900810fa484c9846c0243e5cb4de630066c16aad58088ed301693326779f214b",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Gerhard-Richter-image.hxartpack",
       "thumbnailFileExtension" : "jpg",
-      "thumbnailSHA256" : "2c3a59d5e994b6ac655bed3613483b62ed6cca2e27b3de6703f52e901af3384e",
+      "thumbnailSHA256" : "1ee3eded90db20b6429fa7d0145e204851d058aab62beeaf1722143e798224f1",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Gerhard-Richter-thumb.hxartpack",
-      "updatedAt" : "2026-11-23T10:09:36Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-23T10:09:36Z",
@@ -1603,12 +1603,12 @@
       "category" : "Architecture",
       "id" : "Hannah-Glenn-Murcutt.jpg",
       "imageFileExtension" : "jpg",
-      "imageSHA256" : "3c5bba92b1b1a40863579925be3ec38fdc1b69c39b352e478f67bf7ef9a4b04c",
+      "imageSHA256" : "0fbd2eeadb8ff04f3ea4fd48e15d6f6d19f39d41fe19db9ec1289e8b2fce731c",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Glenn-Murcutt-image.hxartpack",
       "thumbnailFileExtension" : "jpg",
-      "thumbnailSHA256" : "f49f2dac1042ae729f8e0270d06693312467679e7fe99c0f3ad6ae7e2ae2b48c",
+      "thumbnailSHA256" : "09ac7c942ea4a227774714b79434a39fd009efb3cbf495f1d5f6b76a7af3c407",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Glenn-Murcutt-thumb.hxartpack",
-      "updatedAt" : "2026-11-23T10:09:36Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-23T10:09:36Z",
@@ -1617,12 +1617,12 @@
       "category" : "Photography",
       "id" : "Hannah-Graciela-Iturbide.jpg",
       "imageFileExtension" : "jpg",
-      "imageSHA256" : "8b634ccad8f49685e981ac41e7d983d8a237bfda7f95edf90897c4055b7ae306",
+      "imageSHA256" : "f2af44432b424de27c92596e8cdf875cb4a6e27009ebf16b242af9901a52b275",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Graciela-Iturbide-image.hxartpack",
       "thumbnailFileExtension" : "jpg",
-      "thumbnailSHA256" : "c07ce60500fe5f489b8264144157310ff2d3b7adb75586fdc0608a73e2cecaeb",
+      "thumbnailSHA256" : "f053108a99c981287a8059be56032fe12d62b0ce1c6ab1df6076fc8ae04351a8",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Graciela-Iturbide-thumb.hxartpack",
-      "updatedAt" : "2026-11-23T10:09:36Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-23T10:09:36Z",
@@ -1631,12 +1631,12 @@
       "category" : "Paintings",
       "id" : "Hannah-Grant-Wood.jpg",
       "imageFileExtension" : "jpg",
-      "imageSHA256" : "d10928b75f176b46d42fd9f87a68b0e6f0aee51e7e2b979e32eb1e52b6ea266c",
+      "imageSHA256" : "33dfd4d7d0a9111c318b3ec902aea49506ac52ec3fcd20ab1de0403f4a7594a9",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Grant-Wood-image.hxartpack",
       "thumbnailFileExtension" : "jpg",
-      "thumbnailSHA256" : "84cb95ef5cea44bc4f1708c09a13f8069dbcaca0e14fc7f8c561f44534241a74",
+      "thumbnailSHA256" : "8d66b6eec1d64bd484b5bf70eecb9c947b58fe2f7aa6b95e478ec74a51894b44",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Grant-Wood-thumb.hxartpack",
-      "updatedAt" : "2026-11-23T10:09:36Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-19T04:02:36Z",
@@ -1645,12 +1645,12 @@
       "category" : "Paintings",
       "id" : "Hannah-Gustav-Klimt-Early-Academic.jpg",
       "imageFileExtension" : "jpg",
-      "imageSHA256" : "432807e75517511282ecfcf00e2d8f526901fdef6c082f74351942a5c599a042",
+      "imageSHA256" : "15314b15d2305415f00f65ac9310616409344cf4d8d594c0d55da9739cd5eb00",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Gustav-Klimt-Early-Academic-image.hxartpack",
       "thumbnailFileExtension" : "jpg",
-      "thumbnailSHA256" : "95fca7ae1fce9528b957860a5ad4fe266f6b80ed3edeca1c6fc06af20f876be8",
+      "thumbnailSHA256" : "f265e8c8c1d7eb8313b238fad73d368867fedfa82c0f6c60b91abb853c19d5ff",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Gustav-Klimt-Early-Academic-thumb.hxartpack",
-      "updatedAt" : "2026-11-19T04:02:36Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-23T10:09:36Z",
@@ -1659,12 +1659,12 @@
       "category" : "Paintings",
       "id" : "Hannah-Gustav-Klimt-Golden-Phase.jpg",
       "imageFileExtension" : "jpg",
-      "imageSHA256" : "549ad2afef6f36d9e33c05a588480a52358dd251d906a5c87d5f50bd7702a123",
+      "imageSHA256" : "0373781ea994da8a2a47b432cef72d6375d4e5bc006fc01e40bbd51ec25a281d",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Gustav-Klimt-Golden-Phase-image.hxartpack",
       "thumbnailFileExtension" : "jpg",
-      "thumbnailSHA256" : "2cc15d7d754d24d331c482c9a2c906165fc2245f141af28b36ba72542ebfaad4",
+      "thumbnailSHA256" : "99e30c5e66f9c2c23fc219b7f752997f69e0deb7adc0f9f3b872d8ac60b9864c",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Gustav-Klimt-Golden-Phase-thumb.hxartpack",
-      "updatedAt" : "2026-11-23T10:09:36Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-23T10:09:36Z",
@@ -1673,12 +1673,12 @@
       "category" : "Paintings",
       "id" : "Hannah-Gustave-Courbet.jpg",
       "imageFileExtension" : "jpg",
-      "imageSHA256" : "ca9430d2bee39a0ecbfc3bb1d35233a5423f7b223ba04a245441ec4f6cc4907e",
+      "imageSHA256" : "53bc75e5be845d5c6f6adab9b22833ffc95282f53c65ffd4cec817b640e6e3f6",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Gustave-Courbet-image.hxartpack",
       "thumbnailFileExtension" : "jpg",
-      "thumbnailSHA256" : "d50711963d6c3b98413110082e4ea3f2e822320189986a2110df80e3465aa2e5",
+      "thumbnailSHA256" : "cde623c112e62fccb2d960cce4cc7fe2c616c51fe3151c60264ac62cf56873e2",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Gustave-Courbet-thumb.hxartpack",
-      "updatedAt" : "2026-11-23T10:09:36Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-23T10:09:36Z",
@@ -1715,12 +1715,12 @@
       "category" : "Brands",
       "id" : "Hannah-KFC.png",
       "imageFileExtension" : "png",
-      "imageSHA256" : "0a384b5bd206edfd85d8325b46f1900890e48983e6c6d3e1a1b3aef4abd092a2",
+      "imageSHA256" : "3be7d50379a909432cc7e88eb2f084b7294a925bde41f1d1b3a81e49418bc321",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-KFC-image.hxartpack",
       "thumbnailFileExtension" : "png",
-      "thumbnailSHA256" : "f669be9d6db539af8617be01f406b9977635eae478d085c5321bbc351c6a8e04",
+      "thumbnailSHA256" : "84609dfab12d3f944f0a247af6cb3897de348cd1fdf53923dea3162b8c06364f",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-KFC-thumb.hxartpack",
-      "updatedAt" : "2026-11-17T21:41:02Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-23T10:09:36Z",
@@ -1729,12 +1729,12 @@
       "category" : "Theatre",
       "id" : "Hannah-Hamilton.png",
       "imageFileExtension" : "png",
-      "imageSHA256" : "7b950dc6b83baee29b5e70f05914d8e2f46e9cc30f51e3873a65a01f971cb447",
+      "imageSHA256" : "118be723075e53684823cf475a548bc17b27d80e7dc7d599714f5237c7bfe6e6",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Hamilton-image.hxartpack",
       "thumbnailFileExtension" : "png",
-      "thumbnailSHA256" : "a7f378909a893ca479396c828ed26c3d7d319adcd4c819e4ae3d1730a941ffd2",
+      "thumbnailSHA256" : "0f193d665310dc3f1001f028748a95f9cebb2f4a580070d6e9fef164fce0adfe",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Hamilton-thumb.hxartpack",
-      "updatedAt" : "2026-11-23T10:09:36Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-23T10:09:36Z",
@@ -1743,12 +1743,12 @@
       "category" : "Paintings",
       "id" : "Hannah-Hannah-Hoch.jpg",
       "imageFileExtension" : "jpg",
-      "imageSHA256" : "f3d90590d72e51b65024d2353fac0aff1c539ef661fab95c09c0b100df151cd8",
+      "imageSHA256" : "04aa2690ca09933ecd6aee3c4749e229c5ca0af0b5ca40ec791249be8b032d5b",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Hannah-Hoch-image.hxartpack",
       "thumbnailFileExtension" : "jpg",
-      "thumbnailSHA256" : "a0498b91ff5dfd3dcb867323b4707cd91376aa17e3fef001e92dc3a5ec4d5454",
+      "thumbnailSHA256" : "0fad4663763b748628b6770cfbff62a372a4341307843730645371df8efaaa03",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Hannah-Hoch-thumb.hxartpack",
-      "updatedAt" : "2026-11-23T10:09:36Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-16T03:13:37Z",
@@ -1771,12 +1771,12 @@
       "category" : "Paintings",
       "id" : "Hannah-Hans-Holbein-the-Younger.jpg",
       "imageFileExtension" : "jpg",
-      "imageSHA256" : "36d2a58bf156535e21f50dae306d001b41fda4b2425e9b67257f43128597fe9f",
+      "imageSHA256" : "7f0604bac43c1d6b37e77e910cf96746505b4f70777df3152c1271674e84c236",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Hans-Holbein-the-Younger-image.hxartpack",
       "thumbnailFileExtension" : "jpg",
-      "thumbnailSHA256" : "ebcdfa492e0f3cd3aeca14be2a52d28d4168c7f8dfc50183a2a639584cfd912f",
+      "thumbnailSHA256" : "1589d560b81431bf401543d96dd257166d4f5c08763d2c0edae60d9cbf63a939",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Hans-Holbein-the-Younger-thumb.hxartpack",
-      "updatedAt" : "2026-11-23T10:09:36Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-23T10:09:36Z",
@@ -1785,12 +1785,12 @@
       "category" : "Architecture",
       "id" : "Hannah-Harry-Seidler.jpg",
       "imageFileExtension" : "jpg",
-      "imageSHA256" : "410befc7ec2d28f484c6f5612ebca92f191768c751ba95682ca2f400ae69d12d",
+      "imageSHA256" : "ac960affe86dbb9678071e287d10db711ec71956aaeb464566c877d5d05baeea",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Harry-Seidler-image.hxartpack",
       "thumbnailFileExtension" : "jpg",
-      "thumbnailSHA256" : "254e6e9795e75b55e55db7a03a588bf05248ff0f8d35f04ed8440d398579611e",
+      "thumbnailSHA256" : "d4b5d042d7f1d1a00cf8a09b5204ec0c06f8165539f4e069efc7ab0763cc872b",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Harry-Seidler-thumb.hxartpack",
-      "updatedAt" : "2026-11-23T10:09:36Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-16T02:20:21Z",
@@ -1813,12 +1813,12 @@
       "category" : "Paintings",
       "id" : "Hannah-Henri-Matisse-Cut-Outs.jpg",
       "imageFileExtension" : "jpg",
-      "imageSHA256" : "f15eaef3714f458e37354db29375fc30b86e29ebab816fc240f6f4ea7cf35e73",
+      "imageSHA256" : "3d52cf3fa23359f9f486a84c3fa69db69c7e2c8f9e7175a1da68d8b9f1799b54",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Henri-Matisse-Cut-Outs-image.hxartpack",
       "thumbnailFileExtension" : "jpg",
-      "thumbnailSHA256" : "65f2cabff7bc1b0b5742c9cad757c5b96d11f3f25e80a6ab185552f390e7813f",
+      "thumbnailSHA256" : "03be2d5de444e4f1744258ce6146dd3b36176415c038a07185de7513c9ab41a5",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Henri-Matisse-Cut-Outs-thumb.hxartpack",
-      "updatedAt" : "2026-11-19T04:02:36Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-19T04:02:36Z",
@@ -1827,12 +1827,12 @@
       "category" : "Paintings",
       "id" : "Hannah-Henri-Matisse-Fauvist.jpg",
       "imageFileExtension" : "jpg",
-      "imageSHA256" : "76db49e872925608799501a9a59fe2339b4049b2f035ce5cb850c0921e5a69c0",
+      "imageSHA256" : "5dd308c1306d4c8ea5b9b0b3ff33a3dcf4584cbb4034af3a2f01a4da27079f54",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Henri-Matisse-Fauvist-image.hxartpack",
       "thumbnailFileExtension" : "jpg",
-      "thumbnailSHA256" : "a97661a30d4b9fdec2214feb5fa1826c357b68639e39075624ee3d9a2c2d5d5a",
+      "thumbnailSHA256" : "34bf19ae20f8e7688fedc7cf3be73473e6097a751ecbc23741ddf90762a71817",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Henri-Matisse-Fauvist-thumb.hxartpack",
-      "updatedAt" : "2026-11-19T04:02:36Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-23T10:09:36Z",
@@ -1841,12 +1841,12 @@
       "category" : "Paintings",
       "id" : "Hannah-Henri-Matisse-Nice-Period.jpg",
       "imageFileExtension" : "jpg",
-      "imageSHA256" : "c16cb3bc3b5a41f3e9573d293416c39e6ebaa42eec6234b33dfdf7c04c6453f5",
+      "imageSHA256" : "ac5f6cc6c2d76f3d79af99b0743fe2978aea10d2131d8276f1dd3e2cffdc1bf3",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Henri-Matisse-Nice-Period-image.hxartpack",
       "thumbnailFileExtension" : "jpg",
-      "thumbnailSHA256" : "6833e711d97cc73ff1f8cc911d6be791f4c61c88dc6811fa7cca71fc27e2cdf9",
+      "thumbnailSHA256" : "e3aaf7e00ddee934bed5e180e45d2b3efaa5d2bd79156bd536286593f5f5d484",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Henri-Matisse-Nice-Period-thumb.hxartpack",
-      "updatedAt" : "2026-11-23T10:09:36Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-23T10:09:36Z",
@@ -1855,12 +1855,12 @@
       "category" : "Paintings",
       "id" : "Hannah-Henri-Rousseau.jpg",
       "imageFileExtension" : "jpg",
-      "imageSHA256" : "69645d273fbe3bac9ba29fc19a97aa95770530bd288633247700c1998f99abb7",
+      "imageSHA256" : "23b0093bbcf1a2320c8ecb05cee9ea0298cfabd035a06cfa72e85a3bee2a5a0f",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Henri-Rousseau-image.hxartpack",
       "thumbnailFileExtension" : "jpg",
-      "thumbnailSHA256" : "0519e15c145af001acd32bf880b5da614a0eb528c2535bf15590dfbbbc5d2fd4",
+      "thumbnailSHA256" : "d4f66b23d86c52ab56b4547996f2f2cce5457b63d6b583a3b72e78215496151b",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Henri-Rousseau-thumb.hxartpack",
-      "updatedAt" : "2026-11-23T10:09:36Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-23T10:09:36Z",
@@ -1869,12 +1869,12 @@
       "category" : "Paintings",
       "id" : "Hannah-Henri-de-Toulouse-Lautrec.jpg",
       "imageFileExtension" : "jpg",
-      "imageSHA256" : "9a3480bdd6f5ca26dd7bf21994c8bfa02c4e1fa0abdcfa43541f29db1f638fdd",
+      "imageSHA256" : "7bd83e2730160fae8faa6dcb44b1c20291cbee1d2be270bbabb3a4c2079776cd",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Henri-de-Toulouse-Lautrec-image.hxartpack",
       "thumbnailFileExtension" : "jpg",
-      "thumbnailSHA256" : "3ae59d0b92b5285c6a03b133e1ac9fc869e8137cf758bc9934beff36bde8eebe",
+      "thumbnailSHA256" : "c17d3ed923e0739f6aa7242321b15381f905e25f872551a3e802d467b7b75e83",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Henri-de-Toulouse-Lautrec-thumb.hxartpack",
-      "updatedAt" : "2026-11-23T10:09:36Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-23T10:09:36Z",
@@ -1883,12 +1883,12 @@
       "category" : "Sculpture",
       "id" : "Hannah-Henry-Moore.jpg",
       "imageFileExtension" : "jpg",
-      "imageSHA256" : "a16996f53a82c15770cc048a4db359d2e573fd7587d778cf07ba653070e3013d",
+      "imageSHA256" : "456536e1b8c7bd6e0f1b87d144f17865ac4a7decffab7c8f68d51ead935de1b4",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Henry-Moore-image.hxartpack",
       "thumbnailFileExtension" : "jpg",
-      "thumbnailSHA256" : "1cb426ed7391a56ee7f89afabb965ecfb137e3a1b300bf569f225199136802c8",
+      "thumbnailSHA256" : "82bf1626341f0f9cd9620e72f9bfda20cf18c9977a9c1806e282326c1cc411d7",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Henry-Moore-thumb.hxartpack",
-      "updatedAt" : "2026-11-23T10:09:36Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-23T10:09:36Z",
@@ -1911,12 +1911,12 @@
       "category" : "Paintings",
       "id" : "Hannah-Hieronymus-Bosch.jpg",
       "imageFileExtension" : "jpg",
-      "imageSHA256" : "62aacb741f7bbbe097ab6a0ddaae84601555eed89e26228394333abafc0fa47a",
+      "imageSHA256" : "118eadd96a6b5a284069d8c6bfaf1bf03405c7162630b1920edfc4a319878471",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Hieronymus-Bosch-image.hxartpack",
       "thumbnailFileExtension" : "jpg",
-      "thumbnailSHA256" : "f57c83d197661e801bccc52fdde80f3121809df91281972dc35e3ef96606d381",
+      "thumbnailSHA256" : "c70c08750050791d3ffc777be9dbc486d3bd35eb701804f502d15442fedced3a",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Hieronymus-Bosch-thumb.hxartpack",
-      "updatedAt" : "2026-11-23T10:09:36Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-23T10:09:36Z",
@@ -1939,12 +1939,12 @@
       "category" : "Architecture",
       "id" : "Hannah-I-M-Pei.jpg",
       "imageFileExtension" : "jpg",
-      "imageSHA256" : "35ff2eefe09a84d4fac55e7680e0cfe69fb1af9b060a9efa8a88d1d2147ddf01",
+      "imageSHA256" : "d6d2d1fcdcc069ce6b7a0071583a51509a8523f58f8d96746069de8c34f1aabe",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-I-M-Pei-image.hxartpack",
       "thumbnailFileExtension" : "jpg",
-      "thumbnailSHA256" : "079d038610026f65da7f60ad55173a7615ece7375c5d15f63a7a3d8d229257e5",
+      "thumbnailSHA256" : "c2f22c21480427f363e58c5dff9557ef5f6142ed810e876602a591599465efcd",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-I-M-Pei-thumb.hxartpack",
-      "updatedAt" : "2026-11-23T10:09:36Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-23T10:09:36Z",
@@ -1953,12 +1953,12 @@
       "category" : "Photography",
       "id" : "Hannah-Irving-Penn.jpg",
       "imageFileExtension" : "jpg",
-      "imageSHA256" : "3ed2024506ca90551b01fda0d60aad67d87d203a88c1999f12d8823c8bc904bb",
+      "imageSHA256" : "7f1cddf93ee1c9fa3406199be2d873726bf42ff0e2d546f7350dae49a0234aa9",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Irving-Penn-image.hxartpack",
       "thumbnailFileExtension" : "jpg",
-      "thumbnailSHA256" : "af05d32302900e7635a0d8e9a076c23651f1bd254dd72a9e5f9e803035aa2aa6",
+      "thumbnailSHA256" : "f7d906672f746c4fa654a0441f0a9a81f4f455dac1a75c3643c5d9a90df1d0d2",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Irving-Penn-thumb.hxartpack",
-      "updatedAt" : "2026-11-23T10:09:36Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-23T10:09:36Z",
@@ -1967,12 +1967,12 @@
       "category" : "Paintings",
       "id" : "Hannah-Isaac-Oliver.jpg",
       "imageFileExtension" : "jpg",
-      "imageSHA256" : "1933e0697b745ae26767d86f2c3dcd127b9788384391387230919a3602723232",
+      "imageSHA256" : "54fa9aef1b646e048d273fc09efb6f7e6dbf2ab1d03c74386d8a25145f62c3cc",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Isaac-Oliver-image.hxartpack",
       "thumbnailFileExtension" : "jpg",
-      "thumbnailSHA256" : "9e3415340b5254c972ceb7961f3e1c58f298b101dcf965ba26283996fac18f9e",
+      "thumbnailSHA256" : "48d3dd22766de6ef9ca75090c62c382816ddd75b61f4ff7b7ea898a4e5517b5b",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Isaac-Oliver-thumb.hxartpack",
-      "updatedAt" : "2026-11-23T10:09:36Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-23T10:09:36Z",
@@ -2009,12 +2009,12 @@
       "category" : "Brands",
       "id" : "Hannah-Jack-Daniels.jpg",
       "imageFileExtension" : "jpg",
-      "imageSHA256" : "8a1fa1efa8039418c279918b984b6a54a47cf9c8000c55c6b30f1f02b6121d24",
+      "imageSHA256" : "02d6806f324c666885475e1208aba516fc3b075df3cd83d56e26bf5a3de51675",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Jack-Daniels-image.hxartpack",
       "thumbnailFileExtension" : "jpg",
-      "thumbnailSHA256" : "2b96b3e25925945d6040f7444135d07fca76ca11fa8c52c8f3c50083d0ff41b6",
+      "thumbnailSHA256" : "36de6ae22fdf0aef9fdcbfd22fbd812b5ab6fc534881102fa99893804727312e",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Jack-Daniels-thumb.hxartpack",
-      "updatedAt" : "2026-11-23T10:09:36Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-19T04:02:36Z",
@@ -2023,12 +2023,12 @@
       "category" : "Paintings",
       "id" : "Hannah-Jacques-Louis-David-Napoleon-Crossing-the-Alps.jpg",
       "imageFileExtension" : "jpg",
-      "imageSHA256" : "f4aca0ab0902685b7832bbbfd92d8a3aff46f54385ac9a0d16e77c77908db1e8",
+      "imageSHA256" : "a98fc52cf2a806d998a742b9a0f0934a21cc1f9bd06c2879eb36130fd4bad02d",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Jacques-Louis-David-Napoleon-Crossing-the-Alps-image.hxartpack",
       "thumbnailFileExtension" : "jpg",
-      "thumbnailSHA256" : "bf9cf592f024b27f0fd5fece702a4aa5ff8fa461153ffddc7b3883310fef36e3",
+      "thumbnailSHA256" : "836f729aea65899d43d1b3b49ded6cfef815ef94c5a749c677c2c15ce861a0ff",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Jacques-Louis-David-Napoleon-Crossing-the-Alps-thumb.hxartpack",
-      "updatedAt" : "2026-11-19T04:02:36Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-23T10:09:36Z",
@@ -2037,12 +2037,12 @@
       "category" : "Paintings",
       "id" : "Hannah-James-Abbott-McNeill-Whistler-Whistlers-Mother.jpg",
       "imageFileExtension" : "jpg",
-      "imageSHA256" : "becfa600ff374f177b3135275d2af0cb1950df5b9ccf562d027a18f649067d51",
+      "imageSHA256" : "a1c52165ae56821ce9b7b92ee559372b6efbec594fbad35d507509eb1bdeb5d9",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-James-Abbott-McNeill-Whistler-Whistlers-Mother-image.hxartpack",
       "thumbnailFileExtension" : "jpg",
-      "thumbnailSHA256" : "2476c270f2fdef564699df1bc182c5c00eb4269d13c70fbde8cbd0b2407bf42a",
+      "thumbnailSHA256" : "40b294b049244613cbb7f795abe53e21ea4e4962d8fd932c942e28914ed90850",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-James-Abbott-McNeill-Whistler-Whistlers-Mother-thumb.hxartpack",
-      "updatedAt" : "2026-11-23T10:09:36Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-23T10:09:36Z",
@@ -2051,12 +2051,12 @@
       "category" : "Paintings",
       "id" : "Hannah-James-Ensor.jpg",
       "imageFileExtension" : "jpg",
-      "imageSHA256" : "e835b1730e86452502479e0841df8f4c71e34308b936ce538804d36fb476da37",
+      "imageSHA256" : "bb57d5ee6f03708ff5f53cf71f961e0ce73750270fb8499b708578e99b691217",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-James-Ensor-image.hxartpack",
       "thumbnailFileExtension" : "jpg",
-      "thumbnailSHA256" : "33a52e4b255b6cbbb33aa4bfd3071c86adab923074c98bba2da051efc0fe232b",
+      "thumbnailSHA256" : "b6e591930bfcb1d2007e25f65df3859828826632dbb23349eea4067a06b5ec87",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-James-Ensor-thumb.hxartpack",
-      "updatedAt" : "2026-11-23T10:09:36Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-23T10:09:36Z",
@@ -2065,12 +2065,12 @@
       "category" : "Immersive & installation",
       "id" : "Hannah-James-Turrell.jpg",
       "imageFileExtension" : "jpg",
-      "imageSHA256" : "aee65195ae104d032591c4fb89db1f6bdfd3dc76f38f3f2cbe51a40f34662949",
+      "imageSHA256" : "d7f21b4795e3dcf1e6d02db00cd9885326c198201fd04bf7c0f75390c5416d07",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-James-Turrell-image.hxartpack",
       "thumbnailFileExtension" : "jpg",
-      "thumbnailSHA256" : "b824d163ead1583d6fc4f0d71f1a2b3e11c80fb2b367d04a8a237a1d5a00818f",
+      "thumbnailSHA256" : "6fa5ca790ccb3ff7c4482ea51f92ffef1f64c2417c472aa308391b573616ddc1",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-James-Turrell-thumb.hxartpack",
-      "updatedAt" : "2026-11-23T10:09:36Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-23T10:09:36Z",
@@ -2079,12 +2079,12 @@
       "category" : "Paintings",
       "id" : "Hannah-Jan-van-Eyck.jpg",
       "imageFileExtension" : "jpg",
-      "imageSHA256" : "2181cbcfded4904f5d24f277c61c428b297d4c762c377dd22b6e88c4c36ec065",
+      "imageSHA256" : "9ca98563be34193b46afdb93dfd014fbe610ce08867de09fae614befa24f6e59",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Jan-van-Eyck-image.hxartpack",
       "thumbnailFileExtension" : "jpg",
-      "thumbnailSHA256" : "86f990be7f80b2fea7073c743d70141e7b53c77f0952dc18d29fcc43a902a0c2",
+      "thumbnailSHA256" : "fb53ef0cc902f1bcae0bd52b3ec1acdf2930b1bfc61a3ad0623a4e4bd9fb09df",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Jan-van-Eyck-thumb.hxartpack",
-      "updatedAt" : "2026-11-23T10:09:36Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-23T10:09:36Z",
@@ -2093,12 +2093,12 @@
       "category" : "Paintings",
       "id" : "Hannah-Jasper-Johns.jpg",
       "imageFileExtension" : "jpg",
-      "imageSHA256" : "a854cb8a1fb2b34d124a44fa41c7faa6d6d50122977559e2c98df50871f1d6bd",
+      "imageSHA256" : "f0323add46d10b65dd1e7178c830300becc88dffcf80745277ba180140b2c80f",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Jasper-Johns-image.hxartpack",
       "thumbnailFileExtension" : "jpg",
-      "thumbnailSHA256" : "50987bd2505821ad2f305854a87e094639410f59c6878d7f0215b1bfbc58da63",
+      "thumbnailSHA256" : "a2e2e2dc86dfaced2089a4f52fc5a18e48dfbdfcd7b366ac4d6deea1665777ee",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Jasper-Johns-thumb.hxartpack",
-      "updatedAt" : "2026-11-23T10:09:36Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-23T10:09:36Z",
@@ -2107,12 +2107,12 @@
       "category" : "Paintings",
       "id" : "Hannah-Jean-Auguste-Dominique-Ingres.jpg",
       "imageFileExtension" : "jpg",
-      "imageSHA256" : "0630d4d6a0d8b33e31b0a524e2013d545b81788833c820ef1807b3ffb1ecb738",
+      "imageSHA256" : "29a204b72a1a38dbfa786c22142b086d192031250f06afcb0e9cc6c4cba4d3b3",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Jean-Auguste-Dominique-Ingres-image.hxartpack",
       "thumbnailFileExtension" : "jpg",
-      "thumbnailSHA256" : "0de51cb418f92f97f76f53d0b0f8fa877cbdd0b39f3e4a794d7a0a42b8e79b1a",
+      "thumbnailSHA256" : "b9c0f9718d91ff34cc5e297cd9234a6715a2fb8dbfb5f926ccd29939f30b6281",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Jean-Auguste-Dominique-Ingres-thumb.hxartpack",
-      "updatedAt" : "2026-11-23T10:09:36Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-23T10:09:36Z",
@@ -2121,12 +2121,12 @@
       "category" : "Paintings",
       "id" : "Hannah-Jean-Dubuffet.jpg",
       "imageFileExtension" : "jpg",
-      "imageSHA256" : "5dbf4891b6fd0311866d92b8f03aad62be4e3d7b1ab60be27f8a6de2a616e369",
+      "imageSHA256" : "03d244a86671ffad0c3a554cdc9813766db30d92d6d93e3d1d7e4010d00ffb3f",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Jean-Dubuffet-image.hxartpack",
       "thumbnailFileExtension" : "jpg",
-      "thumbnailSHA256" : "df936d33fe790719ccb0eba8c405bd6bcf61387068039b899a5497f526155c07",
+      "thumbnailSHA256" : "61100022b3fa2c56deb5d4a379b9406b610de0dfba565e6795d7340a018184bd",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Jean-Dubuffet-thumb.hxartpack",
-      "updatedAt" : "2026-11-23T10:09:36Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-23T10:09:36Z",
@@ -2163,12 +2163,12 @@
       "category" : "Paintings",
       "id" : "Hannah-Jean-Honore-Fragonard-The-Swing.jpg",
       "imageFileExtension" : "jpg",
-      "imageSHA256" : "3d01f0d7783171cbb1621310cbd01f0665147c702bdb188c050829343f8c3be3",
+      "imageSHA256" : "9a1baa91e396239cb7bf67f3f561075c27d8e2bb93656f091481d3b241d37bd5",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Jean-Honore-Fragonard-The-Swing-image.hxartpack",
       "thumbnailFileExtension" : "jpg",
-      "thumbnailSHA256" : "19a7529373f9a212f90b8432fa26b917b56546770ab5a08479d727c86b8f89f5",
+      "thumbnailSHA256" : "800dc2c64266706f49a634965b45bcfc54a8a779ad9f1d2cd72aebf039cf354c",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Jean-Honore-Fragonard-The-Swing-thumb.hxartpack",
-      "updatedAt" : "2026-11-19T04:02:36Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-23T10:09:36Z",
@@ -2219,12 +2219,12 @@
       "category" : "Immersive & installation",
       "id" : "Hannah-Jenny-Holzer.jpg",
       "imageFileExtension" : "jpg",
-      "imageSHA256" : "cce7fc25eaac8d542af87ce0bda00549a40afbeeaebd2165cf7b27b408e3267e",
+      "imageSHA256" : "505b9f1dfa9e338996ae29bac1a874d7f8c52d6e6e247582cb0617fd9b554afb",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Jenny-Holzer-image.hxartpack",
       "thumbnailFileExtension" : "jpg",
-      "thumbnailSHA256" : "c5c149340117021326171c952931be402ab707cdd3b565062571b1cf49094467",
+      "thumbnailSHA256" : "0686cb78495e7b03e66ee84f05e9f6d24613b70c51551d36ba7dab9a138d80af",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Jenny-Holzer-thumb.hxartpack",
-      "updatedAt" : "2026-11-23T10:09:36Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-23T10:09:36Z",
@@ -2317,12 +2317,12 @@
       "category" : "Fashion",
       "id" : "Hannah-John-Galliano.jpg",
       "imageFileExtension" : "jpg",
-      "imageSHA256" : "a6acf85bc51b9c4c17bf8f62768b45dd02df9b4673f9872a55099b0b0c2247cd",
+      "imageSHA256" : "ebd1d7bdb3e30c2518886e0f549e3716847dcc65dfb37287b4625a1df90e5986",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-John-Galliano-image.hxartpack",
       "thumbnailFileExtension" : "jpg",
-      "thumbnailSHA256" : "31c1d4ead1a45edea1fc5daabc36f61f8bc85a2d707323f05717225b837f177a",
+      "thumbnailSHA256" : "2fa1680d6708297b128dcbff325c76ab9c6094d93e8f0b209c459fb5e8f1f809",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-John-Galliano-thumb.hxartpack",
-      "updatedAt" : "2026-11-23T10:09:36Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-23T10:09:36Z",
@@ -2401,12 +2401,12 @@
       "category" : "Immersive & installation",
       "id" : "Hannah-Judy-Chicago.jpg",
       "imageFileExtension" : "jpg",
-      "imageSHA256" : "6d9b8f61691e1a27b4c7fbf465cb95c841b58dafac0fe0007540e0feab99b236",
+      "imageSHA256" : "837277433df70d1f04098ad27e1203c98dac255127b23027f82f0bae06dec92d",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Judy-Chicago-image.hxartpack",
       "thumbnailFileExtension" : "jpg",
-      "thumbnailSHA256" : "fc79d6adf035a3e7ec706a680c67983dcdbfe645e3210ab32cb42e44c8635d41",
+      "thumbnailSHA256" : "b051be0a47c838b98ce26754a0dccd5a4606e9e53360fd12348422a844d93b86",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Judy-Chicago-thumb.hxartpack",
-      "updatedAt" : "2026-11-23T10:09:36Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-23T10:09:36Z",
@@ -2415,12 +2415,12 @@
       "category" : "Photography",
       "id" : "Hannah-Julia-Margaret-Cameron.jpg",
       "imageFileExtension" : "jpg",
-      "imageSHA256" : "271aac765fbeaf523c29cbdf02d911c4a9ad71fc30d18c97ba0c7643d8770a3d",
+      "imageSHA256" : "9b9a62bad59dca0d5720e76256c6d582ef727b79e36aced71ce34e14d4f76edd",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Julia-Margaret-Cameron-image.hxartpack",
       "thumbnailFileExtension" : "jpg",
-      "thumbnailSHA256" : "a6c9ba14a133ac6b225f35a3c884682df29ccccedd751f075892c2a71f501b9c",
+      "thumbnailSHA256" : "d03eabb9c55fdda3d5e693b1fa26b47053818bf79736096f6dc3ba62bf6d283e",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Julia-Margaret-Cameron-thumb.hxartpack",
-      "updatedAt" : "2026-11-23T10:09:36Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-23T10:09:36Z",
@@ -2457,12 +2457,12 @@
       "category" : "Architecture",
       "id" : "Hannah-Jorn-Utzon.jpg",
       "imageFileExtension" : "jpg",
-      "imageSHA256" : "c8247d44bdd3304717ee10bcd8a4ccfc6e4e384d06cf6749801276bdc03c3659",
+      "imageSHA256" : "d645f6bf651a7d22bc1a9e9776eabffddcf2f00928ece5557b5d829d4a0c2ff9",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Jorn-Utzon-image.hxartpack",
       "thumbnailFileExtension" : "jpg",
-      "thumbnailSHA256" : "9d3d704ffa66784b24e38e84fc7485e56dfcae5a97061b43453e42a490070cea",
+      "thumbnailSHA256" : "877c29cb0f8df82c93578153c1761c2b8ab54408bb85d4303b0102fbe6631293",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Jorn-Utzon-thumb.hxartpack",
-      "updatedAt" : "2026-11-18T02:39:04Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-23T10:09:36Z",
@@ -2513,12 +2513,12 @@
       "category" : "Paintings",
       "id" : "Hannah-Kaylene-Whiskey.png",
       "imageFileExtension" : "png",
-      "imageSHA256" : "458ab5961bee1307c8b361f7594d59b36642bc57fac4e491f91a431cd66ec529",
+      "imageSHA256" : "fd496f51f8dc3e27abfdb8dbcd7fc3d29d8629fcfe03c9ddb2d03cf97f4db806",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Kaylene-Whiskey-image.hxartpack",
       "thumbnailFileExtension" : "png",
-      "thumbnailSHA256" : "17bcb2788583185adb031957e64c71f519da19a3680e85b29863bdaf3be445c6",
+      "thumbnailSHA256" : "cd4a1ada718358c96a30251ea02b98b74b484884b17797a2e404b4d4b78a069a",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Kaylene-Whiskey-thumb.hxartpack",
-      "updatedAt" : "2026-11-21T22:14:48Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-23T10:09:36Z",
@@ -2527,12 +2527,12 @@
       "category" : "Paintings",
       "id" : "Hannah-Kehinde-Wiley.jpg",
       "imageFileExtension" : "jpg",
-      "imageSHA256" : "5b172dc26bdf01b2a1bbb31adf9647a241f5769fed2cca13c3131e2727a34ec9",
+      "imageSHA256" : "4e7be684f6b3bbc818b56ce3aa0020eccbbc4c6996145da31ca3f2fb84c47dcf",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Kehinde-Wiley-image.hxartpack",
       "thumbnailFileExtension" : "jpg",
-      "thumbnailSHA256" : "6c8b39d34ee089d4024c83b3b226c4782504e4b28dc6760b9e787522df57c3ee",
+      "thumbnailSHA256" : "26d1d77be61cde8e6b7fdab31eecdd7ea32a8de65246cb411c88d2b277404087",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Kehinde-Wiley-thumb.hxartpack",
-      "updatedAt" : "2026-11-23T10:09:36Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-23T10:09:36Z",
@@ -2541,12 +2541,12 @@
       "category" : "Paintings",
       "id" : "Hannah-Keith-Haring.jpg",
       "imageFileExtension" : "jpg",
-      "imageSHA256" : "e135b00a7ccf76f660d089271eacd2c095d15fc24332d4487cdd753ac604adf7",
+      "imageSHA256" : "08ed69f3eecfb5f371455aca2261f4f7d239142623d8ac5f4989fd898b3b5c35",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Keith-Haring-image.hxartpack",
       "thumbnailFileExtension" : "jpg",
-      "thumbnailSHA256" : "751c85f9bebcd4f64e8cf0d73fd91f6620fe31eca00762bce6d5f2552061bd54",
+      "thumbnailSHA256" : "16ee720af611ae8e5cecf583fa8867fed3c6311b38a262905dc6613905293721",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Keith-Haring-thumb.hxartpack",
-      "updatedAt" : "2026-11-23T10:09:36Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-23T10:09:36Z",
@@ -2555,12 +2555,12 @@
       "category" : "Paintings",
       "id" : "Hannah-Ken-Done.jpg",
       "imageFileExtension" : "jpg",
-      "imageSHA256" : "ddb8b8ca136f250d59df1a6ef162ee7eb124c9aa00b5800b078571fe556460f9",
+      "imageSHA256" : "db5cb064ecc80c31e303a4159ba8149dd5975528b4f9f067504f7f81baf17528",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Ken-Done-image.hxartpack",
       "thumbnailFileExtension" : "jpg",
-      "thumbnailSHA256" : "5715359e4bc6ee6ddbd835fa41c9f290f149cff302130cba284e0ebcfb095e41",
+      "thumbnailSHA256" : "a07d85adc0536ec8447e494e4b54882bead7bc5ee836ff99e2ed2d718bdbe3d8",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Ken-Done-thumb.hxartpack",
-      "updatedAt" : "2026-11-23T10:09:36Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-23T10:09:36Z",
@@ -2569,12 +2569,12 @@
       "category" : "Paintings",
       "id" : "Hannah-Kerry-James-Marshall.jpg",
       "imageFileExtension" : "jpg",
-      "imageSHA256" : "d0b5f444ec427ae5d4ea37ed7bdd5fbe47169fb29b7e0bf62d158bf998a197c2",
+      "imageSHA256" : "c5ae77d4d7fce7997aa7fb7389d5852f329f445c0523ef63c87470486be32d18",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Kerry-James-Marshall-image.hxartpack",
       "thumbnailFileExtension" : "jpg",
-      "thumbnailSHA256" : "ed3ab59accb3e59947f5cc4e3d76271171706ee5b9a9d0be462b1ff0168aec00",
+      "thumbnailSHA256" : "3345de7b464d0b5f5be055fac30b2b41b074ff935a6da480b964bca09434d18c",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Kerry-James-Marshall-thumb.hxartpack",
-      "updatedAt" : "2026-11-23T10:09:36Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-23T10:09:36Z",
@@ -2583,12 +2583,12 @@
       "category" : "Paintings",
       "id" : "Hannah-Kevin-Pro-Hart.jpg",
       "imageFileExtension" : "jpg",
-      "imageSHA256" : "533923bbfa7c316c8504807b15e628fe05b7e54838d61e5b0884ce83ff209b38",
+      "imageSHA256" : "b2ccb33f0a374d7292ffec6a8bd7f924e8df855bfb4f568b3f451689612c1930",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Kevin-Pro-Hart-image.hxartpack",
       "thumbnailFileExtension" : "jpg",
-      "thumbnailSHA256" : "57f64e0a011cd6eb87b7b032cf68eaaa3ddab7c36b1c39a5dc3e534ceec5563a",
+      "thumbnailSHA256" : "f2a8a7a6637f4bc94efcfd28a6a0c303e2a4cb5d99b3639ae435a3c56b3bbd52",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Kevin-Pro-Hart-thumb.hxartpack",
-      "updatedAt" : "2026-11-23T10:09:36Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-23T10:09:36Z",
@@ -2597,12 +2597,12 @@
       "category" : "Paintings",
       "id" : "Hannah-Kitagawa-Utamaro.jpg",
       "imageFileExtension" : "jpg",
-      "imageSHA256" : "ae2a7971f2b4c74ef6ea63e64c52c590efee3a9ec103106451918261bf1c83b7",
+      "imageSHA256" : "1e032a1ab71fab5d1c664f442691a7b0de6ad7b3741b7abcc639a41c377476c4",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Kitagawa-Utamaro-image.hxartpack",
       "thumbnailFileExtension" : "jpg",
-      "thumbnailSHA256" : "0c1ffbba3a95bbf07fbbd9b56b222d8e487e3a18e59b76a5334bbc25dcd2fd58",
+      "thumbnailSHA256" : "b5802ffac26248cc5e235defd6ff5b4f05cb732a450a9475cc29d274e0acbd30",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Kitagawa-Utamaro-thumb.hxartpack",
-      "updatedAt" : "2026-11-23T10:09:36Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-23T10:09:36Z",
@@ -2667,12 +2667,12 @@
       "category" : "Architecture",
       "id" : "Hannah-Le-Corbusier.jpg",
       "imageFileExtension" : "jpg",
-      "imageSHA256" : "ded78bddbbfab0699522c785566f6d527b51125f0d5739b407b41fdd77dd4118",
+      "imageSHA256" : "2eab8fadddd048112a7249a55676c0ab84e41daf64d467cd5151ea2a1d8d8e54",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Le-Corbusier-image.hxartpack",
       "thumbnailFileExtension" : "jpg",
-      "thumbnailSHA256" : "a49edc1a8a4f6624e13ad553ddff0c3129b9435c1b8017461419b4f3daba0e55",
+      "thumbnailSHA256" : "405e28d606a063c9c13bc6d00f6b7d2b57af1d751285bdbae0e0ed737c88282f",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Le-Corbusier-thumb.hxartpack",
-      "updatedAt" : "2026-11-23T10:09:36Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-23T10:09:36Z",
@@ -2681,12 +2681,12 @@
       "category" : "Paintings",
       "id" : "Hannah-Lee-Krasner.jpg",
       "imageFileExtension" : "jpg",
-      "imageSHA256" : "fd7839ed18af5543e50dc320bc7a30fe4ce04c1919a1d4990d4dfe23258e68ec",
+      "imageSHA256" : "90430da4349ffffe955b711c334766bf57bed47094e6a055e8780c0b7d4164e5",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Lee-Krasner-image.hxartpack",
       "thumbnailFileExtension" : "jpg",
-      "thumbnailSHA256" : "5be76942c42770490a2705942e5ca7db0968ea34f700bae950475b804eacc0d6",
+      "thumbnailSHA256" : "2ca53bb36c11b5edb77ba206f551b2bd2fa46eb71a6bde682d4432a46ed2d840",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Lee-Krasner-thumb.hxartpack",
-      "updatedAt" : "2026-11-23T10:09:36Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-23T10:09:36Z",
@@ -2695,12 +2695,12 @@
       "category" : "Paintings",
       "id" : "Hannah-Leonardo-da-Vinci-Mona-Lisa.jpg",
       "imageFileExtension" : "jpg",
-      "imageSHA256" : "af9d94a4c46344c0cae831d6ad1f4d94d746af2d2e2f33074a46dde4d5d1775a",
+      "imageSHA256" : "803508498dc2e1c79ebd200201f1bcf1ca088ebd709db662d820855e9c34b417",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Leonardo-da-Vinci-Mona-Lisa-image.hxartpack",
       "thumbnailFileExtension" : "jpg",
-      "thumbnailSHA256" : "116f4c64f6d72743acc8788753ad7b488079a1aa671986c3a5da09b0d7106ed9",
+      "thumbnailSHA256" : "c27f67bff2d22349c97351cc2fcf50a45c38ffcd7041db043283359e7e18653f",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Leonardo-da-Vinci-Mona-Lisa-thumb.hxartpack",
-      "updatedAt" : "2026-11-23T10:09:36Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-23T10:09:36Z",
@@ -2709,12 +2709,12 @@
       "category" : "Theatre",
       "id" : "Hannah-Les-Miserables.png",
       "imageFileExtension" : "png",
-      "imageSHA256" : "705c3553e68677f2a0c8229949fea75c0af6e285a9da09382710f184f354ed0f",
+      "imageSHA256" : "efe7f3ffa8c36be93e2147bddadf82dcd97c2bbb920dee6ff9a30e049d8bdc98",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Les-Miserables-image.hxartpack",
       "thumbnailFileExtension" : "png",
-      "thumbnailSHA256" : "fe8b6fee5222fcffb42282d94bda6bf806ea733255a74ec93af2a4409d638ed7",
+      "thumbnailSHA256" : "9b3f2f5041eade027e17550b372a93683df00943bd5e373dda95df89ebbd420d",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Les-Miserables-thumb.hxartpack",
-      "updatedAt" : "2026-11-23T10:09:36Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-23T10:09:36Z",
@@ -2723,12 +2723,12 @@
       "category" : "Photography",
       "id" : "Hannah-Lillian-Bassman.jpg",
       "imageFileExtension" : "jpg",
-      "imageSHA256" : "7be672aab0b8270895c96d62334b7d639cb5914dfdc1b58203ba7cee442b5aa9",
+      "imageSHA256" : "e901775e60ef43aff4772c9a618f2f17fe40eb24aebfffd5b548abe7ec91569c",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Lillian-Bassman-image.hxartpack",
       "thumbnailFileExtension" : "jpg",
-      "thumbnailSHA256" : "a6f6ebd6624e401eded7bd334d426c49077766adcaa4581551c9ce03b2c5548a",
+      "thumbnailSHA256" : "2a0c053d621ae69a4a701964521e8e446184b381e7d706b1f3abb8c602a9bbc9",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Lillian-Bassman-thumb.hxartpack",
-      "updatedAt" : "2026-11-23T10:09:36Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-21T21:48:47Z",
@@ -2737,12 +2737,12 @@
       "category" : "Paintings",
       "id" : "Hannah-Lin-Onus.png",
       "imageFileExtension" : "png",
-      "imageSHA256" : "87b416a8ec436a16dfb9071444e312951e99fb62a23076d73a9beb31b7ff4820",
+      "imageSHA256" : "87d99a831e0af5150fb2f03b10221148e07357ca24f6a0fb12fcea1cbf516058",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Lin-Onus-image.hxartpack",
       "thumbnailFileExtension" : "png",
-      "thumbnailSHA256" : "8dda86b3a1c298d03def87e6c2ca208ff0ff7cbbe8e04f3ec595463ecaca1cd6",
+      "thumbnailSHA256" : "3f3334cdacb2a0adb047cc312bef36e747bc163ac74020de0081739e35464fab",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Lin-Onus-thumb.hxartpack",
-      "updatedAt" : "2026-11-21T21:48:47Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-23T10:09:36Z",
@@ -2751,12 +2751,12 @@
       "category" : "Architecture",
       "id" : "Hannah-Louis-Kahn.jpg",
       "imageFileExtension" : "jpg",
-      "imageSHA256" : "e4b28d4ef20f2969d4aed36a373c00e98152e227d007d28ed10d8fe748764fb8",
+      "imageSHA256" : "2a779dc61a2351e4ad98fc6353bb2ea7cbc686ad2b470985587f2cc127d2dc85",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Louis-Kahn-image.hxartpack",
       "thumbnailFileExtension" : "jpg",
-      "thumbnailSHA256" : "0559e439fbc2fe0138af0adc98c0e4f79c6c51982d2eddefd31ad74202a8b852",
+      "thumbnailSHA256" : "eb7e887a49e4b7f87c2c2a13eb5421d19ab8b151559bf9f036a5c965e5535eb5",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Louis-Kahn-thumb.hxartpack",
-      "updatedAt" : "2026-11-23T10:09:36Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-23T10:09:36Z",
@@ -2807,12 +2807,12 @@
       "category" : "Paintings",
       "id" : "Hannah-Lucian-Freud.jpg",
       "imageFileExtension" : "jpg",
-      "imageSHA256" : "d0a198ccd2102e56a676b5e8526c553cfcea6354ae26f50780cb24e3348d53ea",
+      "imageSHA256" : "2d39d655d328e4d805625e699242526edaddb582c51f135424b4590c8a588c23",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Lucian-Freud-image.hxartpack",
       "thumbnailFileExtension" : "jpg",
-      "thumbnailSHA256" : "4d0b3cca57faac07e54b9cb03ee36b6a0f38b1cc082fa16a1bc0cee0e970ac7f",
+      "thumbnailSHA256" : "754a2b674b9ea9ff4b55d81f5dd5f6717bae7db7f9241d571a62661719fda629",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Lucian-Freud-thumb.hxartpack",
-      "updatedAt" : "2026-11-23T10:09:36Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-23T10:09:36Z",
@@ -2821,12 +2821,12 @@
       "category" : "Architecture",
       "id" : "Hannah-Ludwig-Mies-van-der-Rohe.jpg",
       "imageFileExtension" : "jpg",
-      "imageSHA256" : "881a3c851756c50fb1c9a9ab4b92fbef931d52c70492e755739aabfd9febc447",
+      "imageSHA256" : "4533b62ab8583e013a0398824503b90c58f5bc90f0e919821c4378122401746c",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Ludwig-Mies-van-der-Rohe-image.hxartpack",
       "thumbnailFileExtension" : "jpg",
-      "thumbnailSHA256" : "685f63de0cf9666b8a5f94f855f96f4983a6e09d29f5ba69546764b44c933334",
+      "thumbnailSHA256" : "867930aa4b662f02dc3b69c13c72e2510fd06487363330884197ee617aa955f8",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Ludwig-Mies-van-der-Rohe-thumb.hxartpack",
-      "updatedAt" : "2026-11-23T10:09:36Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-23T10:09:36Z",
@@ -2835,12 +2835,12 @@
       "category" : "Architecture",
       "id" : "Hannah-Laszlo-Toth.jpg",
       "imageFileExtension" : "jpg",
-      "imageSHA256" : "4ff42e4efdbc10a5b3f1c224c7ecf002fe394ac54802ac091bff19b66d29b76b",
+      "imageSHA256" : "d6014571ad3bfc5365225308414c382bc809e821ffbb0836874a2cc1598a7357",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Laszlo-Toth-image.hxartpack",
       "thumbnailFileExtension" : "jpg",
-      "thumbnailSHA256" : "ffc27c62dde93524b49b8dbd90fad240662d4e9f2e3bcfe08ace26887934d594",
+      "thumbnailSHA256" : "137b63984504c7832b3960def2ae8d65c6715ffc5453dd99277d367f8dbe975e",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Laszlo-Toth-thumb.hxartpack",
-      "updatedAt" : "2026-11-23T10:09:36Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-23T10:09:36Z",
@@ -2877,12 +2877,12 @@
       "category" : "Paintings",
       "id" : "Hannah-Marc-Chagall.jpg",
       "imageFileExtension" : "jpg",
-      "imageSHA256" : "f629cf0b3418b4cb0551bd6151ee70080b8d8406b04735337f4e33f87a9d1118",
+      "imageSHA256" : "f2c85a1fdc905e5ffb174e857954db74e2de2b0532b46f650c164bec4a2a9471",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Marc-Chagall-image.hxartpack",
       "thumbnailFileExtension" : "jpg",
-      "thumbnailSHA256" : "af483407da84e863d436e1812fd9e45aded7a59eeb59cc5fa8da0f435487ac4c",
+      "thumbnailSHA256" : "81b43c5d82fc04fe632dfd62a30e19542def9f4fcaa5abf93de4e483c4474c97",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Marc-Chagall-thumb.hxartpack",
-      "updatedAt" : "2026-11-23T10:09:36Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-23T10:09:36Z",
@@ -2891,12 +2891,12 @@
       "category" : "Architecture",
       "id" : "Hannah-Marcel-Breuer.jpg",
       "imageFileExtension" : "jpg",
-      "imageSHA256" : "14c263f0bd632736e7e10d7c76fe40ebdc47f6c8783c8a111510820735dcf66f",
+      "imageSHA256" : "39f903bab9e59c68b1c3f33c6aa67e0916b6cda369ba5f2df7bec42a982e0b68",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Marcel-Breuer-image.hxartpack",
       "thumbnailFileExtension" : "jpg",
-      "thumbnailSHA256" : "8c520bf96b25c14eaedd3ff049200ccecb9c95d557c3dccc08d50c0fe57edb50",
+      "thumbnailSHA256" : "7756d34a1d9322f96870c8ed4f9c9c6b6a7f146a32ad1f5d58b6b47b07585ded",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Marcel-Breuer-thumb.hxartpack",
-      "updatedAt" : "2026-11-23T10:09:36Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-23T10:09:36Z",
@@ -2905,12 +2905,12 @@
       "category" : "Paintings",
       "id" : "Hannah-Marcel-Duchamp.jpg",
       "imageFileExtension" : "jpg",
-      "imageSHA256" : "4c84cff90b021765bb1aec676cf021cf16e904199e82cbb7cd57636e7f754936",
+      "imageSHA256" : "12f3efb4c766fcef918a32c532647e7bcd062ee0a8a0ae493fe2d00226f86667",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Marcel-Duchamp-image.hxartpack",
       "thumbnailFileExtension" : "jpg",
-      "thumbnailSHA256" : "2ca94dfa1653fa8f2f05492bc81c66a754176d81d60f2c6366e48af5c58a34bc",
+      "thumbnailSHA256" : "8f7509ba8a9015fe4fbfd57068a46e498d6915fb110e9860f48c4377af0c7bf6",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Marcel-Duchamp-thumb.hxartpack",
-      "updatedAt" : "2026-11-23T10:09:36Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-19T04:02:36Z",
@@ -2919,12 +2919,12 @@
       "category" : "Paintings",
       "id" : "Hannah-Margaret-Keane.jpg",
       "imageFileExtension" : "jpg",
-      "imageSHA256" : "5de2488fe1c3a03d73c8dcc85b7ba291561ca3546431999047e9955dac5e5f8a",
+      "imageSHA256" : "28d2a39db9bdfbf6ebde003ee59ee1f7de6e180242bbca45c266d8263796413e",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Margaret-Keane-image.hxartpack",
       "thumbnailFileExtension" : "jpg",
-      "thumbnailSHA256" : "9952c5c7095ede25ca5883738674f15b5ff60a002d919d40ee19406e9ba55791",
+      "thumbnailSHA256" : "451df282606dbd4d51215dc3d2a86b981994390af2f6ca3f38e9f063d3f92b44",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Margaret-Keane-thumb.hxartpack",
-      "updatedAt" : "2026-11-19T04:02:36Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-23T10:09:36Z",
@@ -2933,12 +2933,12 @@
       "category" : "Paintings",
       "id" : "Hannah-Margaret-Olley.jpg",
       "imageFileExtension" : "jpg",
-      "imageSHA256" : "779e3c7e55e11e0249a172addc4d070aedeb7df896e0d3ddb42c5d6b1cd448e0",
+      "imageSHA256" : "477cf2b5a04a79f99ca15f2e4fc84d8a9e85d9d2034cda55c19f17036d54f87b",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Margaret-Olley-image.hxartpack",
       "thumbnailFileExtension" : "jpg",
-      "thumbnailSHA256" : "368957f5184549cf62a54174421c54989024d1849800cc3b6eeebd71e5f387ca",
+      "thumbnailSHA256" : "e156a25038f317366ee2746a9d15ef844f821dcaa7cf26fc7d3a102ef548b4bc",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Margaret-Olley-thumb.hxartpack",
-      "updatedAt" : "2026-11-23T10:09:36Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-23T10:09:36Z",
@@ -2947,12 +2947,12 @@
       "category" : "Paintings",
       "id" : "Hannah-Margaret-Preston.jpg",
       "imageFileExtension" : "jpg",
-      "imageSHA256" : "b28e8aa7cc29813c16cb823fd39b23ebf4b4790aa9c0271d8e4b711be1f40bb6",
+      "imageSHA256" : "d94b7dff8a76f375d0127050538fe83d06aa7ef8f9b27e48868e37071a0e9bef",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Margaret-Preston-image.hxartpack",
       "thumbnailFileExtension" : "jpg",
-      "thumbnailSHA256" : "a92e60cab5eec69d0aebdda4bc29a11b77e2cec7cdbe78b46edf8a564129845e",
+      "thumbnailSHA256" : "b6a5cece103b72d7895d7b1407ad786008317bcc0d76e70eb200a4f85fd1a1e3",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Margaret-Preston-thumb.hxartpack",
-      "updatedAt" : "2026-11-23T10:09:36Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-18T06:28:02Z",
@@ -2961,12 +2961,12 @@
       "category" : "Paintings",
       "id" : "Hannah-Mark-Rothko.png",
       "imageFileExtension" : "png",
-      "imageSHA256" : "cb76d3d63f25c520ca270d702587b4d78fdc362b45aca30ab836ea02a6587279",
+      "imageSHA256" : "b0c95a4a0da4b019e9018848cadb68f72b9dcd63dd32ba11746d593d5decc8ca",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Mark-Rothko-image.hxartpack",
       "thumbnailFileExtension" : "png",
-      "thumbnailSHA256" : "4fe0a2ecb3f460d2b06eb1af0be890d0aab4522f9ba9836529d0a3af64d9befd",
+      "thumbnailSHA256" : "17b67c5258258ca3a45eee3d02113133b9cd3a84daa217809d245e51c52fe625",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Mark-Rothko-thumb.hxartpack",
-      "updatedAt" : "2026-11-19T04:02:36Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-23T10:09:36Z",
@@ -3115,12 +3115,12 @@
       "category" : "Photography",
       "id" : "Hannah-Michael-Riley.png",
       "imageFileExtension" : "png",
-      "imageSHA256" : "deca60edf8929ed3390a5d0459486ebf807b0832ecd37ec78480aaba6e5b8361",
+      "imageSHA256" : "b0d5da6f861d7f8f298f5dbb35532b47542fe4ff1a53b8055153bf0da010f334",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Michael-Riley-image.hxartpack",
       "thumbnailFileExtension" : "png",
-      "thumbnailSHA256" : "f5f9c1492d789e74d7c10aefe7a723fb0eb72ba6de657252c25b85793a612f41",
+      "thumbnailSHA256" : "260eb999329022ee13b473186c321512d31e3ccf9e82daddcc6e9abd03961eff",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Michael-Riley-thumb.hxartpack",
-      "updatedAt" : "2026-11-21T22:07:04Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-23T10:09:36Z",
@@ -3255,12 +3255,12 @@
       "category" : "Immersive & installation",
       "id" : "Hannah-Nick-Cave.jpg",
       "imageFileExtension" : "jpg",
-      "imageSHA256" : "f05447769f094444853f8e89351fe661bdbe3565f91862af5ff0b3b1e4b3c67a",
+      "imageSHA256" : "6bcb983dea38e2553201f99e35d293182f3acfebf283560fff050b55ddb601f3",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Nick-Cave-image.hxartpack",
       "thumbnailFileExtension" : "jpg",
-      "thumbnailSHA256" : "dc8e8f6cd93514976c1f4612ebdb4327a2b183c45148c1fb485ecf550282fe84",
+      "thumbnailSHA256" : "4412f41295d1feffe8960b7dd39e1c575963ffb4363b51c23118f17c18655d94",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Nick-Cave-thumb.hxartpack",
-      "updatedAt" : "2026-11-23T10:09:36Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-23T10:09:36Z",
@@ -3283,12 +3283,12 @@
       "category" : "Architecture",
       "id" : "Hannah-Norman-Foster.jpg",
       "imageFileExtension" : "jpg",
-      "imageSHA256" : "681ed50b4c22092da2116db26450d9f8c2f8e9fecb24616e1e82c0253a379e13",
+      "imageSHA256" : "ffed7c645a407076d0b6be22b2ca2b39e43b7e0a114724de71056bef7a45b600",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Norman-Foster-image.hxartpack",
       "thumbnailFileExtension" : "jpg",
-      "thumbnailSHA256" : "1493a0427a173a4bfbc531e7fb7f319a547a81fcd3553d4d1aae930057802484",
+      "thumbnailSHA256" : "e9f1a596785be3673eea92ec69177cada9e3172acf103a8d6c1762d3950d4136",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Norman-Foster-thumb.hxartpack",
-      "updatedAt" : "2026-11-23T10:09:36Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-23T10:09:36Z",
@@ -3311,12 +3311,12 @@
       "category" : "Architecture",
       "id" : "Hannah-Oscar-Niemeyer.jpg",
       "imageFileExtension" : "jpg",
-      "imageSHA256" : "b90ff6decaa0493d29ea8223c20e0b958e0820cc20eb9868f00b3f9425d18f28",
+      "imageSHA256" : "e11dba18f91e53724d36f2ecadbfabd8b4309ea02fdce18de2eda1d40149ea32",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Oscar-Niemeyer-image.hxartpack",
       "thumbnailFileExtension" : "jpg",
-      "thumbnailSHA256" : "1db45209a8e997a9730964266d8824fc4c2331b37f09d1e48724cd2352b5097c",
+      "thumbnailSHA256" : "ac5b7dbc609ffa2a0d3789e3f87c520ddc33d0d57d24cc4dcec7a3ab26db6132",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Oscar-Niemeyer-thumb.hxartpack",
-      "updatedAt" : "2026-11-23T10:09:36Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-23T10:09:36Z",
@@ -3549,12 +3549,12 @@
       "category" : "Photography",
       "id" : "Hannah-Polly-Borland.png",
       "imageFileExtension" : "png",
-      "imageSHA256" : "a74fa471ffcc7f74ffe6483138a122774083403c513e7277e69635428595b543",
+      "imageSHA256" : "a10d80238e987e06ad271752f7b1da02e606d7a3fd2378efbe5914954c41ff9d",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Polly-Borland-image.hxartpack",
       "thumbnailFileExtension" : "png",
-      "thumbnailSHA256" : "3042fe8e66ba900a2f1d6de521332fb72592d3b7f92455a558f007bcef842cb7",
+      "thumbnailSHA256" : "3483d50d7cb270525a98e62c3b21854ec1a4e5dc51a964d64ccb6d073cdcd1ca",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Polly-Borland-thumb.hxartpack",
-      "updatedAt" : "2026-11-23T10:09:36Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-23T08:03:01Z",
@@ -3661,12 +3661,12 @@
       "category" : "Architecture",
       "id" : "Hannah-Renzo-Piano.jpg",
       "imageFileExtension" : "jpg",
-      "imageSHA256" : "94e7500010715553ba47aa1ae47d6392b6f6793bd54c6c59c276d7288b4e150f",
+      "imageSHA256" : "758d3c0243c2c40654fbccc2f974625a3bcaa3a040c594aff55034bbc7689b08",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Renzo-Piano-image.hxartpack",
       "thumbnailFileExtension" : "jpg",
-      "thumbnailSHA256" : "76478ca9a1bb70b132d7a2c692d3b1549a396cd843da36317b1953dc0d64604e",
+      "thumbnailSHA256" : "64b9a8484827247a74b756a08e97dc3c89df967a80b67d7ad7e821895da69932",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Renzo-Piano-thumb.hxartpack",
-      "updatedAt" : "2026-11-23T10:09:36Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-23T10:09:36Z",
@@ -3717,12 +3717,12 @@
       "category" : "Architecture",
       "id" : "Hannah-Richard-Rogers.jpg",
       "imageFileExtension" : "jpg",
-      "imageSHA256" : "9e3c944fea5cb2f3ee938f8018992454db1c4dcb8ef69be0893a1636df4a8e3a",
+      "imageSHA256" : "62cef55df5384e17acaa2185d63d45151e16409119f0036960111e2ecba48682",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Richard-Rogers-image.hxartpack",
       "thumbnailFileExtension" : "jpg",
-      "thumbnailSHA256" : "bbbedc77be3ac167d08bef50b9a910c6dfd0ba7421be27d7ba5ad8c712239827",
+      "thumbnailSHA256" : "4478da04f03b1d562008f0600ecf83f569877376b30c852cb5aded093a8da91b",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Richard-Rogers-thumb.hxartpack",
-      "updatedAt" : "2026-11-23T10:09:36Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-23T10:09:36Z",
@@ -3745,12 +3745,12 @@
       "category" : "Photography",
       "id" : "Hannah-Robert-Mapplethorpe.jpg",
       "imageFileExtension" : "jpg",
-      "imageSHA256" : "bee52a6df6a2a12b417a5d755e0e2690dd702b9537e3d862afd9e734bf1b599d",
+      "imageSHA256" : "bd16059b4616c38cf5ceca96940a26bea776d0ca21d6177054fd5f5bf1451efd",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Robert-Mapplethorpe-image.hxartpack",
       "thumbnailFileExtension" : "jpg",
-      "thumbnailSHA256" : "33ed99e285c3980055028fdf7d1d8fd8e5fa19463262462de7652b7bb47d4522",
+      "thumbnailSHA256" : "055f411255d46f0bfa75384cf69557c27501bf37ba2b8fe7d5c78ab18d6c4e3a",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Robert-Mapplethorpe-thumb.hxartpack",
-      "updatedAt" : "2026-11-23T10:09:36Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-23T10:09:36Z",
@@ -3857,12 +3857,12 @@
       "category" : "Toys",
       "id" : "Hannah-Matryoshka-Doll.png",
       "imageFileExtension" : "png",
-      "imageSHA256" : "6d30fc2cf5dbee394bc8fb97e1705f964b4704f8f5d00997f961cbc5b0ecae03",
+      "imageSHA256" : "8eb36e267565dca5063c39c943bbb600fd5f971c144ed5a59b77fd38c9d5e1c7",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Matryoshka-Doll-image.hxartpack",
       "thumbnailFileExtension" : "png",
-      "thumbnailSHA256" : "3c4639ba534b84c76e595ce11dfabece9ba97f2ae3b71d05d9e4b32a81d96941",
+      "thumbnailSHA256" : "97979c47e31ba90c4689f833a6d0790570b1fd9e4fcde7384579db26cf886c47",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Matryoshka-Doll-thumb.hxartpack",
-      "updatedAt" : "2026-11-27T03:17:28Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-23T10:09:36Z",
@@ -3899,12 +3899,12 @@
       "category" : "Architecture",
       "id" : "Hannah-Santiago-Calatrava.jpg",
       "imageFileExtension" : "jpg",
-      "imageSHA256" : "1716091f91753bceb7aa3aea129cb56d65f8071490eb4583ee7cdb1f9d999d97",
+      "imageSHA256" : "99a7b290c303a548668ba952041f3e12e02ba0ea1945640ff149f65473f584e5",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Santiago-Calatrava-image.hxartpack",
       "thumbnailFileExtension" : "jpg",
-      "thumbnailSHA256" : "db92139863a2d4f87274368804a65caf29c41459428b94eb2907dbb7294ef91d",
+      "thumbnailSHA256" : "4566ccb71f606b98a76552151b24f57fb02da111ae200b7751951755dd30a34e",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Santiago-Calatrava-thumb.hxartpack",
-      "updatedAt" : "2026-11-23T10:09:36Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-23T10:09:36Z",
@@ -3913,12 +3913,12 @@
       "category" : "Immersive & installation",
       "id" : "Hannah-Sarah-Sze.jpg",
       "imageFileExtension" : "jpg",
-      "imageSHA256" : "600e9b4060602572e84e4fa63b284d92f13c2eb17f49d8f9619505524e4c463f",
+      "imageSHA256" : "7001fb06d3bca64903a018eb7dbf17bc1aad03a0ca3e8c1161adc8ac7efe8d0b",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Sarah-Sze-image.hxartpack",
       "thumbnailFileExtension" : "jpg",
-      "thumbnailSHA256" : "072963b7f92dfc33f73f8c452f8a1995e858a8e11e8cba22fccb8720fecff917",
+      "thumbnailSHA256" : "52a0cd9646537640156522b5e1fc465cd7661a146964cc41bfc08bfc55d64e4c",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Sarah-Sze-thumb.hxartpack",
-      "updatedAt" : "2026-11-23T10:09:36Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-23T10:09:36Z",
@@ -3927,12 +3927,12 @@
       "category" : "Brands",
       "id" : "Hannah-Schwarzkopf.jpg",
       "imageFileExtension" : "jpg",
-      "imageSHA256" : "1155c6db6953fa38833e8f9121000912e2fb741613b6b6477f23a5e76f1d0af3",
+      "imageSHA256" : "17f4162782b34ec426d6a05c5185596de4159d2c64f3782aef9184826c57b932",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Schwarzkopf-image.hxartpack",
       "thumbnailFileExtension" : "jpg",
-      "thumbnailSHA256" : "335197479a7fb97ed0ce913ecbca7cab73a35847df6104ff52e02a0d2662c859",
+      "thumbnailSHA256" : "a58abe190af2bb3d936a85badfbd884bf73b337ec1f89aff90b2fe4c36cbbc7f",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Schwarzkopf-thumb.hxartpack",
-      "updatedAt" : "2026-11-23T10:09:36Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-23T10:09:36Z",
@@ -3955,12 +3955,12 @@
       "category" : "Toys",
       "id" : "Hannah-Settlers-of-Catan.png",
       "imageFileExtension" : "png",
-      "imageSHA256" : "26da425b3b863e401103308ca57808fae1286578e7c296cdfde31f0514f500f4",
+      "imageSHA256" : "d82a44b31c0cec35aa6ebc9d1720f95973ab8458e79224d053eb076379a1f690",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Settlers-of-Catan-image.hxartpack",
       "thumbnailFileExtension" : "png",
-      "thumbnailSHA256" : "81ce51d4d83c42370c7fa956184cd6eb1a85b1f454c1132399470bfb72e81ad2",
+      "thumbnailSHA256" : "132e2de8b71445c56720169f9599c101c3a3a55a63476895476f25b15b55bf3c",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Settlers-of-Catan-thumb.hxartpack",
-      "updatedAt" : "2026-11-23T10:09:36Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-23T10:09:36Z",
@@ -4067,12 +4067,12 @@
       "category" : "Photography",
       "id" : "Hannah-Terry-ONeill.jpg",
       "imageFileExtension" : "jpg",
-      "imageSHA256" : "d1db35aaf71856991a3fd63b600c89f904b3b31e835ec13b239f778442311ebb",
+      "imageSHA256" : "9a8cb768bb9b6ad21b1ba4b43dc6b1dcdb1edf1b6aff2a8e60fb41881899c920",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Terry-ONeill-image.hxartpack",
       "thumbnailFileExtension" : "jpg",
-      "thumbnailSHA256" : "c75a631100b9eb2fc4fbf393c36992fc2ee33d208526911d2274f155e07e237c",
+      "thumbnailSHA256" : "d378ef5d0c8405b05efc841d3e6d64d0f232098ea7aeca346f2e0f38b4e8076b",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Terry-ONeill-thumb.hxartpack",
-      "updatedAt" : "2026-11-23T10:09:36Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-18T06:28:02Z",
@@ -4249,12 +4249,12 @@
       "category" : "Photography",
       "id" : "Hannah-Vivian-Maier.jpg",
       "imageFileExtension" : "jpg",
-      "imageSHA256" : "7cc5faec93b492c4cd6bd8b48b1e7f0dcded68be5fcf4b84ce2f32c0b8f2268c",
+      "imageSHA256" : "c6153ecf1ce10b1501f664b821a50a9bcaaf38c1489a27713fd68a3ffe731f3e",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Vivian-Maier-image.hxartpack",
       "thumbnailFileExtension" : "jpg",
-      "thumbnailSHA256" : "4fdbaf50cb558ff7fd590dd851dd175ae77be735e76885603e179d5b9b4e09f6",
+      "thumbnailSHA256" : "109a7b75ee42ab5e66e1999df4b9f7fd5d791e13ccb40067e8bb24daae7687db",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Vivian-Maier-thumb.hxartpack",
-      "updatedAt" : "2026-11-23T10:09:36Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-23T10:09:36Z",
@@ -4291,12 +4291,12 @@
       "category" : "Architecture",
       "id" : "Hannah-Walter-Burley-Griffin.jpg",
       "imageFileExtension" : "jpg",
-      "imageSHA256" : "912a90020b4ca62856ad0788ccfdf35cf40ca44e3157b1cc823eb5782f348ee3",
+      "imageSHA256" : "15095a3915b6f425b4e8eabc8b9059ffbb8b6d7afea2a2f86515eba6db1d4e31",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Walter-Burley-Griffin-image.hxartpack",
       "thumbnailFileExtension" : "jpg",
-      "thumbnailSHA256" : "fe638e69b59bff6ab5e87cda3cba70ef0b52aeb82afa407c854c9c796418e659",
+      "thumbnailSHA256" : "b14bae8b05f3f2cc612625e5b09943ad37e85d3f344dc3831ac5c911845607ee",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Walter-Burley-Griffin-thumb.hxartpack",
-      "updatedAt" : "2026-11-23T10:09:36Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-23T10:09:36Z",
@@ -4347,12 +4347,12 @@
       "category" : "Brands",
       "id" : "Hannah-Wendys.png",
       "imageFileExtension" : "png",
-      "imageSHA256" : "9fe43a40077df80b251ce19e49ad49198fadbf9154955ef7b3e133d1abc18166",
+      "imageSHA256" : "1fa3894c56e175412f4298a2470dceb5e50bdb5b58b692f57050893a242845ed",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Wendys-image.hxartpack",
       "thumbnailFileExtension" : "png",
-      "thumbnailSHA256" : "39d2f0a963fbb91b28e61ad237001c69e13244e01f8d5e0f7a0dabf9c0c8b0a0",
+      "thumbnailSHA256" : "59378123182e30f59667a6d19a46644ab8b41aec5880b221b0a3abe45aa0e338",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Wendys-thumb.hxartpack",
-      "updatedAt" : "2026-11-16T02:20:21Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-23T10:09:36Z",
@@ -4417,12 +4417,12 @@
       "category" : "Immersive & installation",
       "id" : "Hannah-Yayoi-Kusama.jpg",
       "imageFileExtension" : "jpg",
-      "imageSHA256" : "419d22ba3ed7877e13dbc92b0b926e14fbecfaaed75da6795f1d5cc8fa35f67a",
+      "imageSHA256" : "1dac4c0f37dfb302e73324e862732670d182fd42be68ab33a2eccef66ec3186b",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Yayoi-Kusama-image.hxartpack",
       "thumbnailFileExtension" : "jpg",
-      "thumbnailSHA256" : "fd753130136fae6797e2bd4da8261c0543369e016d5079daac16fc3ef96c0891",
+      "thumbnailSHA256" : "0eceddd032583b2a9c0408ee195d491219c393ad9586e0a929419392497c4143",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Yayoi-Kusama-thumb.hxartpack",
-      "updatedAt" : "2026-11-23T10:09:36Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-23T10:09:36Z",
@@ -4431,12 +4431,12 @@
       "category" : "Photography",
       "id" : "Hannah-Yevonde-Middleton.jpg",
       "imageFileExtension" : "jpg",
-      "imageSHA256" : "bc049cc35403ba524e5c4194c1c3a5cdafc00b6b79f9161b3de383cfd28610a6",
+      "imageSHA256" : "d1b01484bb1d68b07b9e6972f2c7d669460761e4266cec392c97c445a13c29a8",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Yevonde-Middleton-image.hxartpack",
       "thumbnailFileExtension" : "jpg",
-      "thumbnailSHA256" : "50db2c10b608153e75ad9353b54aae56f70bb28c67c7d046063f3e0d3439ef7c",
+      "thumbnailSHA256" : "2c39d553f5f7343c3569cb1574e39cd38b39b34fd6614fd59ae285b14bce2a91",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Yevonde-Middleton-thumb.hxartpack",
-      "updatedAt" : "2026-11-23T10:09:36Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-23T10:09:36Z",
@@ -4445,12 +4445,12 @@
       "category" : "Immersive & installation",
       "id" : "Hannah-Yoko-Ono.jpg",
       "imageFileExtension" : "jpg",
-      "imageSHA256" : "4000f8d05fc934a4243a0b1203367b47713b39b929b67307d61bb4200d7feeee",
+      "imageSHA256" : "3623d567c4a305968e87bcaa893814b5e894db5cd1b1feb38e689d0898643cb7",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Yoko-Ono-image.hxartpack",
       "thumbnailFileExtension" : "jpg",
-      "thumbnailSHA256" : "5f13be9d3abd94075c6010799268df4a369615c966a8a093543743d1a0727708",
+      "thumbnailSHA256" : "9f9bf8f08e5deabd0de240b7792935221bf0da53893c27fe69a64109c8ea7e74",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Yoko-Ono-thumb.hxartpack",
-      "updatedAt" : "2026-11-23T10:09:36Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-23T10:09:36Z",
@@ -4487,12 +4487,12 @@
       "category" : "Architecture",
       "id" : "Hannah-Zaha-Hadid.jpg",
       "imageFileExtension" : "jpg",
-      "imageSHA256" : "b33bcaa8697558eb0cb1c09222d18f4beb7dbfbb4cc228c42423a9c211a2f740",
+      "imageSHA256" : "f0d477a3e733f2d225fd876486f57afb3ff6c3e68c3de72b8637fb690e6febc5",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Zaha-Hadid-image.hxartpack",
       "thumbnailFileExtension" : "jpg",
-      "thumbnailSHA256" : "f4181033fff44af54e88f27cece1a025fc9165f871c9b7f7694466e93748b5ef",
+      "thumbnailSHA256" : "91854baeab5429bb80dde23dddb85f0852bc5f23253c5a3e4e7d2c6171e1c857",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Zaha-Hadid-thumb.hxartpack",
-      "updatedAt" : "2026-11-23T10:09:36Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-23T10:09:36Z",
@@ -4515,12 +4515,12 @@
       "category" : "Paintings",
       "id" : "Hannah-Edouard-Vuillard.jpg",
       "imageFileExtension" : "jpg",
-      "imageSHA256" : "af75913f4f93d64d9093054645fe242fa24d29ba95fb4444e78784ebe875978e",
+      "imageSHA256" : "d023038b6aa37981daea89daeee50103cda639d59f6e5eb14c03b3ba5d76a19b",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Edouard-Vuillard-image.hxartpack",
       "thumbnailFileExtension" : "jpg",
-      "thumbnailSHA256" : "639a3a4d5eff9ed959fda128bc45c648a0c83a6acbfc0b8df2c9c1c4f39ee696",
+      "thumbnailSHA256" : "2bf668e8050d6bd7a10e5bd68c846616cbf411e288165215c625fc9b21312e6c",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Edouard-Vuillard-thumb.hxartpack",
-      "updatedAt" : "2026-11-23T10:09:36Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-23T10:09:36Z",
@@ -4543,12 +4543,12 @@
       "category" : "Movies",
       "id" : "Hannah-Lara-Croft-Tomb-Raider.png",
       "imageFileExtension" : "png",
-      "imageSHA256" : "61f7a8ac1314b5e3318d54d5715034ec6bd154d05c5dc34f2450b8acd7763698",
+      "imageSHA256" : "28b2ce3d98e827700a325c4ccde8b477c3789525c5035f15ffad214b30b697dd",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Lara-Croft-Tomb-Raider-image.hxartpack",
       "thumbnailFileExtension" : "png",
-      "thumbnailSHA256" : "56652cfbcab6adf65c237436e967a6c036212432a0f9c296bb614ea725cd6bcd",
+      "thumbnailSHA256" : "fe1555b7390fcf8ef51f5386320e3722ac01c3dfc4f56b021a0c792fa4ca99b2",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Lara-Croft-Tomb-Raider-thumb.hxartpack",
-      "updatedAt" : "2026-11-26T00:12:11Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-26T00:12:11Z",
@@ -4557,12 +4557,12 @@
       "category" : "Movies",
       "id" : "Hannah-Amelie.png",
       "imageFileExtension" : "png",
-      "imageSHA256" : "6ff0b4cee8f58b01c40f115b3a8af42363d193a1048d9071a54efda862c8a656",
+      "imageSHA256" : "2ae0345a96891364ea5dee2d6db25026c86bf13d34c1500d815461dec177e67f",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Amelie-image.hxartpack",
       "thumbnailFileExtension" : "png",
-      "thumbnailSHA256" : "bc922459c58435683b61635086336aad83135422ccbf1894468fd1f461a09041",
+      "thumbnailSHA256" : "597286cd68ba6415d0f5c28484c563755ac321c8cb5e80c0c44321a0db1e5193",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Amelie-thumb.hxartpack",
-      "updatedAt" : "2026-11-26T00:12:11Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-26T00:12:11Z",
@@ -4599,12 +4599,12 @@
       "category" : "Movies",
       "id" : "Hannah-Legally-Blonde.png",
       "imageFileExtension" : "png",
-      "imageSHA256" : "757b83056b7cddbd3e549154fea627da58df6bdebba81f6c91bd9bd73326910b",
+      "imageSHA256" : "8e152b5de21b2e83d5c61d3fb9a5ca42a1290091a6abf54e33747bbd2be1f39b",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Legally-Blonde-image.hxartpack",
       "thumbnailFileExtension" : "png",
-      "thumbnailSHA256" : "fd153014ef6b9718642a9b86c1c821a4642906126b0787327324ae07d653c4d3",
+      "thumbnailSHA256" : "dae6b76e27b06c0034dea70119dad3b73fa5a9f221c55b6d6e5a4fd2622c571d",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Legally-Blonde-thumb.hxartpack",
-      "updatedAt" : "2026-11-27T03:17:28Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-26T00:12:11Z",
@@ -4627,12 +4627,12 @@
       "category" : "Movies",
       "id" : "Hannah-The-Devil-Wears-Prada.png",
       "imageFileExtension" : "png",
-      "imageSHA256" : "c682630198d39b9764bcb7a7d0c6fb3e6046538356e1d8ffe9300b633a5608ad",
+      "imageSHA256" : "c8eb5ed5d7f494ee55ecb31407c3c86946a8f29d97b61c5ccb6d573192b0ce42",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-The-Devil-Wears-Prada-image.hxartpack",
       "thumbnailFileExtension" : "png",
-      "thumbnailSHA256" : "c470bd5733b7137f365786c0bcdd4bc8a50767b5a4770524f0e554a513d15cdb",
+      "thumbnailSHA256" : "29881784b6131949aea02f7b54f3277eaf6fa4a93acd00cbffa415ab180cbedd",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-The-Devil-Wears-Prada-thumb.hxartpack",
-      "updatedAt" : "2026-11-27T03:17:28Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-26T05:32:25Z",
@@ -4655,12 +4655,12 @@
       "category" : "Movies",
       "id" : "Hannah-Mary-Poppins.png",
       "imageFileExtension" : "png",
-      "imageSHA256" : "e09e57c89df123966e5ea8c9ebadff232fcf58209d16753adb3d2487e70ec0dc",
+      "imageSHA256" : "b0d7ab699ba709a1328e9532ec3419a4bd31d532ff5d73f981521c059d66c7e1",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Mary-Poppins-image.hxartpack",
       "thumbnailFileExtension" : "png",
-      "thumbnailSHA256" : "0341350a02b6f1de425c104a615e0c5f4839f08c583a07929303ccb54d2e3e80",
+      "thumbnailSHA256" : "63ec905267b2c4f2b54d3576799f9d00279785ec9f4f6e78b267e3c63f0ab5fb",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Mary-Poppins-thumb.hxartpack",
-      "updatedAt" : "2026-11-26T05:32:25Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-26T05:32:25Z",
@@ -4669,12 +4669,12 @@
       "category" : "Movies",
       "id" : "Hannah-The-Sound-of-Music.png",
       "imageFileExtension" : "png",
-      "imageSHA256" : "8eb1ac302c41bd41f18f3bbc0ed34e0bb84b85b6755393056ee69658acb5cff9",
+      "imageSHA256" : "30f31384f439fd47d544713fe245ad19562ef06637a42bf0ad0620099f1cf84a",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-The-Sound-of-Music-image.hxartpack",
       "thumbnailFileExtension" : "png",
-      "thumbnailSHA256" : "80da3b0aa4ef47ffbe74f9bdf000fa54dc25988918bcf0df0b014ec92efbd237",
+      "thumbnailSHA256" : "420e988486ed93cfaf6bd577c3d8d0364f68e61e82eea95350d1ab3ad17e20b6",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-The-Sound-of-Music-thumb.hxartpack",
-      "updatedAt" : "2026-11-26T05:32:25Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-26T05:32:25Z",
@@ -4697,12 +4697,12 @@
       "category" : "Movies",
       "id" : "Hannah-Black-Swan.png",
       "imageFileExtension" : "png",
-      "imageSHA256" : "36da522b7cbef781909e91b161427a162d1427bbd7720a824e3c81e38577b4cb",
+      "imageSHA256" : "5c5155434d2fe478c9d81cac5a64d8ca39e6e7d160059fab552b48b252c9fb25",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Black-Swan-image.hxartpack",
       "thumbnailFileExtension" : "png",
-      "thumbnailSHA256" : "e4f9ad03f8e788a2c306def4191ba6a1530db278ea4503138202f3921cfd08d9",
+      "thumbnailSHA256" : "466b7b40db27657d9b2a9c620b018873c92e9bb6a88931416cab376cea749322",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Black-Swan-thumb.hxartpack",
-      "updatedAt" : "2026-11-26T06:00:22Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-26T05:32:25Z",
@@ -4725,12 +4725,12 @@
       "category" : "Movies",
       "id" : "Hannah-Marie-Antoinette.png",
       "imageFileExtension" : "png",
-      "imageSHA256" : "e84d97f7e329f45e961f2a4921d326d2920c9c3645cbf28f6f4915678aac9754",
+      "imageSHA256" : "91f9e181777dbc3a7cbab9f656da83a06c4c4c17e8f2aa9688b57be64c42b07d",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Marie-Antoinette-image.hxartpack",
       "thumbnailFileExtension" : "png",
-      "thumbnailSHA256" : "08ba6285191f5152626b66894e9d0b8f2d66ff3d867b63533466f0c4e86909a4",
+      "thumbnailSHA256" : "c27faf3fa91ee1eccc7c83c97d109e305922bbcf190b395520a7a86b9c548450",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Marie-Antoinette-thumb.hxartpack",
-      "updatedAt" : "2026-11-27T03:17:28Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-26T05:32:25Z",
@@ -4753,12 +4753,12 @@
       "category" : "Movies",
       "id" : "Hannah-The-Princess-Diaries.png",
       "imageFileExtension" : "png",
-      "imageSHA256" : "7a88b6ebe65203576ef8d3f15b8a5cfe6d0e1894de7014af4e33c2b7ebc8bdfa",
+      "imageSHA256" : "2920388ca1d09789356b88532f10f15995eab4767a0330586471aaaf474e7086",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-The-Princess-Diaries-image.hxartpack",
       "thumbnailFileExtension" : "png",
-      "thumbnailSHA256" : "87e07ce0a44ab4774d08978bcd4d1213ea7f1ffd5d3730ccd619454393d11230",
+      "thumbnailSHA256" : "c673083c0d4093435951b6fa0f3d21f52e6c28a702c1066d361a1fc86ad2ab15",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-The-Princess-Diaries-thumb.hxartpack",
-      "updatedAt" : "2026-11-26T05:32:25Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-26T05:32:25Z",
@@ -4767,12 +4767,12 @@
       "category" : "Television",
       "id" : "Hannah-The-Crown.png",
       "imageFileExtension" : "png",
-      "imageSHA256" : "24f41d3205c66e4131a070e06b7510a1d92b6087f46c9f8e184a3cec834cf19d",
+      "imageSHA256" : "e6f7c12baeb8a63da5840cb3eeb766fb49a22f65b9b8c1b857712ef3092fac1c",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-The-Crown-image.hxartpack",
       "thumbnailFileExtension" : "png",
-      "thumbnailSHA256" : "dfdda0fe46973792a3bd39cb755bc1c432d0c0165ad7a8e0eac57c72cce9a5db",
+      "thumbnailSHA256" : "1b36aae33cf40f5ba1e59b2b047a9b3e3964e6ce9e5d65674e7968e928a3796c",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-The-Crown-thumb.hxartpack",
-      "updatedAt" : "2026-11-26T06:00:22Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-26T05:32:25Z",
@@ -4795,12 +4795,12 @@
       "category" : "Television",
       "id" : "Hannah-Bewitched.png",
       "imageFileExtension" : "png",
-      "imageSHA256" : "089cd2d27b409ff731b3c88ee05e3d7e605d31f60072956d7c5aaa8ccb06e61e",
+      "imageSHA256" : "9dfca114d1268c39448e6ef04c9158aaf06897ca416da6bfa86a73cfdac709a4",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Bewitched-image.hxartpack",
       "thumbnailFileExtension" : "png",
-      "thumbnailSHA256" : "6a003f8f2768e51bce5537a2db664ce7ce0d2a636144daf234d1b428c1c56213",
+      "thumbnailSHA256" : "9bd86667d581b24bb6021a3890559378a81609a2e1a1382a66b668a2b16b15fb",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Bewitched-thumb.hxartpack",
-      "updatedAt" : "2026-11-26T05:32:25Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-26T05:32:25Z",
@@ -4809,12 +4809,12 @@
       "category" : "Television",
       "id" : "Hannah-The-Queens-Gambit.png",
       "imageFileExtension" : "png",
-      "imageSHA256" : "41a1a60ccd4d6cee548a2bfb371020c5eb76b6242eb3e8641f5db668344674d5",
+      "imageSHA256" : "aa454699c32e1cce99653b5ba6ce7992d8bf9c9c4391d50ef40deb6a358ab8c7",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-The-Queens-Gambit-image.hxartpack",
       "thumbnailFileExtension" : "png",
-      "thumbnailSHA256" : "1ff63c84499523f17a8e38da6db4713039d8ccde4764a4ff07f3345f675ec16c",
+      "thumbnailSHA256" : "df93dd52ba705f347c24c3b0dd7c36e13245f794f3fa6f178120840299681b09",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-The-Queens-Gambit-thumb.hxartpack",
-      "updatedAt" : "2026-11-26T05:32:25Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-26T05:32:25Z",
@@ -4823,12 +4823,12 @@
       "category" : "Television",
       "id" : "Hannah-Absolutely-Fabulous.png",
       "imageFileExtension" : "png",
-      "imageSHA256" : "73926e7582b4ca31e39445b97b5d9f7ae1700d3acf005363134706ab9e533f7e",
+      "imageSHA256" : "688f7baca90652b36c3410a5e1f9d3682e9cff5a4bd238f7938d1c03ec74b5a1",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Absolutely-Fabulous-image.hxartpack",
       "thumbnailFileExtension" : "png",
-      "thumbnailSHA256" : "14e6965801116e54340ade2f17b664eceabc25ef51997426c3267a8fdf2a1054",
+      "thumbnailSHA256" : "083fbb75f112063adae8995ce5b54905000da19156e5232cfe396e316ef6ae73",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Absolutely-Fabulous-thumb.hxartpack",
-      "updatedAt" : "2026-11-26T05:32:25Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-26T05:32:25Z",
@@ -4837,12 +4837,12 @@
       "category" : "Television",
       "id" : "Hannah-Sex-and-the-City.png",
       "imageFileExtension" : "png",
-      "imageSHA256" : "ee37adf4b081c834ed812aca688cc446a47630b6c3d50954b45f58052b7ad8c5",
+      "imageSHA256" : "66f7583d3c8f9857c12dc650c17494ce69bbd5d9f439386676c16281064458de",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Sex-and-the-City-image.hxartpack",
       "thumbnailFileExtension" : "png",
-      "thumbnailSHA256" : "b00d3205bbf3b7abd056a295a536c8ca4baac3c6e299eeb3a6d2af7a35daa6a7",
+      "thumbnailSHA256" : "09467811a50d6385f921bd01c37f428434fad5e479201476c56a8d71f84238fe",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Sex-and-the-City-thumb.hxartpack",
-      "updatedAt" : "2026-11-26T06:00:22Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-26T05:32:25Z",
@@ -4907,12 +4907,12 @@
       "category" : "Albums",
       "id" : "Hannah-Horses.png",
       "imageFileExtension" : "png",
-      "imageSHA256" : "7725caa2d1cb2e3f161d9800c9ea90b10d6448da3f027e4bb9e6a91ebfdb5f78",
+      "imageSHA256" : "bc6038004b7b5067823d4a9058818ddb85d1a7a8395568261fc173819334b3bf",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Horses-image.hxartpack",
       "thumbnailFileExtension" : "png",
-      "thumbnailSHA256" : "5adf7699c4108dd752442b0def173b47b87fc01973c531682bd3cab640727660",
+      "thumbnailSHA256" : "0a63ba7c4d82d17fe7feb9b02b2851d84bf0befd9fd35f29b60c925ee47de7ed",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Horses-thumb.hxartpack",
-      "updatedAt" : "2026-11-26T10:11:38Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-26T10:11:38Z",
@@ -4921,12 +4921,12 @@
       "category" : "Albums",
       "id" : "Hannah-Hounds-of-Love.png",
       "imageFileExtension" : "png",
-      "imageSHA256" : "933aaaafa5d703d557d418f80ffc1f36fe8f336990106ecbf68eb62c1f7dc8f8",
+      "imageSHA256" : "577c6c5982ddd4d38b238b69eba3e4d08f45694c92d7f7cc5d6597bcce76ab06",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Hounds-of-Love-image.hxartpack",
       "thumbnailFileExtension" : "png",
-      "thumbnailSHA256" : "49949510692ded122aee7e2263c9efe7b995cfce6c8a9c3663b09c8bf4306590",
+      "thumbnailSHA256" : "efbb2bf70c6722ad05061858a4b4ae569f41a2b74df4d33563ac1590bcb3c972",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Hounds-of-Love-thumb.hxartpack",
-      "updatedAt" : "2026-11-26T11:12:59Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-26T10:11:38Z",
@@ -4935,12 +4935,12 @@
       "category" : "Albums",
       "id" : "Hannah-Back-to-Black.png",
       "imageFileExtension" : "png",
-      "imageSHA256" : "7a727e3933214c022ecc4d5ce8a340534d7786920ec2dc20eb1bc19fcb3987b8",
+      "imageSHA256" : "4c88304e02936815a04697ab672d22471a95704a53ef5be9020c72840e89e49b",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Back-to-Black-image.hxartpack",
       "thumbnailFileExtension" : "png",
-      "thumbnailSHA256" : "0c89c5d83fd96278f3fa5e3e313ed650920039015c5f5d21e1c633d329ebd11f",
+      "thumbnailSHA256" : "c0130cd2727ec2bed883ccb38e0b6cc3b5a859c9965b82ec2e1b020155bbfdc7",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Back-to-Black-thumb.hxartpack",
-      "updatedAt" : "2026-11-26T10:11:38Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-26T10:11:38Z",
@@ -5005,12 +5005,12 @@
       "category" : "Animation & comics",
       "id" : "Hannah-101-Dalmatians.png",
       "imageFileExtension" : "png",
-      "imageSHA256" : "250f2ee3a63ff64898a47b543a50ff0de5d54ba4b227527375ac70bb8fa902a9",
+      "imageSHA256" : "4e5899ce5dbf60af3927ddb08ce178ae5a02d296be9ab2471ded5a438c8e7bbe",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-101-Dalmatians-image.hxartpack",
       "thumbnailFileExtension" : "png",
-      "thumbnailSHA256" : "df2f43bc3fa919161cc660806daf96eb6e9c9952dcc62dd2a25cb751bfc3595f",
+      "thumbnailSHA256" : "8fa081a6ae69f3b84f9fe60c0cd0bfc57d961d213a53d93bd60010057e7c7f41",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-101-Dalmatians-thumb.hxartpack",
-      "updatedAt" : "2026-11-27T09:41:36Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-27T09:41:36Z",
@@ -5019,12 +5019,12 @@
       "category" : "Movies",
       "id" : "Hannah-101-Cavoodles-Movie.png",
       "imageFileExtension" : "png",
-      "imageSHA256" : "c05e14baba24dffbca1b0c9ff903701ee6a3fcfd4be8eb0cfa07dbf168d91c67",
+      "imageSHA256" : "71d22c6fb65d33afea84a2e6c25f9540c09426498c730dccf4841f767ecabfda",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-101-Cavoodles-Movie-image.hxartpack",
       "thumbnailFileExtension" : "png",
-      "thumbnailSHA256" : "8343ccc097047c7180f92856872c626623f2b0f10c97e541ec7025e527b21d5c",
+      "thumbnailSHA256" : "5b1d33acea6e2367ba1a9f86161822bfe58a3474daa212935be3081dc7ecd3dd",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-101-Cavoodles-Movie-thumb.hxartpack",
-      "updatedAt" : "2026-11-27T09:41:36Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-27T10:28:33Z",
@@ -5033,12 +5033,12 @@
       "category" : "Television",
       "id" : "Hannah-Get-Smart.png",
       "imageFileExtension" : "png",
-      "imageSHA256" : "e6d9c4f03b13aa47d77ed71564d3e420e1bd64f7f758e55d39ec4b000a02254d",
+      "imageSHA256" : "29f2c96af68fd8ce675bc16339baf254be569f14d030a48c2baaa9230e13e435",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Get-Smart-image.hxartpack",
       "thumbnailFileExtension" : "png",
-      "thumbnailSHA256" : "9322d9f7b13961ab8299e1be114d31a2e0c9b873b63d459a6ee4871acbce2ecf",
+      "thumbnailSHA256" : "79f618fc601229eeb3162cadf98dee6efda1cae1fbd50fa70d2eb6ede188c894",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Get-Smart-thumb.hxartpack",
-      "updatedAt" : "2026-11-27T10:28:33Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-27T10:28:33Z",
@@ -5047,12 +5047,12 @@
       "category" : "Albums",
       "id" : "Hannah-Tapestry.png",
       "imageFileExtension" : "png",
-      "imageSHA256" : "a944343f55299ef839b87a224a219d43ebfd89c428c17e891f38bf5c8bbd0f13",
+      "imageSHA256" : "72ac6bacb4d8c97e72dd7d4001439d3a7ccaeabf69c78011f6a39083215804e3",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Tapestry-image.hxartpack",
       "thumbnailFileExtension" : "png",
-      "thumbnailSHA256" : "e05fc7fcf98177f4d9ce5c7d1f7dfdb4eeadd527d6ec7d465965d73b12154f77",
+      "thumbnailSHA256" : "ee52e02dcbc013ce12f95eb711295e01bfc7c8430696236441785d61900f984b",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Tapestry-thumb.hxartpack",
-      "updatedAt" : "2026-11-27T10:28:33Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-27T10:28:33Z",
@@ -5061,12 +5061,12 @@
       "category" : "Albums",
       "id" : "Hannah-The-Miseducation-of-Lauryn-Hill.png",
       "imageFileExtension" : "png",
-      "imageSHA256" : "883e9beb5582f2298151d789d5b703b11eb7dc20c807e2c13317c7e28ab68888",
+      "imageSHA256" : "7f5ae1db721badd7e2ef200a55b63c5b99966ffa3e330c3f1c249772c64b9180",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-The-Miseducation-of-Lauryn-Hill-image.hxartpack",
       "thumbnailFileExtension" : "png",
-      "thumbnailSHA256" : "d965b70f17abf86c0556822e1d0518e192939eab2b14d61a18896963080cd426",
+      "thumbnailSHA256" : "ac561393cb32fbc667e95c367d39eda0e5bc49f3269ede4deaa8cb902ae26304",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-The-Miseducation-of-Lauryn-Hill-thumb.hxartpack",
-      "updatedAt" : "2026-11-27T10:28:33Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-27T10:28:33Z",
@@ -5089,12 +5089,12 @@
       "category" : "Albums",
       "id" : "Hannah-Whipped-Cream-and-Other-Delights.png",
       "imageFileExtension" : "png",
-      "imageSHA256" : "91bab91e3603005598b7282298a9c8b7145a8f33b1da0985dbbd1aeb27ccc78c",
+      "imageSHA256" : "68afaee4b5443e0c931de5e6bd0e0baf728713922009c684a43ea64b75d14345",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Whipped-Cream-and-Other-Delights-image.hxartpack",
       "thumbnailFileExtension" : "png",
-      "thumbnailSHA256" : "b310103734d787c62d45617824aee0091ca49f66b46007dc5650d4c6ebccbc3e",
+      "thumbnailSHA256" : "d2a21024146110b636fc56b785348fbc8b5db0487bac93b1cc2500a90f7aef67",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Whipped-Cream-and-Other-Delights-thumb.hxartpack",
-      "updatedAt" : "2026-11-27T10:28:33Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-27T10:28:33Z",
@@ -5103,12 +5103,12 @@
       "category" : "Albums",
       "id" : "Hannah-Siren.png",
       "imageFileExtension" : "png",
-      "imageSHA256" : "ee7fd81b84a03ec3c5e362fbd0e922dbb4bd35d7bfd8ec39e394f777c95379c1",
+      "imageSHA256" : "3a7f9555d1ecb7d012dc9a74a2aa3213d38455c8203ef089117797679be2efdb",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Siren-image.hxartpack",
       "thumbnailFileExtension" : "png",
-      "thumbnailSHA256" : "eadcb2e12152d42fd40b40835240bfef18df53fcebd5f5cb32bcace270c2e58a",
+      "thumbnailSHA256" : "af15463865c6e87db431ce017c1a49f1158c6faf5c43603f287687f0aeb9e097",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Siren-thumb.hxartpack",
-      "updatedAt" : "2026-11-27T10:28:33Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-27T10:28:33Z",
@@ -5131,12 +5131,12 @@
       "category" : "Albums",
       "id" : "Hannah-Island-Life.png",
       "imageFileExtension" : "png",
-      "imageSHA256" : "e03da213eb820fba2bfbdd0b77bf2ed7bc3cce52b0b59087454bbbcadbacffe0",
+      "imageSHA256" : "170f10d7f70708dd4b8dd3a58743e8aae57a2aae2f7e3a14d28ec9969c7132e7",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Island-Life-image.hxartpack",
       "thumbnailFileExtension" : "png",
-      "thumbnailSHA256" : "5b705e8aa97eb1954b71519bebbeb93d705b071b541a49c7ae33f3ab69204bf5",
+      "thumbnailSHA256" : "142b27a42a5c78dbf8a3bc39951d317dc184ad18b37d65bd6d15ff11e8fdb213",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Island-Life-thumb.hxartpack",
-      "updatedAt" : "2026-11-27T10:28:33Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-27T10:28:33Z",
@@ -5145,12 +5145,12 @@
       "category" : "Albums",
       "id" : "Hannah-Control.png",
       "imageFileExtension" : "png",
-      "imageSHA256" : "4b856add5141b6767aaeef8926aa8c826f29c8ff26482bc01bd61442adb5f535",
+      "imageSHA256" : "1ced26935f27f047f6a5cd1655d67d5a1b0442e7c0eabf9f8858ffa3d004cbca",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Control-image.hxartpack",
       "thumbnailFileExtension" : "png",
-      "thumbnailSHA256" : "80767d2e7dbf75fbff2dd1f3d143ad0e4bda9131057e1293e04d9df7b799996c",
+      "thumbnailSHA256" : "a6197bb3bf4dd7c985b0e820e47360ba165af7fd9616647f4dcb1ea768d8a9cd",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Control-thumb.hxartpack",
-      "updatedAt" : "2026-11-27T10:28:33Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-27T10:28:33Z",
@@ -5159,12 +5159,12 @@
       "category" : "Albums",
       "id" : "Hannah-The-Cars.png",
       "imageFileExtension" : "png",
-      "imageSHA256" : "bee0604616aa97b4654bd8c5c06cebae9ab227771adb67f0db687db4bab4ac5f",
+      "imageSHA256" : "57d39a6f47091cb969440ea0101e2290b8802549feea8cb4f30de88c8e6a941d",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-The-Cars-image.hxartpack",
       "thumbnailFileExtension" : "png",
-      "thumbnailSHA256" : "77c63f4cd3c6d2f334866aefab9cb8073932448239c91ad38de1f977c6a6d92d",
+      "thumbnailSHA256" : "192a5d476bf31a5d29a88946fa2080280db31aaeb09e00ce378545ee4510b1f0",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-The-Cars-thumb.hxartpack",
-      "updatedAt" : "2026-11-27T10:28:33Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-27T23:01:40Z",
@@ -5173,12 +5173,12 @@
       "category" : "Albums",
       "id" : "Hannah-Like-a-Prayer.png",
       "imageFileExtension" : "png",
-      "imageSHA256" : "7c7dc271e51fff0aab0f576dc7e2879a1fab131f67c6e2a289ca3868cda55f7c",
+      "imageSHA256" : "9a89712b188822508d55edbbb42e4cc3e01ca6282d55c8088c9bebcbe1257014",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Like-a-Prayer-image.hxartpack",
       "thumbnailFileExtension" : "png",
-      "thumbnailSHA256" : "4862d7d3a8856b18383154842e954201756bee01524ca8929929daadaabf5f47",
+      "thumbnailSHA256" : "66a7c507d4884077a54fb1af2691665ca1a03848a097d042cdec1b08835e134e",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Like-a-Prayer-thumb.hxartpack",
-      "updatedAt" : "2026-11-27T23:01:40Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-27T23:01:40Z",
@@ -5187,12 +5187,12 @@
       "category" : "Albums",
       "id" : "Hannah-Shes-So-Unusual.png",
       "imageFileExtension" : "png",
-      "imageSHA256" : "ad1143a41b161a2cfcf73b9a65521e3f3f4476ef6305a8b9b0a6da07141c08c0",
+      "imageSHA256" : "c44a98f9a03c46c529bb5812bfba3baf74c104fb8197afdd0035f7a10f87789b",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Shes-So-Unusual-image.hxartpack",
       "thumbnailFileExtension" : "png",
-      "thumbnailSHA256" : "f28ed64fbdda66880f0eadcc002b76874ce39c001f9688acc126717d14e000bd",
+      "thumbnailSHA256" : "bb883c1b2c436c1a169fe941ae6395cee0dc5f082bede6a6d3f61e68ce567fce",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Shes-So-Unusual-thumb.hxartpack",
-      "updatedAt" : "2026-11-27T23:01:40Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-27T23:01:40Z",
@@ -5201,12 +5201,12 @@
       "category" : "Albums",
       "id" : "Hannah-Diamond-Life.png",
       "imageFileExtension" : "png",
-      "imageSHA256" : "0ba2d538102aa1c094d5657ef4fbe575fab889f4bcdd30e3fbd97ad2939eb584",
+      "imageSHA256" : "3731bb6607a671d3e7f0af0a2d4f172a7af48ebf82b091c83c2599dc8e038457",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Diamond-Life-image.hxartpack",
       "thumbnailFileExtension" : "png",
-      "thumbnailSHA256" : "6b7454bc41166330f2e1850a05781913dc49647c55f076efc90acef582fdc107",
+      "thumbnailSHA256" : "34609ee2040b20f7eba6b7b5f9410687f394e99dbdbeb7a5315b144295bcb8e4",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Diamond-Life-thumb.hxartpack",
-      "updatedAt" : "2026-11-27T23:01:40Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-27T23:01:40Z",
@@ -5215,12 +5215,12 @@
       "category" : "Albums",
       "id" : "Hannah-Private-Dancer.png",
       "imageFileExtension" : "png",
-      "imageSHA256" : "b5110d923c3fec8528882e7db35ea28cd1c17eb2d9d030fd189ee77feff4d823",
+      "imageSHA256" : "2b8394b733ab782e113f5051004fa19d236e4a39945e8790e7abced14af69c25",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Private-Dancer-image.hxartpack",
       "thumbnailFileExtension" : "png",
-      "thumbnailSHA256" : "763ff5fa69a2c5661b260764be51d39445d586b0506d141812ea65cd8d390402",
+      "thumbnailSHA256" : "342aafba610dfe0c47f5576e5850a0cdf6ca4218bc02e5b1a962434bd094fce6",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Private-Dancer-thumb.hxartpack",
-      "updatedAt" : "2026-11-27T23:01:40Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-27T23:01:40Z",
@@ -5229,12 +5229,12 @@
       "category" : "Albums",
       "id" : "Hannah-Homogenic.png",
       "imageFileExtension" : "png",
-      "imageSHA256" : "9583ce405699f7e665213bd927aa4ad6404ad97fc3df2324d555a8a9d6a5f57e",
+      "imageSHA256" : "6c4a6477be46ef1b39f657eaccf7dc3957889bb840ff870cc535089d03359b36",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Homogenic-image.hxartpack",
       "thumbnailFileExtension" : "png",
-      "thumbnailSHA256" : "92c5832bae651a6a821127b123eaacf6c91d506ac317caa851ef7004bcbde504",
+      "thumbnailSHA256" : "fc85965fb155704df0f4a19469408c13a35616cea416f59818961b07c5c195c4",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Homogenic-thumb.hxartpack",
-      "updatedAt" : "2026-11-27T23:01:40Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-27T23:01:40Z",
@@ -5243,12 +5243,12 @@
       "category" : "Albums",
       "id" : "Hannah-Lemonade.png",
       "imageFileExtension" : "png",
-      "imageSHA256" : "19068056bad8274e1e26d06cb4b3673929b445844a22c9bc423dad2a7195ea3c",
+      "imageSHA256" : "c32ab90b764b5a34736f86d708b00a327d177ab64e6076341e14c44e484aacad",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Lemonade-image.hxartpack",
       "thumbnailFileExtension" : "png",
-      "thumbnailSHA256" : "dcb3634a6c0742a5ca9d7f2015558ad3366f12664d76f4c04d1e2536e2008345",
+      "thumbnailSHA256" : "eb83e9b051383aabce01f7c595c6fca455872d1352278f0755f62861c22bd1d4",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Lemonade-thumb.hxartpack",
-      "updatedAt" : "2026-11-27T23:01:40Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-27T23:01:40Z",
@@ -5257,12 +5257,12 @@
       "category" : "Albums",
       "id" : "Hannah-Jagged-Little-Pill.png",
       "imageFileExtension" : "png",
-      "imageSHA256" : "3e48b9cc32b4de0e09c4a97200606f0189499f5260f50f0044dd0e1c2fec6912",
+      "imageSHA256" : "1f9d75225df2b59e2a02f346fcfdd5fcbb30a99dacde5d9e8b631dab5d005b5f",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Jagged-Little-Pill-image.hxartpack",
       "thumbnailFileExtension" : "png",
-      "thumbnailSHA256" : "d90601693c23adb7ce936b5033b9b4d7eb925fedc043681e1c05d250ba9cd878",
+      "thumbnailSHA256" : "2ab260d998a0cc3f5c7470ff29c80f1ac8a9f43d6cfca4d55aa95d8b2fff01a8",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Jagged-Little-Pill-thumb.hxartpack",
-      "updatedAt" : "2026-11-27T23:01:40Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-27T23:22:06Z",
@@ -5285,12 +5285,12 @@
       "category" : "Albums",
       "id" : "Hannah-Parallel-Lines.png",
       "imageFileExtension" : "png",
-      "imageSHA256" : "7fa14c61af11649d44005a20e2ccb6f93de5be274240326ae4579eb5acf3dcc0",
+      "imageSHA256" : "094401b0f7cce46db57f5cdc92adb59cef34b5f12c5de7f7dff95adeea3be2df",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Parallel-Lines-image.hxartpack",
       "thumbnailFileExtension" : "png",
-      "thumbnailSHA256" : "2730b32ebefe8e19580c319cd754ee3e96068d2b4524a997ba5f60dca5436a2d",
+      "thumbnailSHA256" : "372f4bd7693cae6634411429fa646c3559983912508ae450596e477bb103fd64",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Parallel-Lines-thumb.hxartpack",
-      "updatedAt" : "2026-11-27T23:22:06Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-27T10:28:33Z",
@@ -5299,12 +5299,12 @@
       "category" : "Albums",
       "id" : "Hannah-The-Freewheelin-Bob-Dylan.png",
       "imageFileExtension" : "png",
-      "imageSHA256" : "6e48023595bb4ad24a168763614cd347c2da319f305714714d433dadacaf3ac5",
+      "imageSHA256" : "12e210962ce37a6fdf61e83d93284de8026dfc7fac8b1bafe6f252b3abfcd490",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-The-Freewheelin-Bob-Dylan-image.hxartpack",
       "thumbnailFileExtension" : "png",
-      "thumbnailSHA256" : "6c875e5f9227d507a7d13be35468cbbcf7f6da4985fefd6057cd2cec43521f82",
+      "thumbnailSHA256" : "e8a68e80b1447de14f808d5fd0115d28fbe26fce8ace300ecf19b3b6f980c7f1",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-The-Freewheelin-Bob-Dylan-thumb.hxartpack",
-      "updatedAt" : "2026-11-27T23:22:06Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-27T10:28:33Z",
@@ -5313,12 +5313,12 @@
       "category" : "Television",
       "id" : "Hannah-I-Dream-of-Jeannie.png",
       "imageFileExtension" : "png",
-      "imageSHA256" : "e910d4b79d8c4a704f673578b9e9b2296c7bec699f75c7b63a7aa06f9628c0c2",
+      "imageSHA256" : "f7390050a82fd1598d89de7ca60afc9775d36e6cfb41968e90530920e148448c",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-I-Dream-of-Jeannie-image.hxartpack",
       "thumbnailFileExtension" : "png",
-      "thumbnailSHA256" : "0e4dee096fa7c81ceb1238e30cd6873239fe44fa6590c89c60de6777b5a3725b",
+      "thumbnailSHA256" : "3ca7a64b2864fb16c51077a3126d30d794e170143d6dbbce0d5114c9ffce567f",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-I-Dream-of-Jeannie-thumb.hxartpack",
-      "updatedAt" : "2026-11-27T23:22:06Z"
+      "updatedAt" : "2026-11-29T02:34:40Z"
     },
     {
       "addedAt" : "2026-11-28T22:12:06Z",
@@ -5449,5 +5449,5 @@
     "Hannah-Salisbury-Road.png"
   ],
   "schemaVersion" : 2,
-  "updated" : "2026-11-29T00:43:13Z"
+  "updated" : "2026-11-29T02:34:40Z"
 }
