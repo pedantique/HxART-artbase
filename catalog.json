@@ -889,12 +889,12 @@
       "category" : "Brands",
       "id" : "Hannah-Dan-Murphys.png",
       "imageFileExtension" : "png",
-      "imageSHA256" : "b692b0b9151f1b613dba15d9da6124c6b7845aa2ff80da37a733348b700d55c7",
+      "imageSHA256" : "2012dde3c00ec3d6c99b0f0ef08f1eb89f82903654b1451a039e08aa7d86e221",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Dan-Murphys-image.hxartpack",
       "thumbnailFileExtension" : "png",
-      "thumbnailSHA256" : "d56fd9fba12c59af6efe3b42dd75947a5b1ed9bbab79fd27b3b0f46ec2978a77",
+      "thumbnailSHA256" : "e56ff4c01cddcde3c1562226a3129bb29170ed5ad91e20b1fd91eed4f1d5a9b3",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Dan-Murphys-thumb.hxartpack",
-      "updatedAt" : "2026-11-18T03:48:42Z"
+      "updatedAt" : "2026-11-29T05:43:27Z"
     },
     {
       "addedAt" : "2026-11-23T10:09:36Z",
@@ -4795,12 +4795,12 @@
       "category" : "Television",
       "id" : "Hannah-Bewitched.png",
       "imageFileExtension" : "png",
-      "imageSHA256" : "fe22628e56d992f1b5aea719988e08982c244b66e31e35729a024c642d574284",
+      "imageSHA256" : "a21c1a08470fe87243ac94c5726d5939469e285477ff02c8be0b1ee71eaadbbf",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Bewitched-image.hxartpack",
       "thumbnailFileExtension" : "png",
-      "thumbnailSHA256" : "4bf8a70b6e3c4fa462e8d589a8410d7bf88a76400bab0617d7a3b0774a661f2f",
+      "thumbnailSHA256" : "97a0b1248f49d135f8061d94c4a19a3eda12d3dd15e52d45859d04e250230f94",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Bewitched-thumb.hxartpack",
-      "updatedAt" : "2026-11-29T05:21:12Z"
+      "updatedAt" : "2026-11-29T05:43:27Z"
     },
     {
       "addedAt" : "2026-11-26T05:32:25Z",
@@ -5019,12 +5019,12 @@
       "category" : "Movies",
       "id" : "Hannah-101-Cavoodles-Movie.png",
       "imageFileExtension" : "png",
-      "imageSHA256" : "71d22c6fb65d33afea84a2e6c25f9540c09426498c730dccf4841f767ecabfda",
+      "imageSHA256" : "60b926344e1ef82616ac9aa0f620dad161a564c4d9d738cf3198bd4c43ba6d2a",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-101-Cavoodles-Movie-image.hxartpack",
       "thumbnailFileExtension" : "png",
-      "thumbnailSHA256" : "5b1d33acea6e2367ba1a9f86161822bfe58a3474daa212935be3081dc7ecd3dd",
+      "thumbnailSHA256" : "095709be2fe057184c6f448543f4322c137a105b2eb94a035530c1f63b3a92ac",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-101-Cavoodles-Movie-thumb.hxartpack",
-      "updatedAt" : "2026-11-29T02:34:40Z"
+      "updatedAt" : "2026-11-29T05:43:27Z"
     },
     {
       "addedAt" : "2026-11-27T10:28:33Z",
@@ -5403,6 +5403,34 @@
       "thumbnailSHA256" : "5b2a25fcfabea6183b346431d932a905107eac7e536744059fbef67b16c0353f",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-I-Dream-of-Jeannie-Animated-thumb.hxartpack",
       "updatedAt" : "2026-11-29T04:17:58Z"
+    },
+    {
+      "addedAt" : "2026-11-29T05:43:27Z",
+      "artist" : "The Nanny",
+      "assetEncryption" : "aes-256-gcm-v1",
+      "category" : "Television",
+      "id" : "Hannah-The-Nanny.png",
+      "imageFileExtension" : "png",
+      "imageSHA256" : "9199b1d0822576f9e1f5fffaa9fcb8b9c752adb4a5254a527984e337e606f10a",
+      "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-The-Nanny-image.hxartpack",
+      "thumbnailFileExtension" : "png",
+      "thumbnailSHA256" : "bce20a0b2bfbc6c3047f605820acffb6c195c4be093a6b9ad21a2ab682e270ac",
+      "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-The-Nanny-thumb.hxartpack",
+      "updatedAt" : "2026-11-29T05:43:27Z"
+    },
+    {
+      "addedAt" : "2026-11-29T05:43:27Z",
+      "artist" : "Elvira: Mistress of the Dark",
+      "assetEncryption" : "aes-256-gcm-v1",
+      "category" : "Movies",
+      "id" : "Hannah-Elvira-Mistress-of-the-Dark.png",
+      "imageFileExtension" : "png",
+      "imageSHA256" : "41107714de21708daa052d1c13394b2a96527472aac4becab530362ea855ea1c",
+      "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Elvira-Mistress-of-the-Dark-image.hxartpack",
+      "thumbnailFileExtension" : "png",
+      "thumbnailSHA256" : "3c8e911034ce29e230add8e69b86ebe37714f46646025241b3c18bb07b28ad3a",
+      "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Elvira-Mistress-of-the-Dark-thumb.hxartpack",
+      "updatedAt" : "2026-11-29T05:43:27Z"
     }
   ],
   "categories" : [
@@ -5477,5 +5505,5 @@
     "Hannah-Salisbury-Road.png"
   ],
   "schemaVersion" : 2,
-  "updated" : "2026-11-29T05:21:12Z"
+  "updated" : "2026-11-29T05:43:27Z"
 }
