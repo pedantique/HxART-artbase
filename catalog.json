@@ -4795,12 +4795,12 @@
       "category" : "Television",
       "id" : "Hannah-Bewitched.png",
       "imageFileExtension" : "png",
-      "imageSHA256" : "3f027d27c89184536f35dda21efb02e4b83f88c0f2d95d443fa26b696ffdfbcc",
+      "imageSHA256" : "fe22628e56d992f1b5aea719988e08982c244b66e31e35729a024c642d574284",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Bewitched-image.hxartpack",
       "thumbnailFileExtension" : "png",
-      "thumbnailSHA256" : "74abe55dc1eda72aa99d6bfe685467899e29b3842f8120dff3ed3517798e8a5e",
+      "thumbnailSHA256" : "4bf8a70b6e3c4fa462e8d589a8410d7bf88a76400bab0617d7a3b0774a661f2f",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Bewitched-thumb.hxartpack",
-      "updatedAt" : "2026-11-29T05:11:01Z"
+      "updatedAt" : "2026-11-29T05:21:12Z"
     },
     {
       "addedAt" : "2026-11-26T05:32:25Z",
@@ -5477,5 +5477,5 @@
     "Hannah-Salisbury-Road.png"
   ],
   "schemaVersion" : 2,
-  "updated" : "2026-11-29T05:11:01Z"
+  "updated" : "2026-11-29T05:21:12Z"
 }
