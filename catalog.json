@@ -5369,10 +5369,10 @@
       "category" : "Movies",
       "id" : "Hannah-Working-Girl.png",
       "imageFileExtension" : "png",
-      "imageSHA256" : "96cf492dc56cc4584faf53332051853cdf641a2788d3b0375fc055e4caa6b99a",
+      "imageSHA256" : "348344e26604ae3adbf3b2118f71054760b1c8eddc80d2fb43e518d5f406f405",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Working-Girl-image.hxartpack",
       "thumbnailFileExtension" : "png",
-      "thumbnailSHA256" : "d3c16f1b70b2fea660b8428c5686078c518c88bc21ece49829159753178d70df",
+      "thumbnailSHA256" : "89a33e9148706349e2fea893ee3461a1f3041b1b9cd6230178e9aba56694fbf5",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Working-Girl-thumb.hxartpack",
       "updatedAt" : "2026-11-29T00:43:13Z"
     }
