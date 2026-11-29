@@ -5361,6 +5361,20 @@
       "thumbnailSHA256" : "8601492c7b1c81308451afe0adfb40e90e2644909492beffc4228eea24fd7e65",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Bridget-Jones-Diary-thumb.hxartpack",
       "updatedAt" : "2026-11-28T23:09:14Z"
+    },
+    {
+      "addedAt" : "2026-11-29T00:43:13Z",
+      "artist" : "Working Girl",
+      "assetEncryption" : "aes-256-gcm-v1",
+      "category" : "Movies",
+      "id" : "Hannah-Working-Girl.png",
+      "imageFileExtension" : "png",
+      "imageSHA256" : "96cf492dc56cc4584faf53332051853cdf641a2788d3b0375fc055e4caa6b99a",
+      "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Working-Girl-image.hxartpack",
+      "thumbnailFileExtension" : "png",
+      "thumbnailSHA256" : "d3c16f1b70b2fea660b8428c5686078c518c88bc21ece49829159753178d70df",
+      "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Working-Girl-thumb.hxartpack",
+      "updatedAt" : "2026-11-29T00:43:13Z"
     }
   ],
   "categories" : [
@@ -5435,5 +5449,5 @@
     "Hannah-Salisbury-Road.png"
   ],
   "schemaVersion" : 2,
-  "updated" : "2026-11-28T23:19:46Z"
+  "updated" : "2026-11-29T00:43:13Z"
 }
