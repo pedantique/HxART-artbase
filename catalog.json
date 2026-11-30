@@ -4767,12 +4767,12 @@
       "category" : "Television",
       "id" : "Hannah-The-Crown.png",
       "imageFileExtension" : "png",
-      "imageSHA256" : "947769400f81895cb1b2e600d3a7a6badb7eabf5c0dade08423e9b17e3e1e68c",
+      "imageSHA256" : "cbc8480545a35d0bf9ec7abea68773a76aada206fe3fb663590d70d2906c28b1",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-The-Crown-image.hxartpack",
       "thumbnailFileExtension" : "png",
-      "thumbnailSHA256" : "839949a5dfc5fcd716acd7fe808b56f0cec29e997bdc56901342db3eb69776f9",
+      "thumbnailSHA256" : "257a33d08dbc2492cfc424cc6292051c4778c9b941ea1d22c65d08f2ace21dbc",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-The-Crown-thumb.hxartpack",
-      "updatedAt" : "2026-11-29T04:17:58Z"
+      "updatedAt" : "2026-11-30T21:08:23Z"
     },
     {
       "addedAt" : "2026-11-26T05:32:25Z",
@@ -4902,7 +4902,7 @@
     },
     {
       "addedAt" : "2026-11-26T10:11:38Z",
-      "artist" : "Horses",
+      "artist" : "Patti Smith (Horses)",
       "assetEncryption" : "aes-256-gcm-v1",
       "category" : "Albums",
       "id" : "Hannah-Horses.png",
@@ -4916,7 +4916,7 @@
     },
     {
       "addedAt" : "2026-11-26T10:11:38Z",
-      "artist" : "Hounds of Love",
+      "artist" : "Kate Bush (Hounds of Love)",
       "assetEncryption" : "aes-256-gcm-v1",
       "category" : "Albums",
       "id" : "Hannah-Hounds-of-Love.png",
@@ -4930,7 +4930,7 @@
     },
     {
       "addedAt" : "2026-11-26T10:11:38Z",
-      "artist" : "Back to Black",
+      "artist" : "Amy Winehouse (Back to Black)",
       "assetEncryption" : "aes-256-gcm-v1",
       "category" : "Albums",
       "id" : "Hannah-Back-to-Black.png",
@@ -4944,7 +4944,7 @@
     },
     {
       "addedAt" : "2026-11-26T10:11:38Z",
-      "artist" : "Rumours",
+      "artist" : "Fleetwood Mac (Rumours)",
       "assetEncryption" : "aes-256-gcm-v1",
       "category" : "Albums",
       "id" : "Hannah-Rumours.png",
@@ -5042,7 +5042,7 @@
     },
     {
       "addedAt" : "2026-11-27T10:28:33Z",
-      "artist" : "Tapestry",
+      "artist" : "Carole King (Tapestry)",
       "assetEncryption" : "aes-256-gcm-v1",
       "category" : "Albums",
       "id" : "Hannah-Tapestry.png",
@@ -5056,7 +5056,7 @@
     },
     {
       "addedAt" : "2026-11-27T10:28:33Z",
-      "artist" : "The Miseducation of Hannah Challis",
+      "artist" : "Lauryn Hill (The Miseducation of Lauryn Hill)",
       "assetEncryption" : "aes-256-gcm-v1",
       "category" : "Albums",
       "id" : "Hannah-The-Miseducation-of-Lauryn-Hill.png",
@@ -5070,7 +5070,7 @@
     },
     {
       "addedAt" : "2026-11-27T10:28:33Z",
-      "artist" : "folklore",
+      "artist" : "Taylor Swift (folklore)",
       "assetEncryption" : "aes-256-gcm-v1",
       "category" : "Albums",
       "id" : "Hannah-folklore.png",
@@ -5084,7 +5084,7 @@
     },
     {
       "addedAt" : "2026-11-27T10:28:33Z",
-      "artist" : "Whipped Cream & Other Delights",
+      "artist" : "Herb Alpert & the Tijuana Brass (Whipped Cream & Other Delights)",
       "assetEncryption" : "aes-256-gcm-v1",
       "category" : "Albums",
       "id" : "Hannah-Whipped-Cream-and-Other-Delights.png",
@@ -5098,7 +5098,7 @@
     },
     {
       "addedAt" : "2026-11-27T10:28:33Z",
-      "artist" : "Siren",
+      "artist" : "Roxy Music (Siren)",
       "assetEncryption" : "aes-256-gcm-v1",
       "category" : "Albums",
       "id" : "Hannah-Siren.png",
@@ -5112,7 +5112,7 @@
     },
     {
       "addedAt" : "2026-11-27T10:28:33Z",
-      "artist" : "Blue",
+      "artist" : "Joni Mitchell (Blue)",
       "assetEncryption" : "aes-256-gcm-v1",
       "category" : "Albums",
       "id" : "Hannah-Blue.png",
@@ -5126,7 +5126,7 @@
     },
     {
       "addedAt" : "2026-11-27T10:28:33Z",
-      "artist" : "Island Life",
+      "artist" : "Grace Jones (Island Life)",
       "assetEncryption" : "aes-256-gcm-v1",
       "category" : "Albums",
       "id" : "Hannah-Island-Life.png",
@@ -5140,7 +5140,7 @@
     },
     {
       "addedAt" : "2026-11-27T10:28:33Z",
-      "artist" : "Control",
+      "artist" : "Janet Jackson (Control)",
       "assetEncryption" : "aes-256-gcm-v1",
       "category" : "Albums",
       "id" : "Hannah-Control.png",
@@ -5154,7 +5154,7 @@
     },
     {
       "addedAt" : "2026-11-27T10:28:33Z",
-      "artist" : "The Cars",
+      "artist" : "The Cars (The Cars)",
       "assetEncryption" : "aes-256-gcm-v1",
       "category" : "Albums",
       "id" : "Hannah-The-Cars.png",
@@ -5168,7 +5168,7 @@
     },
     {
       "addedAt" : "2026-11-27T23:01:40Z",
-      "artist" : "Like a Prayer",
+      "artist" : "Madonna (Like a Prayer)",
       "assetEncryption" : "aes-256-gcm-v1",
       "category" : "Albums",
       "id" : "Hannah-Like-a-Prayer.png",
@@ -5182,7 +5182,7 @@
     },
     {
       "addedAt" : "2026-11-27T23:01:40Z",
-      "artist" : "She's So Unusual",
+      "artist" : "Cyndi Lauper (She's So Unusual)",
       "assetEncryption" : "aes-256-gcm-v1",
       "category" : "Albums",
       "id" : "Hannah-Shes-So-Unusual.png",
@@ -5196,7 +5196,7 @@
     },
     {
       "addedAt" : "2026-11-27T23:01:40Z",
-      "artist" : "Diamond Life",
+      "artist" : "Sade (Diamond Life)",
       "assetEncryption" : "aes-256-gcm-v1",
       "category" : "Albums",
       "id" : "Hannah-Diamond-Life.png",
@@ -5210,7 +5210,7 @@
     },
     {
       "addedAt" : "2026-11-27T23:01:40Z",
-      "artist" : "Private Dancer",
+      "artist" : "Tina Turner (Private Dancer)",
       "assetEncryption" : "aes-256-gcm-v1",
       "category" : "Albums",
       "id" : "Hannah-Private-Dancer.png",
@@ -5224,7 +5224,7 @@
     },
     {
       "addedAt" : "2026-11-27T23:01:40Z",
-      "artist" : "Homogenic",
+      "artist" : "Björk (Homogenic)",
       "assetEncryption" : "aes-256-gcm-v1",
       "category" : "Albums",
       "id" : "Hannah-Homogenic.png",
@@ -5238,7 +5238,7 @@
     },
     {
       "addedAt" : "2026-11-27T23:01:40Z",
-      "artist" : "Lemonade",
+      "artist" : "Beyoncé (Lemonade)",
       "assetEncryption" : "aes-256-gcm-v1",
       "category" : "Albums",
       "id" : "Hannah-Lemonade.png",
@@ -5252,7 +5252,7 @@
     },
     {
       "addedAt" : "2026-11-27T23:01:40Z",
-      "artist" : "Jagged Little Pill",
+      "artist" : "Alanis Morissette (Jagged Little Pill)",
       "assetEncryption" : "aes-256-gcm-v1",
       "category" : "Albums",
       "id" : "Hannah-Jagged-Little-Pill.png",
@@ -5266,7 +5266,7 @@
     },
     {
       "addedAt" : "2026-11-27T23:22:06Z",
-      "artist" : "Abbey Road",
+      "artist" : "The Beatles (Abbey Road)",
       "assetEncryption" : "aes-256-gcm-v1",
       "category" : "Albums",
       "id" : "Hannah-Abbey-Road.png",
@@ -5280,7 +5280,7 @@
     },
     {
       "addedAt" : "2026-11-27T23:01:40Z",
-      "artist" : "Parallel Lines",
+      "artist" : "Blondie (Parallel Lines)",
       "assetEncryption" : "aes-256-gcm-v1",
       "category" : "Albums",
       "id" : "Hannah-Parallel-Lines.png",
@@ -5294,7 +5294,7 @@
     },
     {
       "addedAt" : "2026-11-27T10:28:33Z",
-      "artist" : "The Freewheelin' Bob Dylan",
+      "artist" : "Bob Dylan (The Freewheelin' Bob Dylan)",
       "assetEncryption" : "aes-256-gcm-v1",
       "category" : "Albums",
       "id" : "Hannah-The-Freewheelin-Bob-Dylan.png",
@@ -5505,5 +5505,5 @@
     "Hannah-Salisbury-Road.png"
   ],
   "schemaVersion" : 2,
-  "updated" : "2026-11-30T10:23:13Z"
+  "updated" : "2026-11-30T21:08:23Z"
 }
