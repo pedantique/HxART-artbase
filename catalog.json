@@ -5431,6 +5431,34 @@
       "thumbnailSHA256" : "3c8e911034ce29e230add8e69b86ebe37714f46646025241b3c18bb07b28ad3a",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Elvira-Mistress-of-the-Dark-thumb.hxartpack",
       "updatedAt" : "2026-11-29T05:43:27Z"
+    },
+    {
+      "addedAt" : "2026-12-05T03:24:13Z",
+      "artist" : "The Little Mermaid",
+      "assetEncryption" : "aes-256-gcm-v1",
+      "category" : "Movies",
+      "id" : "Hannah-The-Little-Mermaid.png",
+      "imageFileExtension" : "png",
+      "imageSHA256" : "ad92f254442db9edb07ba4de476d0d251e7434acbaa08b2eb08b289f6bd0ff1a",
+      "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-The-Little-Mermaid-image.hxartpack",
+      "thumbnailFileExtension" : "png",
+      "thumbnailSHA256" : "657060dd95b3c32fb04a19d06785eaf5f9da410de273f5e0becf230280fb3c50",
+      "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-The-Little-Mermaid-thumb.hxartpack",
+      "updatedAt" : "2026-12-05T03:24:13Z"
+    },
+    {
+      "addedAt" : "2026-12-05T03:24:13Z",
+      "artist" : "The Little Mermaid",
+      "assetEncryption" : "aes-256-gcm-v1",
+      "category" : "Animation & comics",
+      "id" : "Hannah-The-Little-Mermaid-Animated.png",
+      "imageFileExtension" : "png",
+      "imageSHA256" : "9cb01e6b871a2983b9180bd3858fbd4648471787093779e2d34f4c506dec3a59",
+      "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-The-Little-Mermaid-Animated-image.hxartpack",
+      "thumbnailFileExtension" : "png",
+      "thumbnailSHA256" : "ce5e9a973fb9f9113ed0347e9049eec4f7018ed0c23326bfeca8d31f9805ddd0",
+      "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-The-Little-Mermaid-Animated-thumb.hxartpack",
+      "updatedAt" : "2026-12-05T03:24:13Z"
     }
   ],
   "categories" : [
