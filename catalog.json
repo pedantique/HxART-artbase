@@ -1631,12 +1631,12 @@
       "category" : "Paintings",
       "id" : "Hannah-Grant-Wood.jpg",
       "imageFileExtension" : "jpg",
-      "imageSHA256" : "33dfd4d7d0a9111c318b3ec902aea49506ac52ec3fcd20ab1de0403f4a7594a9",
+      "imageSHA256" : "7d93a5317f79a8d343985bca64c643a597a85f832d6706d7d70d8ca1c582dac3",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Grant-Wood-image.hxartpack",
       "thumbnailFileExtension" : "jpg",
-      "thumbnailSHA256" : "8d66b6eec1d64bd484b5bf70eecb9c947b58fe2f7aa6b95e478ec74a51894b44",
+      "thumbnailSHA256" : "eef6370d921aaae403209a036a2444848e2f77326e79c753937364aba310e18b",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Grant-Wood-thumb.hxartpack",
-      "updatedAt" : "2026-11-29T02:34:40Z"
+      "updatedAt" : "2026-12-12T06:04:19Z"
     },
     {
       "addedAt" : "2026-11-19T04:02:36Z",
@@ -3297,12 +3297,12 @@
       "category" : "Paintings",
       "id" : "Hannah-Norman-Rockwell.jpg",
       "imageFileExtension" : "jpg",
-      "imageSHA256" : "07b67a2ad51cd41d5a040bfe035cc847c458b526ae2925a2e579bdc7d17d3aef",
+      "imageSHA256" : "9ea34fd29dfc3092166feff026d57ecfe48bb37418657002229b637c4dd054f4",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Norman-Rockwell-image.hxartpack",
       "thumbnailFileExtension" : "jpg",
-      "thumbnailSHA256" : "e711b32f0dd472f48b9cc82b1bef8175b89ae0f206f94d5598aa4165d7b636e3",
+      "thumbnailSHA256" : "d4e7f1a20f9631a815c79b49ae9bc1ea348d420ab531953af399427d96f5f987",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Norman-Rockwell-thumb.hxartpack",
-      "updatedAt" : "2026-11-28T21:30:00Z"
+      "updatedAt" : "2026-12-12T06:04:19Z"
     },
     {
       "addedAt" : "2026-11-23T10:09:36Z",
@@ -3367,12 +3367,12 @@
       "category" : "Paintings",
       "id" : "Hannah-Pablo-Picasso-Rose-Period.jpg",
       "imageFileExtension" : "jpg",
-      "imageSHA256" : "f4821ad6559c7f8f96a967958809ae0d3ff9a93729e3b160194c6ddb84474e66",
+      "imageSHA256" : "9135d7cfc0352d788930453c3825b87e642cb5350a42b16ae7ea0944409f525f",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Pablo-Picasso-Rose-Period-image.hxartpack",
       "thumbnailFileExtension" : "jpg",
-      "thumbnailSHA256" : "ed7061dbeff85909eb569859f22932aae77ccc0b44743ab7731b0a0fdcea95ca",
+      "thumbnailSHA256" : "8711b7aaa5e659a9a4398a40a52204b5b9a15d4487c8bde2b42d8ed16ca85dae",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Pablo-Picasso-Rose-Period-thumb.hxartpack",
-      "updatedAt" : "2026-11-28T22:20:00Z"
+      "updatedAt" : "2026-12-12T06:04:19Z"
     },
     {
       "addedAt" : "2026-11-23T10:09:36Z",
@@ -3614,7 +3614,7 @@
     },
     {
       "addedAt" : "2026-11-23T10:09:36Z",
-      "artist" : "Raphael Sanzio",
+      "artist" : "Raphael (Raffaello Sanzio da Urbino)",
       "assetEncryption" : "aes-256-gcm-v1",
       "category" : "Paintings",
       "id" : "Hannah-Raphael-Sanzio.jpg",
@@ -3624,7 +3624,7 @@
       "thumbnailFileExtension" : "jpg",
       "thumbnailSHA256" : "21fa8279810d5348b632baefe074a73d73ee51402d631a3f44ae98da64ac3a25",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Raphael-Sanzio-thumb.hxartpack",
-      "updatedAt" : "2026-11-28T21:55:00Z"
+      "updatedAt" : "2026-12-12T06:04:19Z"
     },
     {
       "addedAt" : "2026-11-23T10:09:36Z",
@@ -3642,7 +3642,7 @@
     },
     {
       "addedAt" : "2026-11-23T10:09:36Z",
-      "artist" : "Rembrandt van Rijn",
+      "artist" : "Rembrandt (Rembrandt van Rijn)",
       "assetEncryption" : "aes-256-gcm-v1",
       "category" : "Paintings",
       "id" : "Hannah-Rembrandt-van-Rijn.jpg",
@@ -3652,7 +3652,7 @@
       "thumbnailFileExtension" : "jpg",
       "thumbnailSHA256" : "7cb3f54788c4b0f077d10dbf81cd4bfb670b6f38f482199e0022a8785d9f7646",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Rembrandt-van-Rijn-thumb.hxartpack",
-      "updatedAt" : "2026-11-23T10:09:36Z"
+      "updatedAt" : "2026-12-12T06:04:19Z"
     },
     {
       "addedAt" : "2026-11-23T10:09:36Z",
@@ -4146,7 +4146,7 @@
     },
     {
       "addedAt" : "2026-11-23T10:09:36Z",
-      "artist" : "Tiziano Vecellio",
+      "artist" : "Titian (Tiziano Vecellio)",
       "assetEncryption" : "aes-256-gcm-v1",
       "category" : "Paintings",
       "id" : "Hannah-Tiziano-Vecellio.jpg",
@@ -4156,7 +4156,7 @@
       "thumbnailFileExtension" : "jpg",
       "thumbnailSHA256" : "6936bd91abe56d6935b84a12904488a5f44780cb9ee145a5ac946509b8898dfa",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Tiziano-Vecellio-thumb.hxartpack",
-      "updatedAt" : "2026-11-23T10:09:36Z"
+      "updatedAt" : "2026-12-12T06:04:19Z"
     },
     {
       "addedAt" : "2026-11-23T10:09:36Z",
@@ -4403,12 +4403,12 @@
       "category" : "Paintings",
       "id" : "Hannah-William-Morris.jpg",
       "imageFileExtension" : "jpg",
-      "imageSHA256" : "a5faf6613ac05703efefd973d53ef42b3c165a3bc3e4db55865991d795c053eb",
+      "imageSHA256" : "d05d1632f8e6ff85fb14e192bc2cb67e3af8ca57d0692bf3d83fe9644e575e26",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-William-Morris-image.hxartpack",
       "thumbnailFileExtension" : "jpg",
-      "thumbnailSHA256" : "b7a025cf150ee672afb56057d6cbe06e630e643325c82e3fba1d4f03332ce9e7",
+      "thumbnailSHA256" : "2dd7b0829b19f66faea8d291ba8665d1ee79fa3b552df644b183eea9ee1cb316",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-William-Morris-thumb.hxartpack",
-      "updatedAt" : "2026-11-28T21:13:22Z"
+      "updatedAt" : "2026-12-12T06:04:19Z"
     },
     {
       "addedAt" : "2026-11-23T10:09:36Z",
@@ -4501,12 +4501,12 @@
       "category" : "Paintings",
       "id" : "Hannah-Edouard-Manet.jpg",
       "imageFileExtension" : "jpg",
-      "imageSHA256" : "ebd0ee756f6eb26a4b4597479a0d4d7b6162987f137bfb547e0abd766cc98bc3",
+      "imageSHA256" : "8df74ff0b81faf2bb254f2d1d4041d21c1d3c3ec5cb5f8b85f071e64c4c1fa6f",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Edouard-Manet-image.hxartpack",
       "thumbnailFileExtension" : "jpg",
-      "thumbnailSHA256" : "6f24b4e6d2c38229c9eaf4e8c886811d00443e5e746584c7f863a9c8396f8998",
+      "thumbnailSHA256" : "1d606aca480009636043fa2f6a5a403a8203a8c01b9944df95909bda2fbcb57f",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Edouard-Manet-thumb.hxartpack",
-      "updatedAt" : "2026-11-28T21:30:00Z"
+      "updatedAt" : "2026-12-12T06:04:19Z"
     },
     {
       "addedAt" : "2026-11-23T10:09:36Z",
@@ -5548,5 +5548,5 @@
     "Hannah-Frederic-Auguste-Bartholdi.jpg"
   ],
   "schemaVersion" : 2,
-  "updated" : "2026-12-12T03:39:46Z"
+  "updated" : "2026-12-12T06:04:19Z"
 }
