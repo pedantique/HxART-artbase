@@ -1626,7 +1626,7 @@
     },
     {
       "addedAt" : "2026-11-23T10:09:36Z",
-      "artist" : "Grant Wood",
+      "artist" : "Grant Wood (American Gothic)",
       "assetEncryption" : "aes-256-gcm-v1",
       "category" : "Paintings",
       "id" : "Hannah-Grant-Wood.jpg",
@@ -1636,7 +1636,7 @@
       "thumbnailFileExtension" : "jpg",
       "thumbnailSHA256" : "eef6370d921aaae403209a036a2444848e2f77326e79c753937364aba310e18b",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Grant-Wood-thumb.hxartpack",
-      "updatedAt" : "2026-12-12T06:04:19Z"
+      "updatedAt" : "2026-12-12T07:25:42Z"
     },
     {
       "addedAt" : "2026-11-19T04:02:36Z",
@@ -3955,12 +3955,12 @@
       "category" : "Toys",
       "id" : "Hannah-Settlers-of-Catan.png",
       "imageFileExtension" : "png",
-      "imageSHA256" : "d82a44b31c0cec35aa6ebc9d1720f95973ab8458e79224d053eb076379a1f690",
+      "imageSHA256" : "5312d9db3996f8ff329db4eb53889499c0118b6b44f7fd94dc89ebd84ff2fd1e",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Settlers-of-Catan-image.hxartpack",
       "thumbnailFileExtension" : "png",
-      "thumbnailSHA256" : "132e2de8b71445c56720169f9599c101c3a3a55a63476895476f25b15b55bf3c",
+      "thumbnailSHA256" : "9991e82088a2d3224f143db5760079230e6a4a1c6ce67d3f3b505e575b3e382a",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Settlers-of-Catan-thumb.hxartpack",
-      "updatedAt" : "2026-11-29T02:34:40Z"
+      "updatedAt" : "2026-12-12T07:25:42Z"
     },
     {
       "addedAt" : "2026-11-23T10:09:36Z",
@@ -4599,12 +4599,12 @@
       "category" : "Movies",
       "id" : "Hannah-Legally-Blonde.png",
       "imageFileExtension" : "png",
-      "imageSHA256" : "8e152b5de21b2e83d5c61d3fb9a5ca42a1290091a6abf54e33747bbd2be1f39b",
+      "imageSHA256" : "972351a320e11b3f2907f6e80600faf6219a5b3ecc51e32edd29e49f3e3bc661",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Legally-Blonde-image.hxartpack",
       "thumbnailFileExtension" : "png",
-      "thumbnailSHA256" : "dae6b76e27b06c0034dea70119dad3b73fa5a9f221c55b6d6e5a4fd2622c571d",
+      "thumbnailSHA256" : "c356c79723b82442b5a694c2e929d9b30a6e5a4848932317b3bd1fdb888bbc60",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Legally-Blonde-thumb.hxartpack",
-      "updatedAt" : "2026-11-29T02:34:40Z"
+      "updatedAt" : "2026-12-12T07:25:42Z"
     },
     {
       "addedAt" : "2026-11-26T00:12:11Z",
@@ -5548,5 +5548,5 @@
     "Hannah-Frederic-Auguste-Bartholdi.jpg"
   ],
   "schemaVersion" : 2,
-  "updated" : "2026-12-12T06:04:19Z"
+  "updated" : "2026-12-12T07:25:42Z"
 }
