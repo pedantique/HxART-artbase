@@ -3451,12 +3451,12 @@
       "category" : "Paintings",
       "id" : "Hannah-Philip-Guston.jpg",
       "imageFileExtension" : "jpg",
-      "imageSHA256" : "0b92572c2acced67d4878d3271512335373e3d7cd7c2ae1cec9fa998b20fe90c",
+      "imageSHA256" : "04e72da9baddbcb51e2bcffe6b71acbafeb5c457757b7f5ae560c5cbbb99e07e",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Philip-Guston-image.hxartpack",
       "thumbnailFileExtension" : "jpg",
-      "thumbnailSHA256" : "34d8b9dfb6dc87dd52c38b10fa6f199d097d167b0aa765ed457be8d489099f54",
+      "thumbnailSHA256" : "9df048b78867e860f368f6de1f5445c0fc8f24e0f2828a8a039e0cdbc5c403d6",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Philip-Guston-thumb.hxartpack",
-      "updatedAt" : "2026-11-28T22:20:00Z"
+      "updatedAt" : "2026-12-12T03:39:46Z"
     },
     {
       "addedAt" : "2026-11-23T10:09:36Z",
@@ -3871,12 +3871,12 @@
       "category" : "Paintings",
       "id" : "Hannah-Salvador-Dali-The-Persistence-of-Memory.jpg",
       "imageFileExtension" : "jpg",
-      "imageSHA256" : "4183d4e75f32e2b2c428d3a4fc3b42d13d87821ba288661672e5cb438371022c",
+      "imageSHA256" : "5adf2f3eafb0c53d7580c80775795b5c9de2a018bf287f7365e6b0865fbf6f89",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Salvador-Dali-The-Persistence-of-Memory-image.hxartpack",
       "thumbnailFileExtension" : "jpg",
-      "thumbnailSHA256" : "fb8440a2dccbf5ffc5b8f76e9cd438c830d1da492d93f0a7fda4c5bcbf219635",
+      "thumbnailSHA256" : "a9cc9ca771a85b5c4eeb94b23242bcdc156ea318527c6ce8ed0e9ae43434496b",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Salvador-Dali-The-Persistence-of-Memory-thumb.hxartpack",
-      "updatedAt" : "2026-11-28T21:30:00Z"
+      "updatedAt" : "2026-12-12T03:39:46Z"
     },
     {
       "addedAt" : "2026-11-19T04:02:36Z",
@@ -5544,8 +5544,9 @@
   "removed" : [
     "Hannah-Russian-Nesting-Dolls.png",
     "Hannah-Settlers-of-Challis.png",
-    "Hannah-Salisbury-Road.png"
+    "Hannah-Salisbury-Road.png",
+    "Hannah-Frederic-Auguste-Bartholdi.jpg"
   ],
   "schemaVersion" : 2,
-  "updated" : "2026-12-12T03:22:14Z"
+  "updated" : "2026-12-12T03:39:46Z"
 }
