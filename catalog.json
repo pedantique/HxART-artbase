@@ -5613,6 +5613,20 @@
       "thumbnailSHA256" : "d95412a6d5226174266c65e4f6f816874be938970d732db3f9ac71b27498787d",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Salvador-Dali-Galatea-of-the-Spheres-thumb.hxartpack",
       "updatedAt" : "2026-12-12T08:34:52Z"
+    },
+    {
+      "addedAt" : "2026-12-12T09:49:56Z",
+      "artist" : "Downton Abbey",
+      "assetEncryption" : "aes-256-gcm-v1",
+      "category" : "Television",
+      "id" : "Hannah-Downton-Abbey.png",
+      "imageFileExtension" : "png",
+      "imageSHA256" : "ea7bc40c9e4b8dee916bf9c58a51bff1cfde63367179e71ac3300d8ee58a504f",
+      "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Downton-Abbey-image.hxartpack",
+      "thumbnailFileExtension" : "png",
+      "thumbnailSHA256" : "282d082057f3f3781cafe65549f26a6719fc22eca7d3ffa123e005b132b7d9a8",
+      "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Downton-Abbey-thumb.hxartpack",
+      "updatedAt" : "2026-12-12T09:49:56Z"
     }
   ],
   "categories" : [
@@ -5688,5 +5702,5 @@
     "Hannah-Frederic-Auguste-Bartholdi.jpg"
   ],
   "schemaVersion" : 2,
-  "updated" : "2026-12-12T08:34:52Z"
+  "updated" : "2026-12-12T09:49:56Z"
 }
