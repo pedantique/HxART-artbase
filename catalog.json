@@ -3367,12 +3367,12 @@
       "category" : "Paintings",
       "id" : "Hannah-Pablo-Picasso-Rose-Period.jpg",
       "imageFileExtension" : "jpg",
-      "imageSHA256" : "9135d7cfc0352d788930453c3825b87e642cb5350a42b16ae7ea0944409f525f",
+      "imageSHA256" : "30ef3ea3a658412542adac41b16e2d19e8ee6f5d055efa341a23a4b7950129d0",
       "imageURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Pablo-Picasso-Rose-Period-image.hxartpack",
       "thumbnailFileExtension" : "jpg",
-      "thumbnailSHA256" : "8711b7aaa5e659a9a4398a40a52204b5b9a15d4487c8bde2b42d8ed16ca85dae",
+      "thumbnailSHA256" : "1a25848181a253cb0b37dd0feaade693a217d5510a884ca6608573cd18bef937",
       "thumbnailURL" : "https://raw.githubusercontent.com/pedantique/HxART-artbase/main/packs/Hannah-Pablo-Picasso-Rose-Period-thumb.hxartpack",
-      "updatedAt" : "2026-12-12T06:04:19Z"
+      "updatedAt" : "2026-12-12T07:47:44Z"
     },
     {
       "addedAt" : "2026-11-23T10:09:36Z",
@@ -5548,5 +5548,5 @@
     "Hannah-Frederic-Auguste-Bartholdi.jpg"
   ],
   "schemaVersion" : 2,
-  "updated" : "2026-12-12T07:25:42Z"
+  "updated" : "2026-12-12T07:47:44Z"
 }
